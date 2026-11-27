@@ -41,15 +41,87 @@
   dl + h2 { border-top: 0; padding-top: 16px; }
   footer { border-top: 1px solid var(--linea-clara); padding: 24px 6% 40px; text-align: center; font-size: 13px; color: var(--gris-pizarra); }
   footer a { display: inline-flex; align-items: center; min-height: 44px; margin: 0 10px; }
+
+  /* Cabecera y pie iguales que la web */
+  .top { padding: 14px 5%; }
+  .top .brand { gap: 8px; }
+  .top .brand img { height: 46px; margin: -6px 0; }
+  .top .brand img.wordmark { height: 22px; margin: 0; }
+  .top-links { display: flex; align-items: center; gap: 28px; }
+  .top-links a { color: #F2EFE3; text-decoration: none; font-size: 16px; font-weight: 500; white-space: nowrap; }
+  .top-links a:hover { color: #FFFFFF; }
+  .top-links .top-wa { background: #F2EFE3; color: #13141F; border-radius: 100px; padding: 10px 18px; font-weight: 600; }
+  .top-links .top-wa:hover { color: #13141F; }
+  footer.pie-nuevo { text-align: left; font-size: inherit; border-top: 0; }
+  footer.pie-nuevo a { display: inline; min-height: 0; margin: 0; }
+  footer.pie-nuevo .pie-legal a { margin: 0; }
+  @media (max-width: 640px) {
+    .top-links { gap: 12px; }
+    .top-links .t-ocultar { display: none; }
+    .top-links a { font-size: 14px; }
+    .top .brand img { height: 36px; }
+    .top .brand img.wordmark { height: 17px; }
+  }
+  /* Pie igual que la home */
+  footer.pie-nuevo { position: relative; background: #0A0A16; color: #F2EFE3; padding: clamp(160px, 13vw, 190px) 6% 28px; overflow: hidden; }
+  footer.pie-nuevo::before { content: ""; position: absolute; inset: 0; background: url(/uploads/hero-humo-poster.webp) center / cover no-repeat; opacity: 0.28; -webkit-mask-image: linear-gradient(180deg, transparent 0, transparent 80px, #000 260px); mask-image: linear-gradient(180deg, transparent 0, transparent 80px, #000 260px); }
+  footer.pie-nuevo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, #F2EFE3 0, rgba(242,239,227,0.999) 10px, rgba(242,239,227,0.99) 20px, rgba(242,239,227,0.969) 30px, rgba(242,239,227,0.934) 40px, rgba(242,239,227,0.882) 50px, rgba(242,239,227,0.815) 60px, rgba(242,239,227,0.736) 70px, rgba(242,239,227,0.646) 80px, rgba(242,239,227,0.549) 90px, rgba(242,239,227,0.451) 100px, rgba(242,239,227,0.354) 110px, rgba(242,239,227,0.264) 120px, rgba(242,239,227,0.185) 130px, rgba(242,239,227,0.118) 140px, rgba(242,239,227,0.066) 150px, rgba(242,239,227,0.031) 160px, rgba(242,239,227,0.01) 170px, rgba(242,239,227,0.001) 180px, rgba(242,239,227,0) 190px), linear-gradient(180deg, rgba(10,10,22,0.35) 0%, #0A0A16 88%); }
+  .pie { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; }
+  .pie h2 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(48px, 7vw, 104px); line-height: 0.9; letter-spacing: -0.04em; margin: 0; color: #F2EFE3; }
+  .pie-fila { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px 32px; flex-wrap: wrap; margin-top: 32px; }
+  .pie-fila p { font-size: 19px; line-height: 1.5; color: #C9C4B2; max-width: 460px; margin: 0; }
+  .pie .btn-light { display: inline-flex; align-items: center; gap: 10px; background: #F2EFE3; color: #13141F; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 30px; border-radius: 100px; }
+  .pie-contactos { display: flex; gap: 14px 28px; flex-wrap: wrap; margin-top: 40px; font-size: 16px; }
+  .pie-contactos a { color: #F2EFE3; text-decoration: none; border-bottom: 1px solid rgba(242,239,227,0.3); padding-bottom: 4px; transition: border-color 0.25s ease; }
+  .pie-contactos a:hover { color: #FFFFFF; border-color: #F2EFE3; }
+  .pie-legal { margin-top: 48px; padding-top: 22px; border-top: 1px solid rgba(242,239,227,0.14); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 14px; color: #C9C4B2; }
+  .pie-legal a { color: #C9C4B2; }
+  .pie-legal a:hover { color: #F2EFE3; }
+  .pie-marca { display: flex; align-items: center; }
+  .pie-marca img { height: 48px; width: auto; }
+  .pie-marca img.wordmark { margin-left: -60px; }
+  @media (max-width: 560px) { .pie-fila p { font-size: 17px; } .pie-contactos { flex-direction: column; align-items: flex-start; } }
+  .pie-marca { gap: 8px; } .pie-marca img { height: 60px; width: auto; margin: -8px 0; } .pie-marca img.wordmark { height: 28px; margin: 0; }
+
+  /* Firma de Manuel con enlace a LinkedIn */
+  .pie-top { display: block; }
+  .firma { display: inline-flex; align-items: center; gap: 14px; margin-top: 36px; padding: 10px 18px 10px 10px; border: 1px solid rgba(242,239,227,0.18); border-radius: 100px; text-decoration: none; color: #F2EFE3; transition: border-color 0.3s ease, background-color 0.3s ease; max-width: 100%; }
+  .firma:hover { color: #F2EFE3; border-color: rgba(242,239,227,0.45); background: rgba(242,239,227,0.04); }
+  .firma:focus-visible { outline: 2px solid #F2EFE3; outline-offset: 4px; }
+  .firma-foto { flex-shrink: 0; width: 52px; height: 52px; border-radius: 50%; background: #E4DFCC center / cover no-repeat; color: #13141F; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 17px; }
+  img.firma-foto { object-fit: cover; display: block; }
+  .firma-txt { display: flex; flex-direction: column; min-width: 0; }
+  .firma-txt b { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 17px; }
+  .firma-txt small { font-size: 14px; color: #C9C4B2; }
+  .firma-li { flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; margin-left: 12px; padding-left: 16px; border-left: 1px solid rgba(242,239,227,0.18); font-size: 14px; font-weight: 600; }
+  @media (max-width: 560px) { .firma { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 4px 14px; border-radius: 20px; padding: 12px 16px 12px 12px; } .firma-foto { grid-row: span 2; } .firma-li { grid-column: 2; margin: 2px 0 0; padding: 0; border-left: 0; } }
+
+  /* Firma: arreglo móvil */
+  .firma picture { display: contents; }
+  @media (max-width: 560px) {
+    .firma { display: grid; grid-template-columns: 52px minmax(0, 1fr); align-items: center; }
+    .firma .firma-foto { grid-column: 1; grid-row: 1 / span 2; }
+    .firma .firma-txt { grid-column: 2; grid-row: 1; }
+    .firma .firma-li { grid-column: 2; grid-row: 2; }
+    .firma-txt b { font-size: 16px; }
+    .firma-txt small { font-size: 13px; }
+  }
 </style>
 </head>
 <body>
 <header class="top">
   <a class="brand" href="/" aria-label="malia, inicio">
-    <picture><source srcset="/uploads/logo-inverted.webp" type="image/webp"><img src="/uploads/logo-inverted.png" alt="" width="200" height="200"></picture>
-    <picture><source srcset="/uploads/malia-wordmark-blanco.webp" type="image/webp"><img class="wordmark" src="/uploads/malia-wordmark-blanco.png" alt="" width="1584" height="396"></picture>
+    <picture><source srcset="/uploads/malia-esfera-120.webp" type="image/webp"><img src="/uploads/malia-esfera-120.png" alt="" width="120" height="119"></picture>
+    <picture><source srcset="/uploads/malia-wordmark-recorte.webp" type="image/webp"><img class="wordmark" src="/uploads/malia-wordmark-recorte.png" alt="" width="402" height="126"></picture>
   </a>
-  <a class="back" href="/">Volver a la web</a>
+  <nav class="top-links">
+    <a href="/">Inicio</a>
+    <a href="/#como-trabajo" class="t-ocultar">Cómo trabajo</a>
+    <a href="/#casos" class="t-ocultar">Casos</a>
+    <a href="/blog">Blog</a>
+    <a href="#contacto" class="t-ocultar">Contacto</a>
+    <a class="top-wa" href="https://wa.me/34611459336?text=Hola%20Manuel%2C%20tengo%20un%20negocio%20y%20quiero%20saber%20qu%C3%A9%20podr%C3%ADa%20automatizar." target="_blank" rel="noopener">WhatsApp</a>
+  </nav>
 </header>
 
 <main>
@@ -81,8 +153,32 @@
   <p>Este aviso se rige por la legislación española. Para cualquier controversia, las partes se someten a los juzgados y tribunales que correspondan según la ley.</p>
 </main>
 
-<footer>
-  © 2026 Malia · <a href="/">Inicio</a><a href="/privacidad/">Privacidad</a>
+<footer id="contacto" class="pie-nuevo">
+  <div class="pie">
+    <div class="pie-top">
+      <div>
+    <h2>¿Hablamos?</h2>
+    <div class="pie-fila">
+      <p>Cuéntame qué tarea te quita más tiempo. La primera consulta es gratis y sin compromiso, y te contesto yo.</p>
+      <a class="btn-light" href="https://wa.me/34611459336?text=Hola%20Manuel%2C%20tengo%20un%20negocio%20y%20quiero%20saber%20qu%C3%A9%20podr%C3%ADa%20automatizar." target="_blank" rel="noopener">Escríbeme por WhatsApp →</a>
+    </div>
+      </div>
+      <a class="firma" href="https://www.linkedin.com/in/manuel-malia-vidal-921778224" target="_blank" rel="noopener">
+      <picture><source srcset="/uploads/manuel.webp" type="image/webp"><img class="firma-foto" src="/uploads/manuel.jpg" alt="" width="200" height="200" loading="lazy"></picture>
+      <span class="firma-txt"><b>Manuel Malia Vidal</b><small>Quien te contesta, monta y mantiene tus automatizaciones</small></span>
+      <span class="firma-li"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn ↗</span>
+    </a>
+    </div>
+    <div class="pie-contactos">
+      <a href="tel:+34611459336">Llamar al 611 459 336</a>
+      <a href="mailto:manuelmaliaempr@gmail.com">manuelmaliaempr@gmail.com</a>
+      <a href="https://instagram.com/malialabs_" target="_blank" rel="noopener">Instagram @malialabs_</a>
+    </div>
+    <div class="pie-legal">
+      <span class="pie-marca"><picture><source srcset="/uploads/malia-esfera-120.webp" type="image/webp"><img src="/uploads/malia-esfera.png" alt="malia" loading="lazy" width="361" height="359"></picture><picture><source srcset="/uploads/malia-wordmark-recorte.webp" type="image/webp"><img class="wordmark" src="/uploads/malia-wordmark-recorte.png" alt="" loading="lazy" width="402" height="126"></picture></span>
+      <span><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · © 2026 Malia</span>
+    </div>
+  </div>
 </footer>
 </body>
 </html>

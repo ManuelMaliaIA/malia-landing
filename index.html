@@ -7,7 +7,8 @@
 <meta name="description" content="Automatiza lo repetitivo con automatizaciones de IA a medida. Diseñamos flujos para comercios, hostelería y servicios en Barbate, Cádiz.">
 <link rel="canonical" href="https://malia-ai-labs.com/">
 
-<link rel="icon" type="image/png" href="uploads/avatar-round-6b2aa1c8.png">
+<link rel="icon" type="image/png" sizes="64x64" href="uploads/favicon-64.png">
+<link rel="apple-touch-icon" href="uploads/apple-touch-icon.png">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="malia">
@@ -39,7 +40,7 @@
     "addressRegion": "Cádiz",
     "addressCountry": "ES"
   },
-  "sameAs": ["https://instagram.com/malialabs_"]
+  "sameAs": ["https://instagram.com/malialabs_", "https://www.linkedin.com/in/manuel-malia-vidal-921778224"]
 }
 </script>
 
@@ -58,39 +59,52 @@
     width: 100%;
     overflow-x: hidden;
   }
-  a { color: #13141F; }
+  a { color: #13141F; text-underline-offset: 3px; }
   a:hover { color: #2A2C3D; }
+  ::selection { background: #13141F; color: #F2EFE3; }
+  .noche ::selection, footer ::selection, .hero ::selection { background: #F2EFE3; color: #13141F; }
+  :focus-visible { outline: 2px solid #13141F; outline-offset: 3px; border-radius: 4px; }
+  .noche :focus-visible, footer :focus-visible, .hero :focus-visible, .navbar :focus-visible { outline-color: #F2EFE3; }
+  html { scrollbar-color: #13141F #E4DFCC; }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .sec-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: clamp(30px, 3.6vw, 48px);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    color: #13141F;
+    margin: 0;
+    text-wrap: balance;
+  }
+  .sec-lead {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #3D3F4C;
+    margin: 18px 0 0;
+    max-width: 560px;
+  }
+  .btn-light, .btn-dark {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 16px 30px;
+    border-radius: 100px;
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .btn-light:hover, .btn-dark:hover { transform: translateY(-2px); }
+  .btn-light:hover { color: #13141F; box-shadow: 0 10px 24px -8px rgba(0,0,0,0.5); }
+  .btn-dark { background: #13141F; color: #F2EFE3; }
+  .btn-dark:hover { color: #F2EFE3; box-shadow: 0 10px 24px -10px rgba(19,20,31,0.55); }
+  .btn-light svg, .btn-dark svg { flex-shrink: 0; }
 
   @keyframes fadeUp {
     from { opacity: 0; transform: translateY(28px); }
     to { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes logoIn {
-    from { opacity: 0; transform: scale(0.92); }
-    to { opacity: 1; transform: scale(1); }
-  }
-
-  /* Preloader */
-  #preloader {
-    position: fixed;
-    inset: 0;
-    z-index: 200;
-    background: #F6F5EA;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    opacity: 1;
-    transition: opacity 0.6s ease;
-  }
-  #preloader.done {
-    opacity: 0;
-    pointer-events: none;
-  }
-  #preloader img {
-    height: 400px;
-    width: auto;
-    max-width: 80vw;
-    animation: logoIn 1.1s ease forwards;
   }
 
   /* Navbar */
@@ -110,12 +124,13 @@
   }
   .navbar.nav-hidden { transform: translateY(-120%); }
   .navbar .brand { display: flex; align-items: center; min-width: 0; flex-shrink: 0; }
-  .navbar .brand img { height: 80px; width: auto; }
-  .navbar .brand img.wordmark { margin-left: -100px; }
-  .nav-links { display: flex; flex-wrap: wrap; justify-content: flex-end; row-gap: 6px; gap: 28px; align-items: center; min-width: 0; }
+  .navbar .brand img { height: 58px; width: auto; }
+  .navbar .brand img.wordmark { margin-left: -76px; }
+  .nav-links { display: flex; flex-wrap: wrap; justify-content: flex-end; row-gap: 6px; gap: 36px; align-items: center; min-width: 0; }
+  .nav-wa { display: none !important; }
   .nav-links a {
     text-decoration: none;
-    font-size: 13px;
+    font-size: 16px;
     font-weight: 500;
     color: #F2EFE3;
     white-space: nowrap;
@@ -184,43 +199,46 @@
     margin: 0 0 30px 0;
     max-width: 460px;
   }
-  .btn-light {
-    display: inline-block;
-    background: #F2EFE3;
-    color: #13141F;
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 16px;
-    padding: 16px 32px;
-    border-radius: 100px;
+  .btn-light { background: #F2EFE3; color: #13141F; }
+  .hero-note a { color: #F2EFE3; text-decoration: underline; text-decoration-color: rgba(242,239,227,0.45); text-underline-offset: 3px; }
+  .hero-note a:hover { color: #FFFFFF; text-decoration-color: #F2EFE3; }
+  .hero-note {
+    margin: 18px 0 0 !important;
+    font-size: 14px !important;
+    color: #C9C4B2 !important;
   }
 
   /* Logos strip */
   .logos-strip {
     background: #F2EFE3;
-    padding: 30px 0;
+    padding: 16px 0 8px;
     overflow: hidden;
   }
   .logos-heading {
     text-align: center;
     font-family: 'Space Grotesk', sans-serif;
     font-weight: 600;
-    font-size: 13px;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-    color: #5C5E6B;
-    margin: 0 0 20px 0;
+    font-size: 15px;
+    color: #4A4C59;
+    margin: 0 0 10px 0;
   }
-  .marquee { width: 100%; overflow: hidden; }
+  .marquee {
+    width: 100%;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  }
   .marquee-track {
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 64px;
-    flex-wrap: wrap;
+    width: max-content;
+    animation: cinta 42s linear infinite;
   }
+  .marquee:hover .marquee-track { animation-play-state: paused; }
+  @keyframes cinta { to { transform: translateX(-50%); } }
   .marquee-item {
-    height: 100px;
+    height: 96px;
+    padding: 0 40px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -228,78 +246,63 @@
   }
   .marquee-logo {
     max-height: 100%;
-    max-width: 220px;
+    max-width: 200px;
     width: auto;
     height: auto;
     object-fit: contain;
-    opacity: 0.85;
   }
   .marquee-logo.is-large { transform: scale(1.6); }
+  .marquee-logo.is-wide { max-width: 210px; max-height: 56px; }
+  .marquee-logo.is-svg { width: 160px; }
+  .marquee-logo.m-mav { max-height: 84px; }
+  .marquee-logo.m-vid { max-height: 84px; }
+  @media (max-width: 560px) {
+    .marquee-item { height: 64px; padding: 0 24px; }
+    .marquee-logo { max-width: 130px; }
+    .marquee-logo.is-wide { max-width: 140px; max-height: 38px; }
+    .marquee-logo.is-svg { width: 116px; }
+    .marquee-logo.is-large { transform: scale(1.3); }
+    .marquee-logo.m-mav, .marquee-logo.m-vid { max-height: 56px; }
+    .marquee-track { animation-duration: 30s; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .marquee { -webkit-mask-image: none; mask-image: none; }
+    .marquee-track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; }
+    .marquee-item[aria-hidden="true"] { display: none; }
+  }
 
   /* Problema */
   .problema {
     position: relative;
     background: #F2EFE3;
-    min-height: max(640px, 100vh);
     overflow: hidden;
   }
   .problema .bg {
     position: absolute; inset: 0;
-    background: radial-gradient(ellipse 70% 60% at 30% 20%, rgba(228,223,204,0.9) 0%, rgba(242,239,227,1) 70%);
+    background: radial-gradient(ellipse 70% 60% at 25% 20%, rgba(228,223,204,0.9) 0%, rgba(242,239,227,1) 70%);
   }
   .problema-grid {
     position: relative;
-    max-width: 1400px;
+    max-width: 1180px;
     margin: 0 auto;
+    padding: clamp(28px, 3vw, 44px) 6%;
+    box-sizing: content-box;
     display: grid;
     grid-template-columns: 1fr;
-    min-height: max(640px, 100vh);
+    gap: 40px clamp(40px, 5vw, 72px);
+    align-items: center;
   }
-  .problema .divider-h {
-    display: none;
-    position: absolute; left: 0; right: 0; top: 50%; height: 1px;
-    background: rgba(19,20,31,0.12);
+  @media (min-width: 960px) {
+    .problema-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
   }
-  .problema .divider-v {
-    display: none;
-    position: absolute; top: 0; bottom: 0; left: 50%; width: 1px;
-    background: rgba(19,20,31,0.12);
-  }
-  @media (min-width: 760px) {
-    .problema-grid { grid-template-columns: 1fr 1fr; }
-    .problema .divider-h { display: block; }
-    .problema .divider-v { display: block; }
-  }
-  .problema-cell {
-    padding: 60px 6% 20px;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-  }
-  .problema-cell.bottom {
-    padding: 20px 6% 60px;
-    justify-content: flex-end;
-    gap: 20px;
-  }
-  .problema h2 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 700;
-    font-size: clamp(30px, 3.6vw, 48px);
-    line-height: 1.15;
-    letter-spacing: -0.02em;
-    color: #13141F;
-    margin: 0;
-    max-width: 520px;
-  }
-  .reveal { opacity: 0; }
-  .reveal.in { animation: fadeUp 0.9s ease forwards; }
-  .problema-cell.bottom p {
-    font-size: 15px;
-    line-height: 1.5;
-    color: #13141F;
-    opacity: 0.75;
-    margin: 0;
-    max-width: 420px;
+  .problema-cell { display: flex; flex-direction: column; justify-content: center; }
+  .problema h2 { max-width: 560px; }
+  .problema-cell p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #3D3F4C;
+    margin: 20px 0 28px;
+    max-width: 480px;
   }
   .btn-outline {
     display: inline-flex;
@@ -307,286 +310,467 @@
     gap: 8px;
     color: #13141F;
     text-decoration: none;
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 600;
     border: 1px solid rgba(19,20,31,0.3);
     border-radius: 100px;
     padding: 12px 22px;
     width: fit-content;
+    transition: background-color 0.25s ease, border-color 0.25s ease;
   }
-  .kicker {
-    font-size: 13px;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-    color: #5C5E6B;
-  }
-  .advantages-grid {
-    flex: 1;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr 1fr;
-    gap: 16px;
-    width: 100%;
-    margin-bottom: 40px;
-  }
-  .advantage {
-    background: #FAF8F1;
-    border: 1px solid rgba(19,20,31,0.06);
-    border-radius: 16px;
-    padding: 20px;
-    box-shadow: 0 2px 10px rgba(19,20,31,0.05);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-  .advantage-num {
-    display: block;
+  .btn-outline:hover { background: rgba(19,20,31,0.06); border-color: rgba(19,20,31,0.5); }
+  .ahorro { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 18px; align-items: center; margin: 0 0 26px; padding: 18px 0; border-top: 1px solid rgba(19,20,31,0.14); border-bottom: 1px solid rgba(19,20,31,0.14); max-width: 480px; }
+  .ahorro strong { grid-row: span 2; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(44px, 5vw, 64px); line-height: 1; letter-spacing: -0.04em; color: #13141F; font-variant-numeric: tabular-nums; }
+  .problema-cell .ahorro p { margin: 0; font-size: 17px; line-height: 1.4; color: #13141F; font-weight: 500; }
+  .ahorro small { font-size: 13px; color: #5C5E6B; }
+  .comparativa { width: 100%; border-collapse: collapse; }
+  .comparativa th {
+    text-align: left;
     font-family: 'Space Grotesk', sans-serif;
     font-weight: 700;
-    font-size: 13px;
-    color: #5C5E6B;
-    margin-bottom: 8px;
-  }
-  .advantage h3 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 700;
-    font-size: 17px;
+    font-size: 18px;
+    padding: 0 0 16px;
     color: #13141F;
-    margin: 0 0 6px 0;
+    width: 50%;
   }
-  .advantage p {
-    font-size: 13px;
-    line-height: 1.45;
+  .comparativa th:first-child { color: #5C5E6B; }
+  .comparativa td {
+    vertical-align: top;
+    padding: 20px 0;
+    border-top: 1px solid rgba(19,20,31,0.14);
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .comparativa tr:last-child td { border-bottom: 1px solid rgba(19,20,31,0.14); }
+  .comparativa td:first-child { color: #5C5E6B; padding-right: 28px; }
+  .comparativa td:last-child {
     color: #13141F;
-    opacity: 0.7;
-    margin: 0;
+    font-weight: 500;
+    padding-left: 28px;
+    border-left: 1px solid rgba(19,20,31,0.14);
   }
-  @media (max-width: 640px) {
-    .advantages-grid { grid-template-columns: 1fr; }
-  }
-  .stack-list { display: flex; flex-direction: column; gap: 26px; margin-top: 8px; }
-  .stack-list .tool { display: flex; align-items: center; gap: 18px; }
-  .stack-list .tool .chip {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 60px;
-    height: 60px;
-    flex-shrink: 0;
-    background: #FFFFFF;
-    border-radius: 14px;
-    box-shadow: 0 2px 6px rgba(19,20,31,0.1);
-  }
-  .stack-list .tool .chip img { width: 34px; height: 34px; object-fit: contain; }
-  .stack-list .tool span {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 600;
-    font-size: 30px;
-    color: #13141F;
+  .comparativa .quien a { color: #13141F; font-weight: 600; text-decoration: underline; text-decoration-color: rgba(19,20,31,0.35); }
+  .comparativa .quien a:hover { text-decoration-color: #13141F; }
+  .caso-enlace { color: #13141F; font-weight: 600; white-space: nowrap; text-decoration: underline; text-decoration-color: rgba(19,20,31,0.35); }
+  .caso-enlace:hover { color: #13141F; text-decoration-color: #13141F; }
+  .comparativa .quien { display: block; font-size: 13px; font-weight: 400; color: #5C5E6B; margin-top: 6px; }
+  @media (max-width: 560px) {
+    .comparativa thead { display: none; }
+    .comparativa tr { display: block; padding: 18px 0; border-top: 1px solid rgba(19,20,31,0.14); }
+    .comparativa tr:last-child { border-bottom: 1px solid rgba(19,20,31,0.14); }
+    .comparativa td { display: block; border: 0 !important; padding: 0 !important; }
+    .comparativa td::before { display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px; margin-bottom: 4px; }
+    .comparativa td:first-child { margin-bottom: 12px; }
+    .comparativa td:first-child::before { content: "A mano"; }
+    .comparativa td:last-child::before { content: "Con malia"; }
   }
 
-  /* Footer */
-  footer {
-    background: #0A0A16;
-    padding: 100px 8% 48px;
-  }
-  .footer-top {
+  /* Casos reales */
+  .casos {
     position: relative;
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 60px;
-    max-width: 1100px;
-    margin: 0 auto 80px;
-  }
-  @media (min-width: 760px) {
-    .footer-top { grid-template-columns: 1fr 1fr; }
-  }
-  .footer-brand { max-width: 420px; }
-  .footer-logo { display: flex; align-items: center; margin-bottom: 32px; }
-  .footer-logo img { height: 80px; width: auto; }
-  .footer-logo img.wordmark { margin-left: -100px; }
-  .footer-brand h3 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 700;
-    font-size: clamp(26px, 3vw, 38px);
-    letter-spacing: -0.01em;
-    color: #F2EFE3;
-    margin: 0 0 14px 0;
-  }
-  .footer-brand p {
-    font-size: 16px;
-    line-height: 1.6;
-    color: #E4DFCC;
-    opacity: 0.85;
-    margin: 0 0 28px 0;
-  }
-  .footer-divider {
-    display: none;
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 50%;
-    width: 1px;
-    background: rgba(242,239,227,0.15);
-  }
-  @media (min-width: 760px) {
-    .footer-divider { display: block; }
-  }
-  .footer-contact {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    min-width: 220px;
-    padding-top: 4px;
-  }
-  .footer-contact .label {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 600;
-    font-size: 14px;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    color: #8A8C9E;
-    margin-bottom: 8px;
-  }
-  .footer-contact a {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    text-decoration: none;
-    font-size: 16px;
-    color: #F2EFE3;
-  }
-  .footer-contact a svg { flex-shrink: 0; opacity: 0.6; }
-  .footer-bottom {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding-top: 32px;
-    border-top: 1px solid rgba(242,239,227,0.15);
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
-    justify-content: space-between;
-    align-items: center;
-  }
-  .footer-bottom p {
-    font-size: 14px;
-    color: #E4DFCC;
-    margin: 0;
-  }
-  .footer-bottom p.copy { opacity: 0.62; }
-  .footer-bottom p.tag { opacity: 0.7; }
-
-  /* Automatizaciones: banner que invita a visitar la biblioteca, sin duplicar su contenido */
-  .automations {
-    position: relative;
-    background: #F2EFE3;
-    padding: 100px 6%;
-    overflow: hidden;
-  }
-  .automations-banner {
-    position: relative;
-    max-width: 1100px;
-    margin: 0 auto;
     background: #13141F;
-    border-radius: 28px;
-    padding: 64px 48px;
+    color: #F2EFE3;
+    padding: clamp(28px, 3vw, 44px) 6%;
     overflow: hidden;
-    text-align: center;
   }
-  .automations-banner::before {
+  .casos::before {
     content: "";
     position: absolute;
     inset: 0;
-    background: radial-gradient(ellipse 60% 80% at 50% 0%, rgba(242,239,227,0.14) 0%, rgba(242,239,227,0) 70%);
+    background-image: linear-gradient(rgba(242,239,227,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(242,239,227,0.05) 1px, transparent 1px);
+    background-size: 96px 96px;
+    pointer-events: none;
   }
-  .automations-banner > * { position: relative; }
-  .automations-banner .kicker { color: #9A9CA8; }
-  .automations-banner h2 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-weight: 700;
-    font-size: clamp(28px, 3.4vw, 42px);
-    line-height: 1.18;
-    letter-spacing: -0.02em;
-    color: #F2EFE3;
-    margin: 10px auto 14px;
-    max-width: 620px;
+  .casos > .wrap { position: relative; }
+  .casos .sec-title { color: #F2EFE3; }
+  .casos .sec-lead { color: #C9C4B2; margin-top: 14px; }
+  .casos-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    gap: 20px;
+    margin-top: clamp(20px, 2vw, 28px);
   }
-  .automations-banner p {
-    font-size: 15px;
-    line-height: 1.6;
-    color: #D8D3C2;
-    max-width: 560px;
-    margin: 0 auto 36px;
-  }
-  .automations-stats {
+  .caso-destacado {
+    background: #F2EFE3;
+    color: #13141F;
+    border-radius: 20px;
+    padding: clamp(22px, 2.4vw, 30px);
     display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 32px;
-    margin-bottom: 36px;
-    flex-wrap: wrap;
+    flex-direction: column;
   }
-  .automations-stats div { display: flex; flex-direction: column; gap: 4px; align-items: center; }
-  .automations-stats .divider { width: 1px; height: 36px; background: rgba(242,239,227,0.15); }
-  .automations-stats strong {
+  .caso-cuerpo { display: flex; flex-direction: column; flex: 1; justify-content: center; }
+  .caso-logo-d { height: 46px; display: flex; align-items: center; }
+  .caso-logo-d img { max-height: 46px; max-width: 200px; width: auto; height: auto; }
+  .caso-logo-d img.svg-w { width: 150px; }
+  .caso-logo-d img.grande { transform: scale(2.7); transform-origin: left center; }
+  .caso-destacado .cifra {
     font-family: 'Space Grotesk', sans-serif;
     font-weight: 700;
-    font-size: 30px;
+    font-size: clamp(52px, 5.4vw, 76px);
     line-height: 1;
-    color: #F2EFE3;
+    letter-spacing: -0.04em;
+    margin-top: 14px;
+    font-variant-numeric: tabular-nums;
   }
-  .automations-stats span {
-    font-size: 11px;
+  .caso-destacado .cap { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px; margin-top: 4px; }
+  .flujo { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; list-style: none; margin: 16px 0 0; padding: 14px 0 0; border-top: 1px solid rgba(19,20,31,0.14); }
+  .flujo li { display: flex; align-items: center; gap: 8px; }
+  .flujo li + li::before { content: "→"; color: #5C5E6B; }
+  .flujo span { font-size: 14px; font-weight: 600; padding: 8px 14px; border-radius: 100px; border: 1px solid rgba(19,20,31,0.25); }
+  .flujo .persona { background: #13141F; color: #F2EFE3; border-color: #13141F; }
+  .caso-destacado p { margin: 14px 0 0; color: #3D3F4C; font-size: 15px; line-height: 1.5; }
+  .casos-lista { display: grid; grid-template-rows: repeat(3, 1fr); gap: 14px; }
+  .caso-mini {
+    font: inherit;
+    color: inherit;
+    text-align: left;
+    cursor: pointer;
+    width: 100%;
+    transition: border-color 0.3s ease, background-color 0.3s ease, transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    background: #1D1F2E;
+    border: 1px solid rgba(242,239,227,0.1);
+    border-radius: 20px;
+    padding: 18px 22px;
+    display: grid;
+    grid-template-columns: 118px minmax(0, 1fr);
+    gap: 4px 20px;
+    align-items: center;
+  }
+  .caso-mini .cifra {
+    grid-row: span 2;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    font-variant-numeric: tabular-nums;
+  }
+  .caso-mini:hover { border-color: rgba(242,239,227,0.35); background: #24263A; transform: translateY(-2px); }
+  .caso-mini:focus-visible { outline: 2px solid #F2EFE3; outline-offset: 3px; }
+  .mini-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-self: start;
+    height: 48px;
+    margin-bottom: 8px;
+    overflow: hidden;
+  }
+  .mini-logo img {
+    max-height: 40px;
+    max-width: 170px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    opacity: 0.92;
+  }
+  .mini-logo { gap: 14px; }
+  .mini-logo img.vm { max-height: 48px; height: 48px; }
+  .caso-logo-d { gap: 18px; }
+  .caso-logo-d img[src*="mavimar.png"] { max-height: 72px; max-width: 150px; margin: -10px 0; }
+  .caso-logo-d img.vm { max-height: 62px; height: 62px; margin: -8px 0; }
+  .mini-logo img.claro { filter: none; opacity: 1; max-height: 38px; }
+  .mini-logo img.mg { max-height: none; max-width: none; width: 150px; height: auto; }
+  .mini-logo img.bv { width: 110px; }
+  .caso-logo-d img.bv { width: 130px; }
+  .caso-logo-d img.mdt { max-height: none; max-width: none; width: 190px; height: auto; }
+  .caso-mini h3 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; margin: 0; }
+  .caso-mini p { margin: 0; font-size: 15px; line-height: 1.5; color: #C9C4B2; }
+  @media (max-width: 900px) {
+    .casos-grid { grid-template-columns: 1fr; }
+    .caso-mini { grid-template-columns: 100px minmax(0, 1fr); padding: 20px; } .caso-mini .cifra small { font-size: 11px; }
+    .caso-mini .cifra { font-size: 42px; }
+  }
+
+  /* Cómo trabajo: móvil inclinado con la conversación por pasos */
+  .trabajo { background: #FAF8F1; padding: clamp(36px, 4vw, 52px) 6%; overflow: hidden; }
+  .tr-grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 40px 56px; align-items: center; }
+  .tr-pasos { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 6px; }
+  .tr-paso-btn {
+    all: unset;
+    box-sizing: border-box;
+    width: 100%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(19,20,31,0.1);
+    background: #FFFFFF;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .tr-paso-btn:hover { border-color: rgba(19,20,31,0.3); transform: translateX(4px); }
+  .tr-paso-btn:focus-visible { outline: 2px solid #13141F; outline-offset: 3px; }
+  .tr-num { flex-shrink: 0; width: 30px; height: 30px; font-size: 14px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; border: 1px solid rgba(19,20,31,0.25); }
+  .tr-paso-btn b { display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 16px; }
+  .tr-paso-btn small { font-size: 13px; color: #5C5E6B; }
+  .tr-paso-btn[aria-pressed="true"] { background: #13141F; color: #F2EFE3; border-color: #13141F; }
+  .tr-paso-btn[aria-pressed="true"] small { color: #C9C4B2; }
+  .tr-paso-btn[aria-pressed="true"] .tr-num { background: #F2EFE3; color: #13141F; border-color: #F2EFE3; }
+  .tr-precio { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .tr-precio li { border: 1px solid rgba(19,20,31,0.3); border-radius: 100px; padding: 9px 16px; font-size: 14px; font-weight: 600; }
+
+  .movil-escena { perspective: 1600px; display: flex; justify-content: center; padding: 10px 0; }
+  .movil {
+    position: relative;
+    width: 320px;
+    padding: 10px;
+    border-radius: 46px;
+    background: linear-gradient(145deg, #2A2C3D, #0A0A16 60%);
+    box-shadow: inset 0 0 0 2px rgba(242,239,227,0.08), 30px 40px 60px -24px rgba(19,20,31,0.55), 8px 12px 24px -10px rgba(19,20,31,0.35);
+    transform: rotateY(-16deg) rotateX(6deg) rotateZ(3deg);
+    transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .movil:hover { transform: rotateY(-8deg) rotateX(3deg) rotateZ(1.5deg); }
+  .movil-isla { position: absolute; top: 17px; left: 50%; width: 78px; height: 21px; margin-left: -39px; border-radius: 100px; background: #0A0A16; z-index: 3; }
+  .wa {
+    position: relative;
+    border-radius: 34px;
+    overflow: hidden;
+    background: #EFEAE2;
+    font-family: -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    height: 560px;
+  }
+  .wa-cab { display: flex; align-items: center; gap: 10px; background: #008069; color: #FFFFFF; padding: 40px 12px 8px; flex-shrink: 0; }
+  .wa-avatar { width: 42px; height: 42px; border-radius: 50%; flex-shrink: 0; background: radial-gradient(circle at 50% 50%, #FFFFFF 0, #F2EFE3 14%, rgba(242,239,227,0.75) 26%, rgba(242,239,227,0.35) 40%, rgba(242,239,227,0.08) 54%, rgba(242,239,227,0) 64%), #13141F; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.12); }
+  .wa-cab b { display: block; font-size: 15px; font-weight: 600; }
+  .wa-cab small { font-size: 12px; }
+  .wa-cab em { margin-left: auto; font-style: normal; font-size: 11px; font-weight: 600; background: rgba(0,0,0,0.25); padding: 3px 9px; border-radius: 100px; }
+  .wa-chat {
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+    padding: 10px 10px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 5px;
+    background-color: #EFEAE2;
+    background-image: radial-gradient(rgba(19,20,31,0.05) 1px, transparent 1px);
+    background-size: 14px 14px;
+  }
+  .wa-chat > [data-paso] { display: none; }
+  .wa-chat > .wa-visible { display: flex; }
+  .wa-chat > .wa-msg.wa-visible { display: block; }
+  .wa-chat > .wa-entra { animation: waEntra 0.45s cubic-bezier(0.16, 1, 0.3, 1) both; }
+  .wa-tu.wa-entra { transform-origin: bottom right; }
+  .wa-yo.wa-entra { transform-origin: bottom left; }
+  @keyframes waEntra { from { opacity: 0; transform: translateY(12px) scale(0.94); } to { opacity: 1; transform: none; } }
+  .wa-paso { justify-content: center; margin: 6px 0 2px; }
+  .wa-paso span { background: #FFFFFF; color: #54656F; font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 8px; box-shadow: 0 1px 0.5px rgba(11,20,26,0.13); }
+  .wa-msg { position: relative; max-width: 86%; padding: 6px 8px 8px; border-radius: 8px; box-shadow: 0 1px 0.5px rgba(11,20,26,0.13); font-size: 13.5px; line-height: 1.38; color: #111B21; flex-shrink: 0; }
+  .wa-msg p { margin: 0; padding-right: 52px; }
+  .wa-tu { align-self: flex-end; background: #D9FDD3; border-top-right-radius: 0; }
+  .wa-yo { align-self: flex-start; background: #FFFFFF; border-top-left-radius: 0; }
+  .wa-h { position: absolute; right: 7px; bottom: 4px; font-size: 11px; color: #56656E; display: inline-flex; align-items: center; gap: 3px; }
+  .wa-chk { color: #53BDEB; transition: color 0.4s ease; }
+  .wa-gris .wa-chk { color: #8696A0; }
+  .wa-doc { display: flex; align-items: center; gap: 10px; background: #F5F6F6; border-radius: 6px; padding: 8px; margin-bottom: 6px; }
+  .wa-doc b { display: block; font-size: 13px; font-weight: 600; }
+  .wa-doc small { font-size: 11px; color: #56656E; }
+  .wa-escribe { align-self: flex-start; background: #FFFFFF; border-radius: 8px; border-top-left-radius: 0; padding: 11px 13px; display: flex; gap: 4px; box-shadow: 0 1px 0.5px rgba(11,20,26,0.13); animation: waEntra 0.3s ease both; flex-shrink: 0; }
+  .wa-escribe i { width: 7px; height: 7px; border-radius: 50%; background: #8696A0; animation: waPunto 1.1s infinite ease-in-out; }
+  .wa-escribe i:nth-child(2) { animation-delay: 0.15s; }
+  .wa-escribe i:nth-child(3) { animation-delay: 0.3s; }
+  @keyframes waPunto { 0%, 60%, 100% { opacity: 0.35; transform: translateY(0); } 30% { opacity: 1; transform: translateY(-3px); } }
+  .wa-pie { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 14px 16px; background: #F0F2F5; flex-shrink: 0; }
+  .wa-nav { all: unset; cursor: pointer; width: 40px; height: 40px; border-radius: 50%; background: #008069; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 18px; transition: opacity 0.2s ease, transform 0.2s ease; }
+  .wa-nav:hover { transform: scale(1.06); }
+  .wa-nav:focus-visible { outline: 2px solid #13141F; outline-offset: 2px; }
+  .wa-nav[disabled] { opacity: 0.3; cursor: default; transform: none; }
+  .wa-cuenta { font-size: 13px; color: #54656F; }
+  @media (max-width: 900px) {
+    .tr-grid { grid-template-columns: minmax(0, 1fr); }
+    .tr-grid > * { min-width: 0; }
+    .movil { transform: rotateY(-8deg) rotateZ(2deg); width: min(310px, 82vw); }
+    .wa { height: 520px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .movil, .movil:hover { transform: none; }
+  }
+
+  /* Preguntas */
+  .faq { background: #F2EFE3; padding: clamp(48px, 5vw, 72px) 6% 0; }
+  .faq .wrap { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 32px 64px; align-items: start; }
+  .faq-cta { margin-top: 28px; }
+  .faq-list { border-top: 1px solid rgba(19,20,31,0.16); }
+  .faq details { border-bottom: 1px solid rgba(19,20,31,0.16); }
+  .faq summary {
+    list-style: none;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    font-family: 'Space Grotesk', sans-serif;
     font-weight: 600;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-    color: #9A9CA8;
+    font-size: 19px;
+    color: #13141F;
   }
-  @media (max-width: 640px) {
-    .automations-banner { padding: 48px 28px; }
-    .automations-stats { gap: 20px; }
-    .automations-stats .divider { display: none; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary svg { flex-shrink: 0; transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
+  .faq details[open] summary svg { transform: rotate(45deg); }
+  .faq details p { font-size: 16px; line-height: 1.65; color: #3D3F4C; margin: 0 0 24px; max-width: 640px; }
+  @media (max-width: 860px) {
+    .faq .wrap { grid-template-columns: 1fr; }
+  }
+
+  /* Footer: cierre grande */
+  footer {
+    position: relative;
+    background: #0A0A16;
+    color: #F2EFE3;
+    padding: clamp(160px, 13vw, 190px) 6% 28px;
+    overflow: hidden;
+  }
+  footer::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url(uploads/hero-humo-poster.webp) center / cover no-repeat; -webkit-mask-image: linear-gradient(180deg, transparent 0, transparent 80px, #000 260px); mask-image: linear-gradient(180deg, transparent 0, transparent 80px, #000 260px);
+    opacity: 0.28;
+  }
+  footer::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, #F2EFE3 0, rgba(242,239,227,0.999) 10px, rgba(242,239,227,0.99) 20px, rgba(242,239,227,0.969) 30px, rgba(242,239,227,0.934) 40px, rgba(242,239,227,0.882) 50px, rgba(242,239,227,0.815) 60px, rgba(242,239,227,0.736) 70px, rgba(242,239,227,0.646) 80px, rgba(242,239,227,0.549) 90px, rgba(242,239,227,0.451) 100px, rgba(242,239,227,0.354) 110px, rgba(242,239,227,0.264) 120px, rgba(242,239,227,0.185) 130px, rgba(242,239,227,0.118) 140px, rgba(242,239,227,0.066) 150px, rgba(242,239,227,0.031) 160px, rgba(242,239,227,0.01) 170px, rgba(242,239,227,0.001) 180px, rgba(242,239,227,0) 190px), linear-gradient(180deg, rgba(10,10,22,0.35) 0%, #0A0A16 88%);
+  }
+  .pie { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; }
+  .pie h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: clamp(48px, 7vw, 104px);
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    margin: 0;
+  }
+  .pie-fila { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px 32px; flex-wrap: wrap; margin-top: 32px; }
+  .pie-fila p { font-size: 19px; line-height: 1.5; color: #C9C4B2; max-width: 460px; margin: 0; }
+  .pie-contactos { display: flex; gap: 14px 28px; flex-wrap: wrap; margin-top: 40px; font-size: 16px; }
+  .pie-contactos a { color: #F2EFE3; text-decoration: none; border-bottom: 1px solid rgba(242,239,227,0.3); padding-bottom: 4px; transition: border-color 0.25s ease; }
+  .pie-contactos a:hover { color: #FFFFFF; border-color: #F2EFE3; }
+  .pie-legal { margin-top: 48px; padding-top: 22px; border-top: 1px solid rgba(242,239,227,0.14); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 14px; color: #C9C4B2; }
+  .pie-legal a { color: #C9C4B2; }
+  .pie-legal a:hover { color: #F2EFE3; }
+  .pie-marca { display: flex; align-items: center; }
+  .pie-marca img { height: 48px; width: auto; }
+  .pie-marca img.wordmark { margin-left: -60px; }
+  @media (max-width: 560px) {
+    .pie-fila p { font-size: 17px; }
+    .pie-contactos { flex-direction: column; align-items: flex-start; }
   }
 
   @media (max-width: 640px) {
-    .navbar .brand img { height: 52px; }
-    .navbar .brand img.wordmark { margin-left: -65px; }
+    .navbar .brand img { height: 46px; }
+    .navbar .brand img.wordmark { margin-left: -58px; }
     .nav-links { gap: 16px; }
     .nav-links a { font-size: 12px; }
-    #preloader img { height: 260px; }
-    .automations { padding: 70px 6%; }
   }
   @media (max-width: 440px) {
     .navbar { padding: 16px 5%; }
     .navbar .brand img { height: 34px; }
     .navbar .brand img.wordmark { margin-left: -42px; }
-    .nav-links { gap: 10px; }
-    .nav-links a { font-size: 11px; }
+    .nav-links { gap: 4px; flex-wrap: nowrap; }
+    .nav-links a { font-size: 14px; padding: 12px 8px; }
+    .nav-links a[href="#como-trabajo"], .nav-links .nav-contacto { display: none; }
+    .nav-links .nav-wa { display: inline-block !important; background: #F2EFE3; color: #13141F; border-radius: 100px; padding: 10px 16px; margin-left: 4px; font-weight: 600; }
   }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+    html { scroll-behavior: auto; }
+  }
+
+  /* Logo de malia recortado: más nítido */
+  .navbar .brand, .site-header .brand { gap: 8px; }
+  .navbar .brand img, .site-header .brand img { height: 54px; width: auto; margin: -7px 0; }
+  .navbar .brand img.wordmark, .site-header .brand img.wordmark { height: 24px; margin-left: 0; }
+  .pie-marca { gap: 8px; }
+  .pie-marca img { height: 60px; width: auto; margin: -8px 0; }
+  .pie-marca img.wordmark { height: 28px; margin: 0; }
+  @media (max-width: 640px) {
+    .navbar .brand img, .site-header .brand img { height: 44px; }
+    .navbar .brand img.wordmark, .site-header .brand img.wordmark { height: 20px; }
+  }
+  @media (max-width: 440px) {
+    .navbar .brand, .site-header .brand { gap: 8px; }
+    .navbar .brand img, .site-header .brand img { height: 38px; }
+    .navbar .brand img.wordmark, .site-header .brand img.wordmark { height: 17px; }
+  }
+
+  /* Firma de Manuel con enlace a LinkedIn */
+  .pie-top { display: block; }
+  .firma { display: inline-flex; align-items: center; gap: 14px; margin-top: 36px; padding: 10px 18px 10px 10px; border: 1px solid rgba(242,239,227,0.18); border-radius: 100px; text-decoration: none; color: #F2EFE3; transition: border-color 0.3s ease, background-color 0.3s ease; max-width: 100%; }
+  .firma:hover { color: #F2EFE3; border-color: rgba(242,239,227,0.45); background: rgba(242,239,227,0.04); }
+  .firma:focus-visible { outline: 2px solid #F2EFE3; outline-offset: 4px; }
+  .firma-foto { flex-shrink: 0; width: 52px; height: 52px; border-radius: 50%; background: #E4DFCC center / cover no-repeat; color: #13141F; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 17px; }
+  img.firma-foto { object-fit: cover; display: block; }
+  .firma-txt { display: flex; flex-direction: column; min-width: 0; }
+  .firma-txt b { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 17px; }
+  .firma-txt small { font-size: 14px; color: #C9C4B2; }
+  .firma-li { flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; margin-left: 12px; padding-left: 16px; border-left: 1px solid rgba(242,239,227,0.18); font-size: 14px; font-weight: 600; }
+  @media (max-width: 560px) { .firma { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 4px 14px; border-radius: 20px; padding: 12px 16px 12px 12px; } .firma-foto { grid-row: span 2; } .firma-li { grid-column: 2; margin: 2px 0 0; padding: 0; border-left: 0; } }
+
+  /* Revisión técnica 2026-11-27 */
+  .saltar { position: absolute; left: 12px; top: -60px; z-index: 300; background: #F2EFE3; color: #13141F; padding: 10px 16px; border-radius: 100px; font-weight: 600; text-decoration: none; transition: top 0.2s ease; }
+  .saltar:focus { top: 12px; }
+  .navbar:focus-within { transform: none; }
+  .navbar .brand { text-decoration: none; }
+  .caso-mini .caso-nombre { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; }
+  .mini-logo img.bh { width: 150px; }
+  .cinta-pausa { margin-left: 10px; font: inherit; font-size: 13px; font-weight: 600; color: #4A4C59; background: transparent; border: 1px solid rgba(19,20,31,0.25); border-radius: 100px; padding: 3px 12px; cursor: pointer; vertical-align: middle; }
+  .cinta-pausa:hover { border-color: rgba(19,20,31,0.5); }
+  .marquee.pausada .marquee-track { animation-play-state: paused; }
+  .wa-pausa { all: unset; cursor: pointer; font-size: 12px; font-weight: 600; color: #008069; padding: 6px 8px; }
+  .wa-pausa:focus-visible { outline: 2px solid #13141F; outline-offset: 2px; }
+  .wa-pausa[hidden] { display: none; }
+  .ahorro small { font-size: 13px; color: #5C5E6B; }
+  @media (prefers-reduced-motion: reduce) { .cinta-pausa { display: none; } }
+
+  /* Firma: arreglo móvil */
+  .firma picture { display: contents; }
+  @media (max-width: 560px) {
+    .firma { display: grid; grid-template-columns: 52px minmax(0, 1fr); align-items: center; }
+    .firma .firma-foto { grid-column: 1; grid-row: 1 / span 2; }
+    .firma .firma-txt { grid-column: 2; grid-row: 1; }
+    .firma .firma-li { grid-column: 2; grid-row: 2; }
+    .firma-txt b { font-size: 16px; }
+    .firma-txt small { font-size: 13px; }
+  }
+
+  /* Polish 2026-11-27 */
+  h1, h2, h3, .sec-title { text-wrap: balance; }
+  p, li, small { text-wrap: pretty; }
+  .caso-mini .cifra small { display: block; font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0; color: #C9C4B2; margin-top: 6px; line-height: 1.2; }
+  .tr-precio li { border: 0; border-radius: 0; padding: 0 0 0 18px; position: relative; color: #3D3F4C; font-weight: 600; }
+  .tr-precio li::before { content: ""; position: absolute; left: 0; top: 50%; width: 8px; height: 8px; margin-top: -4px; border-radius: 50%; background: #13141F; }
+  .tr-precio { gap: 8px 22px; }
 </style>
 </head>
 <body>
 
-<div id="preloader">
-  <picture><source srcset="uploads/avatar-round-6b2aa1c8.webp" type="image/webp"><img src="uploads/avatar-round-6b2aa1c8.png" alt="malia" width="800" height="800" fetchpriority="high"></picture>
-</div>
-
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <nav class="navbar" id="navbar">
-  <div class="brand">
-    <picture><source srcset="uploads/logo-inverted.webp" type="image/webp"><img src="uploads/logo-inverted.png" alt="malia" width="200" height="200"></picture>
-    <picture><source srcset="uploads/malia-wordmark-blanco.webp" type="image/webp"><img class="wordmark" src="uploads/malia-wordmark-blanco.png" alt="malia" width="1584" height="396"></picture>
-  </div>
+  <a class="brand" href="/" aria-label="malia, inicio">
+    <picture><source srcset="uploads/malia-esfera-120.webp" type="image/webp"><img src="uploads/malia-esfera-120.png" alt="" width="120" height="119"></picture>
+    <picture><source srcset="uploads/malia-wordmark-recorte.webp" type="image/webp"><img class="wordmark" src="uploads/malia-wordmark-recorte.png" alt="" width="402" height="126"></picture>
+  </a>
   <div class="nav-links">
-    <a href="#servicios">Servicios</a>
+    <a href="#como-trabajo">Cómo trabajo</a>
     <a href="#casos">Casos</a>
-    <a href="/automatizaciones">Automatizaciones</a>
     <a href="/blog">Blog</a>
-    <a href="#contacto">Contacto</a>
+    <a href="#contacto" class="nav-contacto">Contacto</a>
+    <a class="nav-wa" href="https://wa.me/34611459336?text=Hola%20Manuel%2C%20tengo%20un%20negocio%20y%20quiero%20saber%20qu%C3%A9%20podr%C3%ADa%20automatizar." target="_blank" rel="noopener">WhatsApp</a>
   </div>
 </nav>
 
+<main id="contenido">
 <section class="hero">
-  <video src="uploads/2.mp4" poster="uploads/avatar-round-6b2aa1c8.webp" muted loop playsinline webkit-playsinline="true" autoplay preload="auto"></video>
+  <video data-src="uploads/2.mp4" data-src-movil="uploads/2-movil.mp4" poster="uploads/hero-humo-poster.webp" muted loop playsinline webkit-playsinline="true" preload="none" aria-hidden="true"></video>
   <div class="overlay-1"></div>
   <div class="overlay-2"></div>
   <div class="divider-h"></div>
@@ -594,18 +778,30 @@
   <div class="content">
     <div>
       <h1>Automatiza lo repetitivo, y dedica tu tiempo a hacer crecer tu negocio.</h1>
-      <p>Diseñamos flujos de IA a medida para comercios, hostelería y servicios.</p>
+      <p>Monto automatizaciones con IA a medida para comercios, hostelería y servicios.</p>
+      <a class="btn-light" href="https://wa.me/34611459336?text=Hola%20Manuel%2C%20tengo%20un%20negocio%20y%20quiero%20saber%20qu%C3%A9%20podr%C3%ADa%20automatizar." target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10.5h6M9 13.5h4"/></svg>Escríbeme por WhatsApp</a>
+      <p class="hero-note">Te atiendo yo, <a href="https://www.linkedin.com/in/manuel-malia-vidal-921778224" target="_blank" rel="noopener">Manuel</a> · primera consulta gratis</p>
     </div>
   </div>
 </section>
 
-<section class="logos-strip" id="casos">
-  <p class="logos-heading">Nuestros clientes:</p>
+<section class="logos-strip" id="clientes">
+  <p class="logos-heading">Negocios que ya trabajan con malia <button type="button" class="cinta-pausa" aria-pressed="false">Pausar</button></p>
   <div class="marquee">
     <div class="marquee-track">
       <div class="marquee-item"><picture><source srcset="uploads/motodest.webp" type="image/webp"><img class="marquee-logo is-large" src="uploads/motodest.png" alt="Motodest" loading="lazy" width="500" height="353"></picture></div>
-      <div class="marquee-item"><picture><source srcset="uploads/mavimar.webp" type="image/webp"><img class="marquee-logo" src="uploads/mavimar.png" alt="Mavimar Consultores" loading="lazy" width="500" height="282"></picture></div>
-      <div class="marquee-item"><picture><source srcset="uploads/vidal-malia.webp" type="image/webp"><img class="marquee-logo" src="uploads/vidal-malia.png" alt="Vidal Malia" loading="lazy" width="500" height="373"></picture></div>
+      <div class="marquee-item"><picture><source srcset="uploads/mavimar.webp" type="image/webp"><img class="marquee-logo m-mav" src="uploads/mavimar.png" alt="Mavimar Consultores" loading="lazy" width="500" height="282"></picture></div>
+      <div class="marquee-item"><picture><source srcset="uploads/vidal-malia.webp" type="image/webp"><img class="marquee-logo m-vid" src="uploads/vidal-malia.png" alt="Vidal Malia" loading="lazy" width="500" height="373"></picture></div>
+      <div class="marquee-item"><img class="marquee-logo is-wide" src="uploads/barbatehomes-logo.webp" alt="BarbateHomes" loading="lazy" width="720" height="125"></div>
+      <div class="marquee-item"><img class="marquee-logo is-wide is-svg" src="uploads/barlovento-logo.svg" alt="Pescados Barlovento" loading="lazy" width="383" height="123"></div>
+      <div class="marquee-item"><img class="marquee-logo is-wide" src="uploads/rosado-logo.png" alt="Pescados Rosado" loading="lazy" width="667" height="215"></div>
+    
+      <div class="marquee-item" aria-hidden="true"><picture><source srcset="uploads/motodest.webp" type="image/webp"><img class="marquee-logo is-large" src="uploads/motodest.png" alt="" loading="lazy" width="500" height="353"></picture></div>
+      <div class="marquee-item" aria-hidden="true"><picture><source srcset="uploads/mavimar.webp" type="image/webp"><img class="marquee-logo m-mav" src="uploads/mavimar.png" alt="" loading="lazy" width="500" height="282"></picture></div>
+      <div class="marquee-item" aria-hidden="true"><picture><source srcset="uploads/vidal-malia.webp" type="image/webp"><img class="marquee-logo m-vid" src="uploads/vidal-malia.png" alt="" loading="lazy" width="500" height="373"></picture></div>
+      <div class="marquee-item" aria-hidden="true"><img class="marquee-logo is-wide" src="uploads/barbatehomes-logo.webp" alt="" loading="lazy" width="720" height="125"></div>
+      <div class="marquee-item" aria-hidden="true"><img class="marquee-logo is-wide is-svg" src="uploads/barlovento-logo.svg" alt="" loading="lazy" width="383" height="123"></div>
+      <div class="marquee-item" aria-hidden="true"><img class="marquee-logo is-wide" src="uploads/rosado-logo.png" alt="" loading="lazy" width="667" height="215"></div>
     </div>
   </div>
 </section>
@@ -613,118 +809,320 @@
 <section class="problema" id="servicios">
   <div class="bg"></div>
   <div class="problema-grid">
-    <div class="divider-h"></div>
-    <div class="divider-v"></div>
-
-    <div class="problema-cell reveal" id="problemaHeadline">
-      <h2>Lo mismo, a mano, todos los días — ¿cuánto tiempo más vas a perder así?</h2>
-    </div>
-
     <div class="problema-cell">
-      <div class="advantages-grid">
-        <div class="advantage">
-          <span class="advantage-num">01</span>
-          <h3>Ahorra tiempo</h3>
-          <p>Menos tareas repetitivas, más horas libres cada semana.</p>
-        </div>
-        <div class="advantage">
-          <span class="advantage-num">02</span>
-          <h3>Menos errores</h3>
-          <p>Corregir errores también cuesta tiempo. La IA no se olvida ni se despista.</p>
-        </div>
-        <div class="advantage">
-          <span class="advantage-num">03</span>
-          <h3>Disponible 24/7</h3>
-          <p>Atiende a tus clientes sin que tengas que estar tú pendiente a todas horas.</p>
-        </div>
-        <div class="advantage">
-          <span class="advantage-num">04</span>
-          <h3>Crece sin contratar</h3>
-          <p>Haces más en el mismo tiempo, sin ampliar plantilla.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="problema-cell">
-      <span class="kicker">Con qué trabajamos</span>
-      <div class="stack-list">
-        <div class="tool">
-          <span class="chip"><picture><source srcset="uploads/tool-n8n.webp" type="image/webp"><img src="uploads/tool-n8n.png" alt="" loading="lazy" width="120" height="83"></picture></span>
-          <span>n8n</span>
-        </div>
-        <div class="tool">
-          <span class="chip"><picture><source srcset="uploads/tool-easypanel.webp" type="image/webp"><img src="uploads/tool-easypanel.png" alt="" loading="lazy" width="120" height="120"></picture></span>
-          <span>Easypanel</span>
-        </div>
-        <div class="tool">
-          <span class="chip"><img src="uploads/tool-hostinger.png" alt="" loading="lazy" width="173" height="95"></span>
-          <span>Hostinger</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="problema-cell bottom">
+      <h2 class="sec-title">¿Cuántas horas a la semana se te van en esto?</h2>
       <p>La mayoría de pymes no tienen un problema de falta de clientes — tienen un problema de falta de tiempo. Diseñamos automatizaciones de IA a medida que se encargan de lo repetitivo.</p>
+      <div class="ahorro">
+        <strong>1.000</strong>
+        <p>facturas al mes que Pescados Rosado ya no teclea a mano.</p>
+        <small>La IA las lee y una persona solo da el visto bueno.</small>
+      </div>
       <a class="btn-outline" href="#contacto">Cuéntanos tu caso →</a>
     </div>
+
+    <div class="problema-cell">
+      <table class="comparativa">
+        <caption class="sr-only">Cómo se hace cada tarea a mano y cómo se hace con malia</caption>
+        <thead><tr><th scope="col">A mano</th><th scope="col">Con malia</th></tr></thead>
+        <tbody>
+          <tr><td>Teclear cada factura de compra en la contabilidad, una a una, todos los días.</td><td>Unas 35 facturas al día se leen solas. Tú solo das el visto bueno.<span class="quien">Así lo hace Pescados Rosado</span></td></tr>
+          <tr><td>Pasar nóminas, facturas y extractos del banco a la contabilidad de cada cliente.</td><td>La IA lo deja preparado para CeConta y la gestoría solo revisa. Ya lleva 24 empresas.<span class="quien">Así lo hacen Mavimar Consultores y Vidal Malia</span></td></tr>
+          <tr><td>Rellenar los mismos papeles en cada venta y copiar los datos del cliente de un programa a otro.</td><td>Con un botón salen la carta de entrega y el mandato en PDF, y el cliente se da de alta solo, sin duplicados.<span class="quien">Así lo hace MOTODEST</span></td></tr>
+          <tr><td>Encargar una web, esperar y depender de alguien para cada cambio.</td><td>Una web hecha con IA y un panel para cambiarla tú, sin tocar código.<span class="quien">Así lo hace BarbateHomes · <a href="https://barbatehomes.es" target="_blank" rel="noopener">ver su web</a></span></td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
 
-<section class="automations" id="automatizaciones-destacadas">
-  <div class="automations-banner">
-    <span class="kicker">Automatizaciones reales</span>
-    <h2>Esto no es una demo — esto ya está funcionando.</h2>
-    <p>Documentos que se rellenan solos, un blog que se escribe casi sin nosotros, un vigilante que no duerme. Entra en la biblioteca y mira el flujo completo de cada una.</p>
-    <div class="automations-stats">
-      <div><strong>11</strong><span>Automatizaciones</span></div>
-      <div class="divider"></div>
-      <div><strong>3</strong><span>Proyectos</span></div>
-      <div class="divider"></div>
-      <div><strong>n8n + IA</strong><span>Stack</span></div>
+<section class="casos" id="casos">
+  <div class="wrap">
+    <h2 class="sec-title">Ya funciona en negocios como el tuyo.</h2>
+    <p class="sec-lead">Lo que hace cada automatización hoy. Pulsa un negocio para verlo en grande.</p>
+    <div class="casos-grid">
+      <div class="caso-destacado" id="casoDestacado" aria-live="polite">
+        <div class="caso-cuerpo">
+          <div class="caso-logo-d"><img src="uploads/rosado-logo.png" alt="Pescados Rosado" width="667" height="215"><img src="uploads/barlovento-logo.svg" alt="Pescados Barlovento" width="383" height="123" class="bv"></div>
+          <div class="cifra">35</div>
+          <div class="cap">facturas al día, leídas por IA</div>
+          <ol class="flujo" aria-label="Cómo funciona">
+            <li><span>Factura en PDF</span></li>
+            <li><span>La IA la lee</span></li>
+            <li><span class="persona">Una persona aprueba</span></li>
+            <li><span>Holded</span></li>
+          </ol>
+          <p>Pescados Rosado, mayorista de pescado: nada entra en la contabilidad sin que alguien lo apruebe, y si un día no llega ninguna factura, avisa a las 20:00.</p>
+        </div>
+      </div>
+      <div class="casos-lista" id="casosLista">
+        <button type="button" class="caso-mini" data-caso="motodest"><span class="cifra">6<small>automatizaciones</small></span><span class="mini-logo"><img src="uploads/motodest-recorte.png" alt="" width="529" height="88" class="mg"></span><span class="sr-only">MOTODEST</span><p>Documentos de venta en PDF con un botón y clientes dados de alta solos en Odoo.</p></button>
+        <button type="button" class="caso-mini" data-caso="mavimar"><span class="cifra">24<small>empresas</small></span><span class="mini-logo"><img class="claro" src="uploads/mavimar-claro.png" alt="" width="612" height="187"><img src="uploads/vidal-malia-recorte.png" alt="" width="512" height="356" class="vm"></span><span class="sr-only">Mavimar y Vidal Malia</span><p>Empresas cuya contabilidad lee la IA y deja preparada para CeConta.</p></button>
+        <button type="button" class="caso-mini" data-caso="barbatehomes"><span class="cifra">21<small>inmuebles</small></span><span class="mini-logo"><img src="uploads/barbatehomes-logo.webp" alt="" width="720" height="125" class="bh"></span><span class="sr-only">BarbateHomes</span><p>Inmuebles en una web hecha con IA, que la agencia cambia desde un panel.</p></button>
+      </div>
     </div>
-    <a class="btn-light" href="/automatizaciones">Ver la biblioteca completa →</a>
   </div>
 </section>
+
+<section class="trabajo" id="como-trabajo">
+  <div class="wrap tr-grid">
+    <div class="tr-texto">
+      <h2 class="sec-title">Tú cuentas el problema. Yo hago el resto.</h2>
+      <p class="sec-lead">Todo empieza con un WhatsApp. Pulsa cada paso para ver cómo suele ir.</p>
+      <ol class="tr-pasos">
+        <li><button type="button" class="tr-paso-btn" data-ir="1" aria-pressed="true"><span class="tr-num">1</span><span><b>Me escribes</b><small>Por WhatsApp, con tus palabras.</small></span></button></li>
+        <li><button type="button" class="tr-paso-btn" data-ir="2" aria-pressed="false"><span class="tr-num">2</span><span><b>Vemos la tarea</b><small>Primera consulta gratis.</small></span></button></li>
+        <li><button type="button" class="tr-paso-btn" data-ir="3" aria-pressed="false"><span class="tr-num">3</span><span><b>Te dibujo el plan</b><small>Con presupuesto cerrado.</small></span></button></li>
+        <li><button type="button" class="tr-paso-btn" data-ir="4" aria-pressed="false"><span class="tr-num">4</span><span><b>Lo monto y lo probamos</b><small>Con casos reales tuyos.</small></span></button></li>
+        <li><button type="button" class="tr-paso-btn" data-ir="5" aria-pressed="false"><span class="tr-num">5</span><span><b>Funciona solo</b><small>Y lo mantengo yo.</small></span></button></li>
+      </ol>
+      <ul class="tr-precio">
+        <li>Presupuesto cerrado</li>
+        <li>Cuota fija al mes</li>
+        <li>Sin licencias que suban</li>
+      </ul>
+    </div>
+    <div class="movil-escena">
+      <div class="movil">
+        <div class="movil-isla" aria-hidden="true"></div>
+        <div class="wa">
+          <div class="wa-cab">
+            <span class="wa-avatar" aria-hidden="true"></span>
+            <span><b>Manuel · malia</b><small>en línea</small></span>
+            <em>Ejemplo</em>
+          </div>
+          <div class="wa-chat"><div data-paso="1" class="wa-paso"><span>Paso 1 · Me escribes</span></div><div data-paso="1" class="wa-msg wa-tu"><p>Hola Manuel, tengo un negocio y pierdo horas cada semana con tareas repetitivas: papeles, pedidos, contestar siempre lo mismo… ¿Se puede automatizar?</p><span class="wa-h">10:02<svg class="wa-chk" width="16" height="11" viewBox="0 0 16 11" aria-hidden="true"><path d="M11.1 1 4.9 7.9 2.4 5.4M15 1 8.8 7.9 7.9 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div data-paso="1" class="wa-msg wa-yo"><p>¡Hola! Casi seguro que sí. ¿Lo vemos juntos esta semana? La primera consulta es gratis.</p><span class="wa-h">10:14</span></div><div data-paso="2" class="wa-paso"><span>Paso 2 · Vemos la tarea</span></div><div data-paso="2" class="wa-msg wa-tu"><p>Perfecto. Te enseño cómo lo hago ahora y qué programas uso.</p><span class="wa-h">12:31<svg class="wa-chk" width="16" height="11" viewBox="0 0 16 11" aria-hidden="true"><path d="M11.1 1 4.9 7.9 2.4 5.4M15 1 8.8 7.9 7.9 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div data-paso="2" class="wa-msg wa-yo"><p>Genial. Lo monto sobre lo que ya usas, no tienes que cambiar nada.</p><span class="wa-h">12:33</span></div><div data-paso="3" class="wa-paso"><span>Paso 3 · Te dibujo el plan</span></div><div data-paso="3" class="wa-msg wa-yo"><div class="wa-doc"><svg width="26" height="30" viewBox="0 0 26 30" aria-hidden="true"><path d="M3 1h13l7 7v19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="#E8EAED"/><path d="M16 1v7h7" fill="#C5C9CF"/><rect x="5" y="16" width="16" height="7" rx="1.5" fill="#E2483D"/><text x="13" y="21.6" font-family="Arial" font-size="5.5" font-weight="700" fill="#fff" text-anchor="middle">PDF</text></svg><span><b>Plan y presupuesto.pdf</b><small>2 páginas · PDF</small></span></div><p>Esto es lo que se automatiza y lo que cuesta. Precio cerrado, sin sorpresas.</p><span class="wa-h">17:40</span></div><div data-paso="3" class="wa-msg wa-tu"><p>Adelante, vamos con ello.</p><span class="wa-h">18:05<svg class="wa-chk" width="16" height="11" viewBox="0 0 16 11" aria-hidden="true"><path d="M11.1 1 4.9 7.9 2.4 5.4M15 1 8.8 7.9 7.9 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div data-paso="4" class="wa-paso"><span>Paso 4 · Lo monto y lo probamos</span></div><div data-paso="4" class="wa-msg wa-yo"><p>Ya está listo. ¿Lo probamos con casos reales de tu negocio?</p><span class="wa-h">09:20</span></div><div data-paso="4" class="wa-msg wa-tu"><p>Funciona. Lo que antes me llevaba horas ahora se hace solo.</p><span class="wa-h">11:47<svg class="wa-chk" width="16" height="11" viewBox="0 0 16 11" aria-hidden="true"><path d="M11.1 1 4.9 7.9 2.4 5.4M15 1 8.8 7.9 7.9 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div data-paso="5" class="wa-paso"><span>Paso 5 · Funciona solo</span></div><div data-paso="5" class="wa-msg wa-yo"><p>Me alegro. Lo reviso dos días por semana y, si algo falla, lo arreglo yo.</p><span class="wa-h">11:52</span></div></div>
+          <div class="wa-pie">
+            <button type="button" class="wa-nav" data-mover="-1" aria-label="Paso anterior">←</button>
+            <span class="wa-cuenta" aria-live="polite">Paso <b>1</b> de 5</span>
+            <button type="button" class="wa-pausa">Pausar</button>
+            <button type="button" class="wa-nav" data-mover="1" aria-label="Paso siguiente">→</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="preguntas">
+  <div class="wrap">
+    <div>
+      <h2 class="sec-title">Lo que suelen preguntarme.</h2>
+      <p class="sec-lead">¿Tienes otra duda? Escríbeme y te contesto yo, normalmente el mismo día laborable.</p>
+      <a class="btn-dark faq-cta" href="https://wa.me/34611459336?text=Hola%20Manuel%2C%20tengo%20una%20duda%20sobre%20automatizar%20mi%20negocio." target="_blank" rel="noopener">Pregúntame por WhatsApp</a>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>¿Cuánto cuesta?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>Depende de lo que haya que automatizar, por eso no hay una tarifa publicada. Lo que sí es cerrado es el presupuesto: después de ver la tarea contigo te digo exactamente cuánto cuesta montarla, antes de empezar. Después pagas una cuota mensual fija por el mantenimiento, siempre la misma. Y no hay licencias que suban con el uso: las automatizaciones corren en un servidor privado, no en una plataforma que te cobra por cada tarea que hace.</p>
+      </details>
+      <details>
+        <summary>¿Qué tareas se pueden automatizar?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>Casi cualquier tarea que hagas igual una y otra vez. Por ejemplo: pasar las facturas de compra a la contabilidad, como en Pescados Rosado; sacar en PDF los documentos de cada venta y dar de alta al cliente, como en MOTODEST; preparar la contabilidad para el programa de la gestoría, como en Mavimar y Vidal Malia; o mantener la web al día desde un panel, como en BarbateHomes. Si una tarea se repite y sigue unas reglas, lo normal es que se pueda. Y si no lo tengo claro, te lo digo en la primera consulta.</p>
+      </details>
+      <details>
+        <summary>¿Tengo que saber de tecnología?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>No. Me cuentas cómo trabajas hoy, con tus palabras, y yo me encargo de traducirlo. No tienes que aprender programas nuevos ni tocar nada técnico: tú ves el resultado, el documento ya hecho, el aviso que te llega o el dato donde tiene que estar. Y si algo no se entiende, te lo explico sin jerga.</p>
+      </details>
+      <details>
+        <summary>¿Tengo que cambiar de programa?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>No. La automatización se adapta a lo que ya usas, no al revés: Holded, Odoo, Notion, CeConta, tu correo… Trabajo con tus programas y con tu forma de hacer las cosas, en lugar de obligarte a una herramienta genérica que no encaja con tu negocio.</p>
+      </details>
+      <details>
+        <summary>¿Y si la IA se equivoca?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>Por eso, en lo delicado, la IA no decide sola. En la contabilidad, las facturas o los datos personales, la IA hace el trabajo pesado —leer, ordenar, rellenar— y una persona de tu negocio lo revisa y lo aprueba antes de que cuente. En Pescados Rosado, por ejemplo, ninguna factura entra en Holded sin que alguien le dé el visto bueno.</p>
+      </details>
+      <details>
+        <summary>¿Qué pasa con mis datos?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>Tus datos no acaban en una plataforma de terceros que cobra por uso: las automatizaciones corren en un servidor privado. Y cuando los datos no deben salir de tu oficina, como en una gestoría, la herramienta funciona en tu propio ordenador, sin conexión. Para Mavimar y Vidal Malia, incluso, hay un anonimizador que borra nombres, DNI, teléfonos y direcciones de un PDF antes de usarlo con IA.</p>
+      </details>
+      <details>
+        <summary>¿Quién lo arregla si algo falla?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p>Yo. Reviso las automatizaciones al menos dos días por semana y, si algo falla, lo arreglo yo, sin centralitas ni tickets. Además, muchas avisan solas: en Pescados Rosado, si un día no entra ninguna factura, llega un aviso a las 20:00. Y para cualquier duda, me escribes a mí por WhatsApp y te contesto, normalmente el mismo día laborable.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
 
 <footer id="contacto">
-  <div class="footer-top">
-    <div class="footer-brand">
-      <div class="footer-logo">
-        <picture><source srcset="uploads/logo-inverted.webp" type="image/webp"><img src="uploads/logo-inverted.png" alt="malia" loading="lazy" width="200" height="200"></picture>
-        <picture><source srcset="uploads/malia-wordmark-blanco.webp" type="image/webp"><img class="wordmark" src="uploads/malia-wordmark-blanco.png" alt="malia" loading="lazy" width="1584" height="396"></picture>
+  <div class="pie">
+    <div class="pie-top">
+      <div>
+    <h2>¿Hablamos?</h2>
+    <div class="pie-fila">
+      <p>Cuéntame qué tarea te quita más tiempo. La primera consulta es gratis y sin compromiso, y te contesto yo.</p>
+      <a class="btn-light" href="https://wa.me/34611459336?text=Hola%20Manuel%2C%20tengo%20un%20negocio%20y%20quiero%20saber%20qu%C3%A9%20podr%C3%ADa%20automatizar." target="_blank" rel="noopener">Escríbeme por WhatsApp →</a>
+    </div>
       </div>
-      <h3>¿Hablamos?</h3>
-      <p>Empieza a recuperar tu tiempo. Primera consulta sin coste, sin compromiso.</p>
-      <a class="btn-light" href="mailto:manuelmaliaempr@gmail.com">Agenda una llamada</a>
+      <a class="firma" href="https://www.linkedin.com/in/manuel-malia-vidal-921778224" target="_blank" rel="noopener">
+      <picture><source srcset="/uploads/manuel.webp" type="image/webp"><img class="firma-foto" src="/uploads/manuel.jpg" alt="" width="200" height="200" loading="lazy"></picture>
+      <span class="firma-txt"><b>Manuel Malia Vidal</b><small>Quien te contesta, monta y mantiene tus automatizaciones</small></span>
+      <span class="firma-li"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn ↗</span>
+    </a>
     </div>
-    <div class="footer-divider"></div>
-    <div class="footer-contact">
-      <span class="label">Contacto</span>
-      <a href="mailto:manuelmaliaempr@gmail.com">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-        manuelmaliaempr@gmail.com
-      </a>
-      <a href="tel:+34611459336">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1.5 1.5 0 0 1 1.6-.3c1 .4 2.1.6 3.2.6a1.5 1.5 0 0 1 1.5 1.5V21a1.5 1.5 0 0 1-1.5 1.5C10.4 22.5 1.5 13.6 1.5 3.5A1.5 1.5 0 0 1 3 2h3.6a1.5 1.5 0 0 1 1.5 1.5c0 1.1.2 2.2.6 3.2.2.5 0 1.1-.3 1.6L6.6 10.8Z"/></svg>
-        611 459 336
-      </a>
-      <a href="https://instagram.com/malialabs_" target="_blank" rel="noopener">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
-        @malialabs_
-      </a>
+    <div class="pie-contactos">
+      <a href="tel:+34611459336">Llamar al 611 459 336</a>
+      <a href="mailto:manuelmaliaempr@gmail.com">manuelmaliaempr@gmail.com</a>
+      <a href="https://instagram.com/malialabs_" target="_blank" rel="noopener">Instagram @malialabs_</a>
     </div>
-  </div>
-  <div class="footer-bottom">
-    <p class="tag">Malia — Automatización con IA para pymes · Barbate, Cádiz</p>
-    <p class="copy">© 2026 Malia</p>
+    <div class="pie-legal">
+      <span class="pie-marca"><picture><source srcset="uploads/malia-esfera.webp" type="image/webp"><img src="uploads/malia-esfera.png" alt="malia" loading="lazy" width="361" height="359"></picture><picture><source srcset="uploads/malia-wordmark-recorte.webp" type="image/webp"><img class="wordmark" src="uploads/malia-wordmark-recorte.png" alt="" loading="lazy" width="402" height="126"></picture></span>
+      <span><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · © 2026 Malia</span>
+    </div>
   </div>
 </footer>
 
 <script>
-  // Preloader: fade out shortly after the logo animation plays.
-  window.setTimeout(function () {
-    document.getElementById('preloader').classList.add('done');
-  }, 1600);
+  // Casos: al pulsar un negocio pasa a ser el destacado.
+  (function () {
+    var datos = {
+      barlovento: { unidad: 'facturas al día', logoMini: '<img src="uploads/rosado-logo.png" alt="" width="667" height="215"><img src="uploads/barlovento-logo.svg" alt="" width="383" height="123" class="bv">', logo: '<img src="uploads/rosado-logo.png" alt="Pescados Rosado" width="667" height="215"><img src="uploads/barlovento-logo.svg" alt="Pescados Barlovento" width="383" height="123" class="bv">', cifra: '35', cap: 'facturas al día, leídas por IA', flujo: ['Factura en PDF', 'La IA la lee', '*Una persona aprueba', 'Holded'], texto: 'Pescados Rosado, mayorista de pescado: nada entra en la contabilidad sin que alguien lo apruebe, y si un día no llega ninguna factura, avisa a las 20:00.', nombre: 'Pescados Rosado', mini: 'Facturas de compra leídas por IA y aprobadas antes de entrar en Holded.' },
+      motodest: { unidad: 'automatizaciones', logoMini: '<img src="uploads/motodest-recorte.png" alt="" width="529" height="88" class="mg">', logo: '<img src="uploads/motodest-recorte.png" alt="MOTODEST" width="529" height="88" class="mdt">', cifra: '6', cap: 'automatizaciones en marcha', flujo: ['Venta en Notion', '*Pulsas un botón', 'Carta y mandato en PDF', 'Cliente en Odoo'], texto: 'MOTODEST, concesionario y taller de motos: la carta de entrega y el mandato salen en PDF desde la ficha de la venta, y cada cliente se da de alta solo en Odoo, comprobando el DNI para no duplicarlo.', nombre: 'MOTODEST', mini: 'Documentos de venta en PDF con un botón y clientes dados de alta solos en Odoo.' },
+      mavimar: { unidad: 'empresas', logoMini: '<img class="claro" src="uploads/mavimar-claro.png" alt="" width="612" height="187"><img src="uploads/vidal-malia-recorte.png" alt="" width="512" height="356" class="vm">', logo: '<img src="uploads/mavimar.webp" alt="Mavimar Consultores" width="500" height="282"><img src="uploads/vidal-malia-recorte.png" alt="Vidal Malia" width="512" height="356" class="vm">', cifra: '24', cap: 'empresas cliente en la herramienta', flujo: ['Facturas, nóminas y extractos', 'La IA los lee', '*La gestoría revisa', 'Fichero para CeConta'], texto: 'Mavimar Consultores y Vidal Malia, gestoría y asesoría: la herramienta propone las cuentas según sus normas y genera el fichero que se importa en CeConta. Se usa a diario en varios ordenadores de la oficina.', nombre: 'Mavimar y Vidal Malia', mini: 'Empresas cuya contabilidad lee la IA y deja preparada para CeConta.' },
+      barbatehomes: { unidad: 'inmuebles', logoMini: '<img src="uploads/barbatehomes-logo.webp" alt="" width="720" height="125" class="bh">', logo: '<img src="uploads/barbatehomes-logo.webp" alt="BarbateHomes" width="720" height="125">', cifra: '21', cap: 'inmuebles en su web, hecha con IA', flujo: ['Web hecha con IA', '*La agencia lo cambia en el panel', 'Se publica solo'], texto: 'BarbateHomes, inmobiliaria: su web se hizo con IA, con ficha, dossier y WhatsApp para cada inmueble. La agencia publica, cambia o retira inmuebles desde un panel, sin tocar código. <a class="caso-enlace" href="https://barbatehomes.es" target="_blank" rel="noopener">Ver barbatehomes.es →</a>', nombre: 'BarbateHomes', mini: 'Inmuebles en una web hecha con IA, que la agencia cambia desde un panel.' }
+    };
+    var destacado = document.getElementById('casoDestacado');
+    var lista = document.getElementById('casosLista');
+    if (!destacado || !lista) return;
+    var actual = 'barlovento';
+    var quieto = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var ease = 'cubic-bezier(0.16, 1, 0.3, 1)';
+
+    function cuerpo(d) {
+      var pasos = d.flujo.map(function (f) {
+        var persona = f.charAt(0) === '*';
+        return '<li><span' + (persona ? ' class="persona"' : '') + '>' + (persona ? f.slice(1) : f) + '</span></li>';
+      }).join('');
+      return '<div class="caso-cuerpo"><div class="caso-logo-d">' + d.logo + '</div><div class="cifra">' + d.cifra + '</div><div class="cap">' + d.cap + '</div><ol class="flujo" aria-label="Cómo funciona">' + pasos + '</ol><p>' + d.texto + '</p></div>';
+    }
+    function mini(id) {
+      var d = datos[id];
+      return '<span class="cifra">' + d.cifra + '<small>' + d.unidad + '</small></span><span class="mini-logo">' + d.logoMini + '</span><span class="sr-only">' + d.nombre + '</span><p>' + d.mini + '</p>';
+    }
+    function animar(el, frames, ms) {
+      if (quieto || !el || !el.animate) return;
+      el.animate(frames, { duration: ms, easing: ease });
+    }
+
+    lista.addEventListener('click', function (e) {
+      var boton = e.target.closest('.caso-mini');
+      if (!boton || lista.dataset.ocupado) return;
+      lista.dataset.ocupado = '1';
+      var nuevo = boton.dataset.caso;
+      var anterior = actual;
+      var viejo = destacado.querySelector('.caso-cuerpo');
+      var salida = quieto ? 0 : 240;
+      if (!quieto) {
+        viejo.style.transition = 'opacity 240ms ease, transform 240ms ease';
+        viejo.style.opacity = '0';
+        viejo.style.transform = 'translateY(-16px) scale(0.98)';
+        boton.style.transition = 'opacity 240ms ease, transform 240ms ease';
+        boton.style.opacity = '0';
+        boton.style.transform = 'translateX(-24px)';
+      }
+      window.setTimeout(function () {
+        destacado.innerHTML = cuerpo(datos[nuevo]);
+        boton.innerHTML = mini(anterior);
+        boton.dataset.caso = anterior;
+        actual = nuevo;
+        boton.style.transition = '';
+        boton.style.opacity = '';
+        boton.style.transform = '';
+        animar(destacado.querySelector('.caso-cuerpo'), [{ opacity: 0, transform: 'translateY(20px)' }, { opacity: 1, transform: 'none' }], 520);
+        animar(destacado.querySelector('.cifra'), [{ opacity: 0, transform: 'scale(0.6)' }, { opacity: 1, transform: 'none' }], 640);
+        animar(boton, [{ opacity: 0, transform: 'translateX(24px)' }, { opacity: 1, transform: 'none' }], 420);
+        window.setTimeout(function () { delete lista.dataset.ocupado; }, quieto ? 0 : 450);
+      }, salida);
+    });
+  })();
+
+  // Conversación de WhatsApp por pasos: botones y avance automático al verla.
+  (function () {
+    var sec = document.getElementById('como-trabajo');
+    var chat = sec && sec.querySelector('.wa-chat');
+    if (!chat) return;
+    var items = Array.prototype.slice.call(chat.querySelectorAll('[data-paso]'));
+    var botones = Array.prototype.slice.call(sec.querySelectorAll('.tr-paso-btn'));
+    var estado = sec.querySelector('.wa-cab small');
+    var cuenta = sec.querySelector('.wa-cuenta b');
+    var prev = sec.querySelector('[data-mover="-1"]');
+    var next = sec.querySelector('[data-mover="1"]');
+    var quieto = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var actual = 0, timers = [], auto = null;
+    function limpiar() {
+      timers.forEach(clearTimeout); timers = [];
+      var e = chat.querySelector('.wa-escribe'); if (e) e.remove();
+      estado.textContent = 'en línea';
+    }
+    function marcar(n) {
+      botones.forEach(function (b) { b.setAttribute('aria-pressed', String(Number(b.dataset.ir) === n)); });
+      cuenta.textContent = n;
+      prev.disabled = n <= 1; next.disabled = n >= 5;
+    }
+    function ir(n, animar) {
+      limpiar();
+      actual = n; marcar(n);
+      items.forEach(function (el) {
+        var p = Number(el.dataset.paso);
+        el.classList.remove('wa-entra', 'wa-gris');
+        el.classList.toggle('wa-visible', p < n || (p === n && (!animar || quieto)));
+      });
+      if (!animar || quieto) return;
+      var t = 120;
+      items.filter(function (el) { return Number(el.dataset.paso) === n; }).forEach(function (el) {
+        if (el.classList.contains('wa-yo')) {
+          timers.push(setTimeout(function () {
+            var e = document.createElement('div');
+            e.className = 'wa-escribe'; e.setAttribute('aria-hidden', 'true');
+            e.innerHTML = '<i></i><i></i><i></i>';
+            chat.appendChild(e); estado.textContent = 'escribiendo…';
+          }, t));
+          t += 1000;
+          timers.push(setTimeout(function () {
+            var e = chat.querySelector('.wa-escribe'); if (e) e.remove();
+            estado.textContent = 'en línea';
+            el.classList.add('wa-visible', 'wa-entra');
+          }, t));
+          t += 600;
+        } else if (el.classList.contains('wa-tu')) {
+          timers.push(setTimeout(function () { el.classList.add('wa-visible', 'wa-entra', 'wa-gris'); }, t));
+          timers.push(setTimeout(function () { el.classList.remove('wa-gris'); }, t + 800));
+          t += 900;
+        } else {
+          timers.push(setTimeout(function () { el.classList.add('wa-visible', 'wa-entra'); }, t));
+          t += 450;
+        }
+      });
+    }
+    var pausa = sec.querySelector('.wa-pausa');
+    function parar() { if (auto) { clearInterval(auto); auto = null; } if (pausa) pausa.hidden = true; }
+    if (pausa) { pausa.hidden = true; pausa.addEventListener('click', parar); }
+    botones.forEach(function (b) { b.addEventListener('click', function () { parar(); ir(Number(b.dataset.ir), true); }); });
+    prev.addEventListener('click', function () { parar(); if (actual > 1) ir(actual - 1, false); });
+    next.addEventListener('click', function () { parar(); if (actual < 5) ir(actual + 1, true); });
+    ir(1, false);
+    if (quieto || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting) return;
+      io.disconnect();
+      ir(1, true);
+      if (pausa) pausa.hidden = false;
+      auto = setInterval(function () { if (actual < 5) ir(actual + 1, true); else parar(); }, 4800);
+    }, { threshold: 0.45 });
+    io.observe(sec);
+  })();
+
+  // Pausa de la cinta de logos
+  (function () {
+    var b = document.querySelector('.cinta-pausa'), m = document.querySelector('.marquee');
+    if (!b || !m) return;
+    b.addEventListener('click', function () {
+      var p = m.classList.toggle('pausada');
+      b.setAttribute('aria-pressed', String(p));
+      b.textContent = p ? 'Reanudar' : 'Pausar';
+    });
+  })();
 
   // Navbar: only visible at the very top of the page.
   (function () {
@@ -738,25 +1136,14 @@
     update();
   })();
 
-  // Reveal-on-scroll for section headlines.
-  (function () {
-    var targets = document.querySelectorAll('.reveal');
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.2 });
-    targets.forEach(function (target) { io.observe(target); });
-  })();
-
   // Ensure the hero video autoplays even where the autoplay attribute alone is unreliable,
   // and slow it down for a calmer background feel.
   (function () {
     var v = document.querySelector('.hero video');
+    if (v && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v = null; }
     if (v) {
+      v.src = window.matchMedia('(max-width: 700px)').matches ? v.dataset.srcMovil : v.dataset.src;
+      v.preload = 'auto';
       v.muted = true;
       v.playbackRate = 0.75;
       v.play().catch(function () {});

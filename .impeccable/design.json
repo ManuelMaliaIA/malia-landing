@@ -1,136 +1,196 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-05T12:00:00Z",
+  "generatedAt": "2026-11-27T12:00:00Z",
   "title": "Design System: malia",
   "extensions": {
     "colorMeta": {
-      "arena": { "role": "neutral", "displayName": "Arena", "canonical": "#F2EFE3", "tonalRamp": ["#2B2820", "#48443A", "#6A6556", "#8F8977", "#B3AD99", "#D2CCB8", "#E9E5D6", "#F7F5EE"] },
-      "papel-tarjeta": { "role": "neutral", "displayName": "Papel Tarjeta", "canonical": "#FAF8F1" },
-      "blanco-chip": { "role": "neutral", "displayName": "Blanco Chip", "canonical": "#FFFFFF" },
-      "arena-sombra": { "role": "neutral", "displayName": "Arena Sombra", "canonical": "#E4DFCC" },
-      "arena-apagada": { "role": "neutral", "displayName": "Arena Apagada", "canonical": "#D8D3C2" },
-      "tinta-nocturna": { "role": "primary", "displayName": "Tinta Nocturna", "canonical": "#13141F", "tonalRamp": ["#0A0A16", "#13141F", "#2A2C3D", "#44465A", "#62647A", "#8A8C9E", "#B6B7C4", "#E2E3EA"] },
-      "tinta-hover": { "role": "primary", "displayName": "Tinta Hover", "canonical": "#2A2C3D" },
-      "noche-profunda": { "role": "primary", "displayName": "Noche Profunda", "canonical": "#0A0A16" },
-      "gris-pizarra": { "role": "neutral", "displayName": "Gris Pizarra", "canonical": "#5C5E6B" },
-      "gris-texto": { "role": "neutral", "displayName": "Gris Texto", "canonical": "#6B6D7A" },
-      "gris-humo": { "role": "neutral", "displayName": "Gris Humo", "canonical": "#8A8C9E" },
-      "gris-niebla": { "role": "neutral", "displayName": "Gris Niebla", "canonical": "#9A9CA8" }
+      "noche": { "role": "primary", "displayName": "Noche", "canonical": "#13141F", "tonalRamp": ["#07070D", "#0A0A16", "#13141F", "#2A2C3D", "#4A4C59", "#76788A", "#A9AAB8", "#DCDDE5"] },
+      "noche-profunda": { "role": "primary", "displayName": "Noche profunda", "canonical": "#0A0A16" },
+      "noche-alzada": { "role": "primary", "displayName": "Noche alzada", "canonical": "#2A2C3D" },
+      "noche-tarjeta": { "role": "primary", "displayName": "Noche tarjeta", "canonical": "#1D1F2E" },
+      "noche-tarjeta-hover": { "role": "primary", "displayName": "Noche tarjeta hover", "canonical": "#24263A" },
+      "crema": { "role": "neutral", "displayName": "Crema", "canonical": "#F2EFE3", "tonalRamp": ["#2E2B22", "#4D493C", "#716C5B", "#9A947F", "#C9C4B2", "#E4DFCC", "#F2EFE3", "#FAF8F1"] },
+      "papel": { "role": "neutral", "displayName": "Papel", "canonical": "#FAF8F1" },
+      "blanco": { "role": "neutral", "displayName": "Blanco", "canonical": "#FFFFFF" },
+      "arena": { "role": "neutral", "displayName": "Arena", "canonical": "#E4DFCC" },
+      "crema-apagada": { "role": "neutral", "displayName": "Crema apagada", "canonical": "#C9C4B2" },
+      "tinta-cuerpo": { "role": "neutral", "displayName": "Tinta de cuerpo", "canonical": "#3D3F4C" },
+      "tinta-suave": { "role": "neutral", "displayName": "Tinta suave", "canonical": "#4A4C59" },
+      "tinta-nota": { "role": "neutral", "displayName": "Tinta de nota", "canonical": "#5C5E6B" },
+      "filete-claro": { "role": "neutral", "displayName": "Filete claro", "canonical": "rgba(19,20,31,0.14)" },
+      "filete-noche": { "role": "neutral", "displayName": "Filete noche", "canonical": "rgba(242,239,227,0.18)" },
+      "reticula-noche": { "role": "neutral", "displayName": "Retícula noche", "canonical": "rgba(242,239,227,0.06)" },
+      "wa-verde": { "role": "scoped", "displayName": "Verde WhatsApp (solo maqueta)", "canonical": "#008069" },
+      "wa-burbuja": { "role": "scoped", "displayName": "Burbuja WhatsApp (solo maqueta)", "canonical": "#D9FDD3" },
+      "wa-fondo": { "role": "scoped", "displayName": "Fondo de chat WhatsApp (solo maqueta)", "canonical": "#EFEAE2" },
+      "wa-pie": { "role": "scoped", "displayName": "Pie del chat", "canonical": "#F0F2F5" },
+      "wa-texto": { "role": "scoped", "displayName": "Texto de mensaje", "canonical": "#111B21" },
+      "wa-gris": { "role": "scoped", "displayName": "Gris de hora y contador", "canonical": "#54656F" },
+      "wa-check-gris": { "role": "scoped", "displayName": "Check sin leer / puntos escribiendo", "canonical": "#8696A0" },
+      "wa-check-azul": { "role": "scoped", "displayName": "Check leído", "canonical": "#53BDEB" }
     },
     "typographyMeta": {
-      "display": { "displayName": "Display", "purpose": "H1 del hero, uno por página." },
-      "headline": { "displayName": "Headline", "purpose": "H2 de sección." },
-      "title": { "displayName": "Title", "purpose": "H3 de tarjetas." },
-      "stat": { "displayName": "Stat", "purpose": "Cifras del panel de la biblioteca." },
-      "body": { "displayName": "Body", "purpose": "Párrafos en medidas cortas." },
-      "body-lead": { "displayName": "Body Lead", "purpose": "Subtítulo del hero." },
-      "label": { "displayName": "Label", "purpose": "Kickers y rótulos en mayúsculas." }
+      "cierre": { "displayName": "Cierre", "purpose": "Solo «¿Hablamos?» en el pie; el texto más grande de la página." },
+      "display": { "displayName": "Display", "purpose": "Solo el H1 del hero." },
+      "figure-lg": { "displayName": "Figure large", "purpose": "Cifra de la tarjeta destacada de casos." },
+      "figure": { "displayName": "Figure", "purpose": "El «+50 h» del bloque de ahorro." },
+      "figure-sm": { "displayName": "Figure small", "purpose": "Cifras de las tarjetas pequeñas de casos (42px por debajo de 900px)." },
+      "headline": { "displayName": "Headline", "purpose": "Título de cada sección." },
+      "title": { "displayName": "Title", "purpose": "Preguntas del FAQ." },
+      "title-sm": { "displayName": "Title small", "purpose": "Cabeceras de la comparativa y pie de la cifra destacada (600)." },
+      "title-xs": { "displayName": "Title xs", "purpose": "Nombre de cada paso en «Cómo trabajo»." },
+      "body-hero": { "displayName": "Body hero", "purpose": "Entradilla del hero; el texto del pie va a 19px." },
+      "body-lead": { "displayName": "Body lead", "purpose": "Entradillas de sección y párrafo del problema." },
+      "body": { "displayName": "Body", "purpose": "Comparativa y respuestas del FAQ (1.65)." },
+      "body-sm": { "displayName": "Body small", "purpose": "Texto de las tarjetas de casos y botón de contorno." },
+      "small": { "displayName": "Small", "purpose": "Chips, nota del hero y línea legal." },
+      "note": { "displayName": "Note", "purpose": "«Así lo hace…», pie del ahorro y subtítulos de pasos." },
+      "nav": { "displayName": "Nav", "purpose": "Enlaces del menú (12px <640px, 14px <440px)." },
+      "button": { "displayName": "Button", "purpose": "Botones claro y oscuro." }
     },
     "shadows": [
-      { "name": "reposo-tarjeta", "value": "0 2px 10px rgba(19,20,31,0.05)", "purpose": "Tarjetas de ventajas sobre arena." },
-      { "name": "chip", "value": "0 2px 6px rgba(19,20,31,0.1)", "purpose": "Cuadros de logo de herramientas." },
-      { "name": "flotante", "value": "0 8px 20px rgba(10,10,22,0.3)", "purpose": "Hover del botón principal (elevación de 2px) sobre fondo oscuro." }
+      { "name": "movil", "value": "inset 0 0 0 2px rgba(242,239,227,0.08), 30px 40px 60px -24px rgba(19,20,31,0.55), 8px 12px 24px -10px rgba(19,20,31,0.35)", "purpose": "Solo el marco del móvil de WhatsApp, el único objeto con volumen." },
+      { "name": "burbuja-chat", "value": "0 1px 0.5px rgba(11,20,26,0.13)", "purpose": "Mensajes y separadores dentro de la maqueta." },
+      { "name": "btn-light-hover", "value": "0 10px 24px -8px rgba(0,0,0,0.5)", "purpose": "Hover del botón crema." },
+      { "name": "btn-dark-hover", "value": "0 10px 24px -10px rgba(19,20,31,0.55)", "purpose": "Hover del botón noche." }
     ],
     "motion": [
-      { "name": "reveal", "value": "fadeUp 0.9s ease (translateY 28px → 0, opacity 0 → 1)", "purpose": "Titulares al entrar en pantalla." },
-      { "name": "nav-hide", "value": "transform 0.35s ease", "purpose": "Ocultar la navbar al hacer scroll." },
-      { "name": "preloader", "value": "logoIn 1.1s ease; fade 0.6s ease", "purpose": "Entrada del avatar y salida del preloader." }
+      { "name": "ease-casa", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Curva única de botones, tarjetas, FAQ, móvil y mensajes." },
+      { "name": "btn-hover", "value": "0.25s ease-casa, translateY(-2px)", "purpose": "Subida de botones de relleno." },
+      { "name": "nav-hide", "value": "0.35s ease, translateY(-120%)", "purpose": "El menú se esconde al bajar más de 4px." },
+      { "name": "marquesina", "value": "42s linear infinite (30s <560px), translateX(-50%)", "purpose": "Cinta de logos; se pausa en hover." },
+      { "name": "caso-cuerpo", "value": "520ms ease-casa, opacity 0 + translateY(20px) → none", "purpose": "Entrada del nuevo caso destacado." },
+      { "name": "caso-cifra", "value": "640ms ease-casa, opacity 0 + scale(0.6) → none", "purpose": "Cifra del caso destacado al intercambiar." },
+      { "name": "caso-mini", "value": "420ms ease-casa, opacity 0 + translateX(24px) → none", "purpose": "Tarjeta pequeña que recibe el caso anterior." },
+      { "name": "wa-entra", "value": "0.45s ease-casa, opacity 0 + translateY(12px) scale(0.94) → none", "purpose": "Entrada de cada mensaje del chat." },
+      { "name": "wa-escribiendo", "value": "1.1s infinite ease-in-out, desfase 0.15s", "purpose": "Tres puntos «escribiendo…» durante 1s antes de cada respuesta." },
+      { "name": "movil-tilt", "value": "0.8s ease-casa, rotateY(-16deg) rotateX(6deg) rotateZ(3deg) → mitad en hover", "purpose": "Inclinación del móvil." },
+      { "name": "faq-giro", "value": "0.3s ease-casa, rotate(45deg)", "purpose": "El «+» del FAQ al abrir." },
+      { "name": "reduced-motion", "value": "transition: none; animation: none", "purpose": "Con prefers-reduced-motion se apaga todo; marquesina quieta y móvil plano." }
     ],
     "breakpoints": [
       { "name": "xs", "value": "440px" },
-      { "name": "sm", "value": "640px" },
-      { "name": "md", "value": "760px" }
+      { "name": "sm", "value": "560px" },
+      { "name": "md", "value": "640px" },
+      { "name": "faq", "value": "860px" },
+      { "name": "lg", "value": "900px" },
+      { "name": "problema", "value": "960px" }
     ]
   },
   "components": [
     {
-      "name": "Botón principal",
+      "name": "Botón claro",
       "kind": "button",
-      "refersTo": "button-primary",
-      "description": "Acción principal en píldora sobre fondos oscuros.",
-      "html": "<div class=\"ds-dark\"><a class=\"ds-btn-light\" href=\"#\">Agenda una llamada</a></div>",
-      "css": ".ds-dark { background: #13141F; padding: 32px; } .ds-btn-light { display: inline-block; background: #F2EFE3; color: #13141F; text-decoration: none; font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; padding: 16px 32px; border-radius: 100px; transition: transform 0.18s ease, box-shadow 0.18s ease; } .ds-btn-light:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(10,10,22,0.3); } .ds-btn-light:focus-visible { outline: 2px solid #F2EFE3; outline-offset: 3px; }"
+      "refersTo": "button-light",
+      "description": "Llamada principal a WhatsApp sobre la noche (hero y pie).",
+      "html": "<div class=\"ds-noche\"><a class=\"ds-btn-light\" href=\"#\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z\"/></svg>Escríbeme por WhatsApp</a></div>",
+      "css": ".ds-noche { background: #13141F; padding: 32px; } .ds-btn-light { display: inline-flex; align-items: center; gap: 10px; background: #F2EFE3; color: #13141F; text-decoration: none; font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; padding: 16px 30px; border-radius: 100px; transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-light:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -8px rgba(0,0,0,0.5); } .ds-btn-light:focus-visible { outline: 2px solid #F2EFE3; outline-offset: 3px; }"
     },
     {
-      "name": "Botón outline",
+      "name": "Botón oscuro",
+      "kind": "button",
+      "refersTo": "button-dark",
+      "description": "Llamada sobre crema (columna de preguntas).",
+      "html": "<a class=\"ds-btn-dark\" href=\"#\">Pregúntame por WhatsApp</a>",
+      "css": ".ds-btn-dark { display: inline-flex; align-items: center; background: #13141F; color: #F2EFE3; text-decoration: none; font-family: Inter, sans-serif; font-weight: 600; font-size: 16px; padding: 16px 30px; border-radius: 100px; transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-dark:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -10px rgba(19,20,31,0.55); } .ds-btn-dark:focus-visible { outline: 2px solid #13141F; outline-offset: 3px; }"
+    },
+    {
+      "name": "Botón de contorno",
       "kind": "button",
       "refersTo": "button-outline",
-      "description": "Acción secundaria sobre arena, con flecha.",
+      "description": "Acción secundaria sobre crema.",
       "html": "<a class=\"ds-btn-outline\" href=\"#\">Cuéntanos tu caso →</a>",
-      "css": ".ds-btn-outline { display: inline-flex; align-items: center; gap: 8px; color: #13141F; text-decoration: none; font-family: Inter, sans-serif; font-size: 14px; font-weight: 600; border: 1px solid rgba(19,20,31,0.3); border-radius: 100px; padding: 12px 22px; transition: border-color 0.25s ease, background 0.25s ease; } .ds-btn-outline:hover { border-color: #13141F; background: #13141F; color: #F2EFE3; } .ds-btn-outline:focus-visible { outline: 2px solid #13141F; outline-offset: 3px; }"
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; gap: 8px; color: #13141F; text-decoration: none; font-family: Inter, sans-serif; font-size: 15px; font-weight: 600; border: 1px solid rgba(19,20,31,0.3); border-radius: 100px; padding: 12px 22px; transition: background-color 0.25s ease, border-color 0.25s ease; } .ds-btn-outline:hover { background: rgba(19,20,31,0.06); border-color: rgba(19,20,31,0.5); } .ds-btn-outline:focus-visible { outline: 2px solid #13141F; outline-offset: 3px; }"
     },
     {
-      "name": "Tarjeta de ventaja",
-      "kind": "card",
-      "refersTo": "card-ventaja",
-      "description": "Tarjeta numerada sobre arena.",
-      "html": "<div class=\"ds-advantage\"><span class=\"ds-advantage-num\">01</span><h3>Ahorra tiempo</h3><p>Menos tareas repetitivas, más horas libres cada semana.</p></div>",
-      "css": ".ds-advantage { background: #FAF8F1; border: 1px solid rgba(19,20,31,0.06); border-radius: 16px; padding: 20px; box-shadow: 0 2px 10px rgba(19,20,31,0.05); max-width: 260px; } .ds-advantage-num { display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 13px; color: #5C5E6B; margin-bottom: 8px; } .ds-advantage h3 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 17px; color: #13141F; margin: 0 0 6px; } .ds-advantage p { font-family: Inter, sans-serif; font-size: 13px; line-height: 1.45; color: #13141F; opacity: 0.7; margin: 0; }"
-    },
-    {
-      "name": "Chip de herramienta",
+      "name": "Chips del flujo",
       "kind": "chip",
-      "refersTo": "chip-herramienta",
-      "description": "Logo de herramienta en cuadro blanco con su nombre.",
-      "html": "<div class=\"ds-tool\"><span class=\"ds-chip\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#13141F\" stroke-width=\"1.6\"><circle cx=\"6\" cy=\"12\" r=\"3\"/><circle cx=\"18\" cy=\"6\" r=\"3\"/><circle cx=\"18\" cy=\"18\" r=\"3\"/><path d=\"M9 12h3l3-6M12 12l3 6\"/></svg></span><span class=\"ds-tool-name\">n8n</span></div>",
-      "css": ".ds-tool { display: flex; align-items: center; gap: 18px; } .ds-chip { display: flex; align-items: center; justify-content: center; width: 60px; height: 60px; background: #FFFFFF; border-radius: 14px; box-shadow: 0 2px 6px rgba(19,20,31,0.1); } .ds-tool-name { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 30px; color: #13141F; }"
+      "refersTo": "chip-flujo",
+      "description": "Pasos de una automatización; el paso humano va invertido.",
+      "html": "<ol class=\"ds-flujo\"><li><span>Factura en PDF</span></li><li><span>La IA la lee</span></li><li><span class=\"ds-persona\">Una persona aprueba</span></li><li><span>Holded</span></li></ol>",
+      "css": ".ds-flujo { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; list-style: none; margin: 0; padding: 14px 0 0; border-top: 1px solid rgba(19,20,31,0.14); font-family: Inter, sans-serif; color: #13141F; } .ds-flujo li { display: flex; align-items: center; gap: 8px; } .ds-flujo li + li::before { content: '→'; color: #5C5E6B; } .ds-flujo span { font-size: 14px; font-weight: 600; padding: 8px 14px; border-radius: 100px; border: 1px solid rgba(19,20,31,0.25); } .ds-flujo .ds-persona { background: #13141F; color: #F2EFE3; border-color: #13141F; }"
     },
     {
       "name": "Navegación",
       "kind": "nav",
-      "refersTo": "nav-link",
-      "description": "Navbar transparente sobre el hero oscuro.",
-      "html": "<nav class=\"ds-nav\"><span class=\"ds-brand\">malia</span><div class=\"ds-links\"><a href=\"#\">Servicios</a><a href=\"#\">Casos</a><a href=\"#\">Automatizaciones</a><a href=\"#\">Blog</a><a href=\"#\">Contacto</a></div></nav>",
-      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; padding: 22px 5%; background: #13141F; } .ds-brand { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; color: #F2EFE3; } .ds-links { display: flex; gap: 28px; } .ds-links a { text-decoration: none; font-family: Inter, sans-serif; font-size: 13px; font-weight: 500; color: #F2EFE3; transition: opacity 0.25s ease; } .ds-links a:hover { opacity: 0.7; } .ds-links a:focus-visible { outline: 2px solid #F2EFE3; outline-offset: 3px; }"
+      "refersTo": "nav-whatsapp-movil",
+      "description": "Menú fijo y transparente sobre el hero, con esfera y wordmark recortados.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-brand\"><span class=\"ds-esfera\" aria-hidden=\"true\"></span><b>malia</b></span><span class=\"ds-links\"><a href=\"#\">Cómo trabajo</a><a href=\"#\">Casos</a><a href=\"#\">Blog</a><a class=\"ds-nav-wa\" href=\"#\">WhatsApp</a></span></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; padding: 22px 5%; background: #13141F; font-family: Inter, sans-serif; } .ds-brand { display: flex; align-items: center; gap: 8px; color: #F2EFE3; font-family: 'Space Grotesk', sans-serif; font-size: 22px; } .ds-esfera { width: 40px; height: 40px; border-radius: 50%; background: radial-gradient(circle, #FFFFFF 0, #F2EFE3 14%, rgba(242,239,227,0.35) 40%, rgba(242,239,227,0) 64%); } .ds-links { display: flex; align-items: center; gap: 36px; } .ds-links a { color: #F2EFE3; text-decoration: none; font-size: 16px; font-weight: 500; } .ds-links a:hover { color: #FFFFFF; } .ds-links a:focus-visible { outline: 2px solid #F2EFE3; outline-offset: 3px; border-radius: 4px; } .ds-links .ds-nav-wa { background: #F2EFE3; color: #13141F; border-radius: 100px; padding: 10px 16px; font-weight: 600; font-size: 14px; }"
     },
     {
-      "name": "Panel oscuro",
+      "name": "Casos: destacada y pequeña",
       "kind": "card",
-      "refersTo": "panel-oscuro",
-      "description": "Bloque de tinta con brillo superior, cifras y acción.",
-      "html": "<div class=\"ds-panel\"><span class=\"ds-kicker\">Automatizaciones reales</span><h2>Esto no es una demo — esto ya está funcionando.</h2><div class=\"ds-stats\"><div><strong>11</strong><span>Automatizaciones</span></div><i></i><div><strong>3</strong><span>Proyectos</span></div></div></div>",
-      "css": ".ds-panel { position: relative; background: #13141F radial-gradient(ellipse 60% 80% at 50% 0%, rgba(242,239,227,0.14) 0%, rgba(242,239,227,0) 70%); border-radius: 28px; padding: 64px 48px; text-align: center; } .ds-kicker { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase; color: #9A9CA8; } .ds-panel h2 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(28px, 3.4vw, 42px); line-height: 1.18; letter-spacing: -0.02em; color: #F2EFE3; margin: 10px auto 28px; max-width: 620px; } .ds-stats { display: flex; justify-content: center; align-items: center; gap: 32px; } .ds-stats div { display: flex; flex-direction: column; gap: 4px; } .ds-stats i { width: 1px; height: 36px; background: rgba(242,239,227,0.15); } .ds-stats strong { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 30px; line-height: 1; color: #F2EFE3; } .ds-stats span { font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: #9A9CA8; }"
+      "refersTo": "caso-destacado",
+      "description": "Tarjeta crema destacada junto a tarjetas de noche que se intercambian al pulsar.",
+      "html": "<div class=\"ds-casos\"><div class=\"ds-destacado\"><div class=\"ds-cifra-lg\">35</div><div class=\"ds-cap\">facturas al día, leídas por IA</div><p>Nada entra en la contabilidad sin que alguien lo apruebe.</p></div><button type=\"button\" class=\"ds-mini\"><span class=\"ds-cifra-sm\">24</span><span>Contabilidad preparada para 24 empresas.</span></button></div>",
+      "css": ".ds-casos { display: grid; grid-template-columns: 1.05fr 1fr; gap: 20px; align-items: center; background: #13141F; padding: 28px; } .ds-destacado { background: #F2EFE3; color: #13141F; border-radius: 20px; padding: 30px; } .ds-cifra-lg { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 76px; line-height: 1; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; } .ds-cap { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 18px; margin-top: 4px; } .ds-destacado p { margin: 14px 0 0; color: #3D3F4C; font-family: Inter, sans-serif; font-size: 15px; line-height: 1.5; } .ds-mini { font: inherit; text-align: left; cursor: pointer; display: grid; grid-template-columns: 86px 1fr; gap: 4px 20px; align-items: center; background: #1D1F2E; color: #C9C4B2; border: 1px solid rgba(242,239,227,0.1); border-radius: 20px; padding: 18px 22px; font-family: Inter, sans-serif; font-size: 15px; line-height: 1.5; transition: border-color 0.3s ease, background-color 0.3s ease, transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-cifra-sm { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 52px; line-height: 1; letter-spacing: -0.03em; color: #F2EFE3; } .ds-mini:hover { background: #24263A; border-color: rgba(242,239,227,0.35); transform: translateY(-2px); } .ds-mini:focus-visible { outline: 2px solid #F2EFE3; outline-offset: 3px; }"
     },
     {
-      "name": "Retícula en cruz",
+      "name": "Botón de paso",
       "kind": "custom",
-      "refersTo": "crosshair-grid",
-      "description": "Firma: líneas de 1px al 50% que ordenan la sección en cuadrantes.",
-      "html": "<div class=\"ds-cross\"><i class=\"h\"></i><i class=\"v\"></i><p>Lo mismo, a mano, todos los días.</p></div>",
-      "css": ".ds-cross { position: relative; height: 240px; background: #F2EFE3; padding: 32px; } .ds-cross .h { position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: rgba(19,20,31,0.12); } .ds-cross .v { position: absolute; top: 0; bottom: 0; left: 50%; width: 1px; background: rgba(19,20,31,0.12); } .ds-cross p { position: relative; max-width: 45%; margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.15; letter-spacing: -0.02em; color: #13141F; }"
+      "refersTo": "paso-boton",
+      "description": "Selector de paso del móvil de WhatsApp; el activo se invierte a noche.",
+      "html": "<div class=\"ds-pasos\"><button type=\"button\" class=\"ds-paso\" aria-pressed=\"true\"><span class=\"ds-num\">1</span><span><b>Me escribes</b><small>Por WhatsApp, con tus palabras.</small></span></button><button type=\"button\" class=\"ds-paso\" aria-pressed=\"false\"><span class=\"ds-num\">2</span><span><b>Vemos la tarea</b><small>Primera consulta gratis.</small></span></button></div>",
+      "css": ".ds-pasos { display: grid; gap: 6px; background: #FAF8F1; padding: 20px; } .ds-paso { all: unset; box-sizing: border-box; cursor: pointer; display: flex; align-items: center; gap: 12px; padding: 8px 14px; border-radius: 12px; border: 1px solid rgba(19,20,31,0.1); background: #FFFFFF; color: #13141F; font-family: Inter, sans-serif; transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-paso:hover { border-color: rgba(19,20,31,0.3); transform: translateX(4px); } .ds-paso:focus-visible { outline: 2px solid #13141F; outline-offset: 3px; } .ds-num { flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 14px; border: 1px solid rgba(19,20,31,0.25); } .ds-paso b { display: block; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 16px; } .ds-paso small { font-size: 13px; color: #5C5E6B; } .ds-paso[aria-pressed='true'] { background: #13141F; color: #F2EFE3; border-color: #13141F; } .ds-paso[aria-pressed='true'] small { color: #C9C4B2; } .ds-paso[aria-pressed='true'] .ds-num { background: #F2EFE3; color: #13141F; border-color: #F2EFE3; }"
+    },
+    {
+      "name": "Móvil de WhatsApp",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Maqueta inclinada en 3D con chat de ejemplo; su paleta verde vive solo aquí.",
+      "html": "<div class=\"ds-escena\"><div class=\"ds-movil\"><div class=\"ds-wa\"><div class=\"ds-wa-cab\"><b>Manuel · malia</b><em>Ejemplo</em></div><div class=\"ds-wa-chat\"><div class=\"ds-msg ds-tu\">Hola Manuel, pierdo horas con papeles.</div><div class=\"ds-msg ds-yo\">Cuéntame cómo lo haces hoy.</div></div></div></div></div>",
+      "css": ".ds-escena { perspective: 1600px; display: flex; justify-content: center; padding: 30px; background: #FAF8F1; } .ds-movil { width: 260px; padding: 10px; border-radius: 46px; background: linear-gradient(145deg, #2A2C3D, #0A0A16 60%); box-shadow: inset 0 0 0 2px rgba(242,239,227,0.08), 30px 40px 60px -24px rgba(19,20,31,0.55), 8px 12px 24px -10px rgba(19,20,31,0.35); transform: rotateY(-16deg) rotateX(6deg) rotateZ(3deg); transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1); } .ds-movil:hover { transform: rotateY(-8deg) rotateX(3deg) rotateZ(1.5deg); } .ds-wa { border-radius: 34px; overflow: hidden; background: #EFEAE2; font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; } .ds-wa-cab { display: flex; align-items: center; background: #008069; color: #FFFFFF; padding: 32px 12px 8px; font-size: 15px; } .ds-wa-cab em { margin-left: auto; font-style: normal; font-size: 11px; font-weight: 600; background: rgba(0,0,0,0.25); padding: 3px 9px; border-radius: 100px; } .ds-wa-chat { display: flex; flex-direction: column; gap: 5px; padding: 40px 10px 14px; background-image: radial-gradient(rgba(19,20,31,0.05) 1px, transparent 1px); background-size: 14px 14px; } .ds-msg { max-width: 86%; padding: 6px 8px 8px; border-radius: 8px; box-shadow: 0 1px 0.5px rgba(11,20,26,0.13); font-size: 13.5px; line-height: 1.38; color: #111B21; } .ds-tu { align-self: flex-end; background: #D9FDD3; border-top-right-radius: 0; } .ds-yo { align-self: flex-start; background: #FFFFFF; border-top-left-radius: 0; }"
+    },
+    {
+      "name": "Pregunta (FAQ)",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Fila de details entre filetes con un «+» que gira.",
+      "html": "<div class=\"ds-faq\"><details><summary>¿Cuánto cuesta?<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M10 4v12M4 10h12\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg></summary><p>Presupuesto cerrado antes de empezar y una cuota mensual fija.</p></details></div>",
+      "css": ".ds-faq { border-top: 1px solid rgba(19,20,31,0.16); background: #F2EFE3; } .ds-faq details { border-bottom: 1px solid rgba(19,20,31,0.16); } .ds-faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 20px 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 19px; color: #13141F; } .ds-faq summary::-webkit-details-marker { display: none; } .ds-faq summary:focus-visible { outline: 2px solid #13141F; outline-offset: 3px; border-radius: 4px; } .ds-faq svg { flex-shrink: 0; transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-faq details[open] svg { transform: rotate(45deg); } .ds-faq p { font-family: Inter, sans-serif; font-size: 16px; line-height: 1.65; color: #3D3F4C; margin: 0 0 24px; max-width: 640px; }"
     }
   ],
   "narrative": {
-    "northStar": "El Taller a la Vista",
-    "overview": "malia es el taller de un artesano que deja la puerta abierta: se ve cómo se trabaja, con qué herramientas y para quién. El sistema es sobrio a propósito. Hay dos tintas, un papel cálido y una tinta nocturna, y dos tipos de letra. La confianza no la ganan los efectos: la ganan la claridad, el espacio y lo concreto (clientes con nombre, herramientas reales, automatizaciones que funcionan).\n\nLa página alterna dos climas: bandas nocturnas (hero con vídeo, panel de la biblioteca, footer) y bandas de arena donde vive el contenido. Dentro de ese ritmo, la densidad es baja. Hay titulares grandes y apretados en Space Grotesk, texto corto en Inter, mucho aire y una retícula de líneas finas que divide las secciones en cuadrantes, como las marcas de trazado de un banco de trabajo.\n\nEl tono es cercano y tranquilo: formas redondeadas, botones en píldora, tarjetas apenas elevadas y movimientos lentos que acompañan sin llamar la atención.",
+    "northStar": "La noche con humo",
+    "overview": "malia es una noche azul tinta con humo que se mueve despacio, y una página de crema cálida donde un vecino de Barbate explica, con nombres y cifras, lo que ya funciona en negocios de la zona. La identidad es la original de malia, refinada: sin acento de color, con la esfera de puntos y el wordmark en minúscula como única firma. La voz cercana del texto manda; el diseño se aparta para dejarla hablar.\n\nLa página alterna dos materiales en este orden: noche (hero con humo), crema (cinta de logos, el problema con la comparativa), noche (casos, con retícula), papel (cómo trabajo, con el móvil), crema (preguntas) y noche profunda (pie «¿Hablamos?», que nace de la crema con un fundido suave). Sobre la noche, una retícula de 1px y filetes finos dan estructura técnica sin frialdad; sobre la crema, los filetes de 1px separan filas en lugar de cajas. La densidad es media y compacta en las secciones (28–72px de respiro vertical) y se abre solo en el hero y en el cierre.\n\nEl color saturado lo ponen los logos de los clientes y, dentro de su maqueta y solo allí, el verde de WhatsApp. Todo lo demás es noche, crema y sus grises intermedios. Rechazos confirmados: la plantilla de ventajas genéricas como prueba principal, los logos de herramientas (n8n, Easypanel, Hostinger) como gancho y el mundo «Tortuga».",
     "keyCharacteristics": [
-      "Dos tintas (arena y tinta nocturna) sin color de acento cromático.",
-      "Titulares en Space Grotesk 700 con tracking negativo; cuerpo en Inter.",
-      "Retícula en cruz de líneas de 1px como firma visual.",
-      "Bandas oscuras y claras alternas; el oscuro enmarca y el claro explica.",
-      "Formas suaves: píldoras para acciones, 16px para tarjetas.",
-      "Movimiento pausado: fundido hacia arriba de 0.9s y vídeo al 75% de velocidad."
+      "Noche #13141F / #0A0A16 y crema #F2EFE3 / papel #FAF8F1 como únicos colores de marca; ningún acento.",
+      "Space Grotesk 600–700 para titulares, cifras y títulos; Inter para todo el texto.",
+      "Botones y chips en píldora (100px); tarjetas de casos de 20px; botones de paso de 12px.",
+      "Filetes de 1px y retícula de 96px sobre la noche.",
+      "Vídeo de humo a sangre en el hero (0,75×) y su póster como fondo del pie.",
+      "Esfera de puntos + wordmark en minúscula, ambos recortados, en cabecera y pie.",
+      "Movimiento con una sola curva (cubic-bezier(0.16, 1, 0.3, 1)) y todo desactivado con prefers-reduced-motion."
     ],
     "rules": [
-      { "name": "The Two Inks Rule", "body": "Toda la página se resuelve con arena y tinta nocturna. Los grises son matices de esas dos tintas, no colores nuevos. Un acento cromático solo entra con una decisión explícita, nunca como adorno.", "section": "colors" },
-      { "name": "The Tinted Transparency Rule", "body": "Las líneas, bordes, sombras y overlays usan siempre la tinta de la marca con alfa (rgba(19,20,31,x) sobre claro y rgba(242,239,227,x) sobre oscuro), nunca negro ni blanco puros.", "section": "colors" },
-      { "name": "The Tight Headline Rule", "body": "Todo titular en Space Grotesk 700 lleva un tracking de -0.02em y un line-height de 1.15–1.18. Los titulares no se escriben en Inter.", "section": "typography" },
-      { "name": "The Barely-There Rule", "body": "Ninguna sombra en reposo supera un 10% de opacidad. Si una superficie necesita separarse más, cambia de tono (papel tarjeta o blanco), no de sombra.", "section": "elevation" }
+      { "name": "La Regla de los Dos Polos", "body": "Toda superficie de marca es noche o crema/papel. No se introduce un tercer color ni un acento; si algo necesita destacar, se destaca con tamaño, peso o inversión noche/crema (como el paso activo o la tarjeta destacada).", "section": "colors" },
+      { "name": "La Regla del Color Prestado", "body": "El único color saturado de la home es el de los logos de clientes y el verde de la maqueta de WhatsApp. Ese verde no sale nunca de la maqueta: ni botones, ni enlaces, ni iconos fuera del móvil.", "section": "colors" },
+      { "name": "La Regla de la Cifra", "body": "Las cifras de prueba se componen en Space Grotesk 700, grandes y tabulares, con tracción de −0.03em a −0.04em, y siempre llevan al lado o debajo una frase en Inter que dice qué cuentan. Nunca se inventan: salen de PRODUCT.md.", "section": "typography" },
+      { "name": "La Regla del Titular Sin Etiqueta", "body": "Ningún titular lleva antetítulo (kicker) encima; la sección se presenta con su titular y su entradilla.", "section": "typography" },
+      { "name": "La Regla del Plano Quieto", "body": "Las superficies de marca son planas en reposo. Las sombras aparecen solo en el hover de los botones de relleno, junto con una subida de 2px; las tarjetas pequeñas suben 2px sin sombra.", "section": "elevation" },
+      { "name": "La Regla del Único Objeto", "body": "El móvil es el único elemento con volumen real en la página. Ninguna otra tarjeta se inclina ni gana sombra de objeto.", "section": "elevation" },
+      { "name": "La Regla del Filete Único", "body": "Toda línea estructural mide 1px y es noche o crema translúcida; nunca líneas gruesas ni bordes de color.", "section": "shapes" }
     ],
     "dos": [
-      "Do construir cada pantalla nueva con arena (#F2EFE3) como fondo y tinta nocturna (#13141F) como texto y banda oscura.",
-      "Do usar Space Grotesk 700 con tracking de -0.02em en todo titular, e Inter en todo párrafo.",
-      "Do usar píldoras de 100px para las acciones y radios de 16px para las tarjetas.",
-      "Do tintar líneas, bordes y overlays con la tinta de la marca en alfa.",
-      "Do mantener los párrafos en medidas cortas (420–560px) y los titulares por debajo de ~720px.",
-      "Do repetir la retícula en cruz de 1px cuando una sección se organice en cuadrantes."
+      "Do construir cada superficie con noche (#13141F / #0A0A16) o crema/papel (#F2EFE3 / #FAF8F1), y dejar que el color lo pongan los logos de clientes.",
+      "Do usar Space Grotesk 700 para titulares y cifras, con tracción negativa (−0.02em a −0.04em), e Inter para todo el texto corrido.",
+      "Do dar forma de píldora (100px) a botones y chips, y 20px a las tarjetas.",
+      "Do separar filas y columnas con filetes de 1px, y poner la retícula de 96px en las secciones de noche.",
+      "Do acompañar cada cifra de una frase que diga qué cuenta, con datos reales de PRODUCT.md.",
+      "Do destacar el estado activo invirtiendo noche y crema, como en el paso activo, el chip «persona» y la tarjeta destacada.",
+      "Do animar con cubic-bezier(0.16, 1, 0.3, 1) y apagar todo movimiento con prefers-reduced-motion.",
+      "Do llevar cada llamada a la acción principal a WhatsApp con el botón claro.",
+      "Do mantener intactos los IDs, clases y marcadores que usa el kit de n8n en blog/ y automatizaciones/."
     ],
     "donts": [
-      "Don't introducir un color de acento cromático (ni azules «tech» ni degradados de IA) sin una decisión explícita: el sistema es de dos tintas.",
-      "Don't usar negro (#000) ni blanco puros para texto o fondos; lo más oscuro es noche profunda (#0A0A16) y el blanco queda reservado a los chips de herramientas.",
-      "Don't usar sombras de más del 10% de opacidad en reposo ni elevar tarjetas para darles importancia.",
-      "Don't usar esquinas vivas en botones o tarjetas.",
-      "Don't acelerar el movimiento: las transiciones van entre 0.35s y 1.1s con ease, nunca con rebotes."
+      "Don't volver a «Tortuga»: nada de Barlow Condensed, Roboto Mono, esquinas rectas ni hojas de plano.",
+      "Don't añadir un color de acento ni bordes de color; destacar con tamaño, peso o contraste noche/crema.",
+      "Don't sacar el verde de WhatsApp (#008069) ni la pila de fuentes del sistema fuera de la maqueta del móvil.",
+      "Don't poner antetítulos (kickers) sobre los titulares de sección.",
+      "Don't usar logos de herramientas (n8n, Easypanel, Hostinger) como prueba o gancho.",
+      "Don't sustituir el vídeo de humo, la esfera de puntos ni el wordmark en minúscula.",
+      "Don't inclinar ni dar sombra de objeto a ninguna tarjeta: el móvil es el único objeto con volumen."
     ]
   }
 }

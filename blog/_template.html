@@ -300,23 +300,120 @@
   @media (max-width: 440px) {
     .post-hero-wrap { padding-top: 66px; }
   }
+
+  /* Pie igual que la home */
+  footer.pie-nuevo { position: relative; background: #0A0A16; color: #F2EFE3; padding: clamp(160px, 13vw, 190px) 6% 28px; overflow: hidden; }
+  footer.pie-nuevo::before { content: ""; position: absolute; inset: 0; background: url(/uploads/hero-humo-poster.webp) center / cover no-repeat; opacity: 0.28; -webkit-mask-image: linear-gradient(180deg, transparent 0, transparent 80px, #000 260px); mask-image: linear-gradient(180deg, transparent 0, transparent 80px, #000 260px); }
+  footer.pie-nuevo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, #F2EFE3 0, rgba(242,239,227,0.999) 10px, rgba(242,239,227,0.99) 20px, rgba(242,239,227,0.969) 30px, rgba(242,239,227,0.934) 40px, rgba(242,239,227,0.882) 50px, rgba(242,239,227,0.815) 60px, rgba(242,239,227,0.736) 70px, rgba(242,239,227,0.646) 80px, rgba(242,239,227,0.549) 90px, rgba(242,239,227,0.451) 100px, rgba(242,239,227,0.354) 110px, rgba(242,239,227,0.264) 120px, rgba(242,239,227,0.185) 130px, rgba(242,239,227,0.118) 140px, rgba(242,239,227,0.066) 150px, rgba(242,239,227,0.031) 160px, rgba(242,239,227,0.01) 170px, rgba(242,239,227,0.001) 180px, rgba(242,239,227,0) 190px), linear-gradient(180deg, rgba(10,10,22,0.35) 0%, #0A0A16 88%); }
+  .pie { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; }
+  .pie h2 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(48px, 7vw, 104px); line-height: 0.9; letter-spacing: -0.04em; margin: 0; color: #F2EFE3; }
+  .pie-fila { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px 32px; flex-wrap: wrap; margin-top: 32px; }
+  .pie-fila p { font-size: 19px; line-height: 1.5; color: #C9C4B2; max-width: 460px; margin: 0; }
+  .pie .btn-light { display: inline-flex; align-items: center; gap: 10px; background: #F2EFE3; color: #13141F; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 30px; border-radius: 100px; }
+  .pie-contactos { display: flex; gap: 14px 28px; flex-wrap: wrap; margin-top: 40px; font-size: 16px; }
+  .pie-contactos a { color: #F2EFE3; text-decoration: none; border-bottom: 1px solid rgba(242,239,227,0.3); padding-bottom: 4px; transition: border-color 0.25s ease; }
+  .pie-contactos a:hover { color: #FFFFFF; border-color: #F2EFE3; }
+  .pie-legal { margin-top: 48px; padding-top: 22px; border-top: 1px solid rgba(242,239,227,0.14); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 14px; color: #C9C4B2; }
+  .pie-legal a { color: #C9C4B2; }
+  .pie-legal a:hover { color: #F2EFE3; }
+  .pie-marca { display: flex; align-items: center; }
+  .pie-marca img { height: 48px; width: auto; }
+  .pie-marca img.wordmark { margin-left: -60px; }
+  @media (max-width: 560px) { .pie-fila p { font-size: 17px; } .pie-contactos { flex-direction: column; align-items: flex-start; } }
+
+  /* Menú igual que la home */
+  .site-header .brand img { height: 58px; }
+  .site-header .brand img.wordmark { margin-left: -76px; }
+  .site-header .nav-links { gap: 36px; }
+  .site-header .nav-links a { font-size: 16px; }
+  .site-header .nav-links .nav-wa { display: none; }
+  @media (max-width: 640px) {
+    .site-header .brand img { height: 46px; }
+    .site-header .brand img.wordmark { margin-left: -58px; }
+    .site-header .nav-links { gap: 16px; }
+    .site-header .nav-links a { font-size: 14px; }
+  }
+  @media (max-width: 440px) {
+    .site-header { padding: 16px 5%; }
+    .site-header .brand img { height: 34px; }
+    .site-header .brand img.wordmark { margin-left: -42px; }
+    .site-header .nav-links { gap: 4px; flex-wrap: nowrap; }
+    .site-header .nav-links a { font-size: 14px; padding: 12px 8px; border-bottom: 0; } .site-header .nav-links a.current { border-bottom: 0; padding-bottom: 12px; text-decoration: underline; text-underline-offset: 6px; }
+    .site-header .nav-links .nav-trabajo, .site-header .nav-links .nav-contacto, .site-header .nav-links .nav-casos { display: none; }
+    .site-header .nav-links .nav-wa { display: inline-block; background: #F2EFE3; color: #13141F; border-radius: 100px; padding: 10px 16px; margin-left: 4px; font-weight: 600; }
+  }
+
+  /* Logo de malia recortado: más nítido */
+  .navbar .brand, .site-header .brand { gap: 8px; }
+  .navbar .brand img, .site-header .brand img { height: 54px; width: auto; margin: -7px 0; }
+  .navbar .brand img.wordmark, .site-header .brand img.wordmark { height: 24px; margin-left: 0; }
+  .pie-marca { gap: 8px; }
+  .pie-marca img { height: 60px; width: auto; margin: -8px 0; }
+  .pie-marca img.wordmark { height: 28px; margin: 0; }
+  @media (max-width: 640px) {
+    .navbar .brand img, .site-header .brand img { height: 44px; }
+    .navbar .brand img.wordmark, .site-header .brand img.wordmark { height: 20px; }
+  }
+  @media (max-width: 440px) {
+    .navbar .brand, .site-header .brand { gap: 8px; }
+    .navbar .brand img, .site-header .brand img { height: 38px; }
+    .navbar .brand img.wordmark, .site-header .brand img.wordmark { height: 17px; }
+  }
+
+  /* Firma de Manuel con enlace a LinkedIn */
+  .pie-top { display: block; }
+  .firma { display: inline-flex; align-items: center; gap: 14px; margin-top: 36px; padding: 10px 18px 10px 10px; border: 1px solid rgba(242,239,227,0.18); border-radius: 100px; text-decoration: none; color: #F2EFE3; transition: border-color 0.3s ease, background-color 0.3s ease; max-width: 100%; }
+  .firma:hover { color: #F2EFE3; border-color: rgba(242,239,227,0.45); background: rgba(242,239,227,0.04); }
+  .firma:focus-visible { outline: 2px solid #F2EFE3; outline-offset: 4px; }
+  .firma-foto { flex-shrink: 0; width: 52px; height: 52px; border-radius: 50%; background: #E4DFCC center / cover no-repeat; color: #13141F; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 17px; }
+  img.firma-foto { object-fit: cover; display: block; }
+  .firma-txt { display: flex; flex-direction: column; min-width: 0; }
+  .firma-txt b { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 17px; }
+  .firma-txt small { font-size: 14px; color: #C9C4B2; }
+  .firma-li { flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; margin-left: 12px; padding-left: 16px; border-left: 1px solid rgba(242,239,227,0.18); font-size: 14px; font-weight: 600; }
+  @media (max-width: 560px) { .firma { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 4px 14px; border-radius: 20px; padding: 12px 16px 12px 12px; } .firma-foto { grid-row: span 2; } .firma-li { grid-column: 2; margin: 2px 0 0; padding: 0; border-left: 0; } }
+
+  /* Firma: arreglo móvil */
+  .firma picture { display: contents; }
+  @media (max-width: 560px) {
+    .firma { display: grid; grid-template-columns: 52px minmax(0, 1fr); align-items: center; }
+    .firma .firma-foto { grid-column: 1; grid-row: 1 / span 2; }
+    .firma .firma-txt { grid-column: 2; grid-row: 1; }
+    .firma .firma-li { grid-column: 2; grid-row: 2; }
+    .firma-txt b { font-size: 16px; }
+    .firma-txt small { font-size: 13px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    html { scroll-behavior: auto; }
+  }
+
+  .saltar { position: absolute; left: 12px; top: -60px; z-index: 300; background: #F2EFE3; color: #13141F; padding: 10px 16px; border-radius: 100px; font-weight: 600; text-decoration: none; }
+  .saltar:focus { top: 12px; }
+  .site-header:focus-within { transform: none; }
+  h1, h2, h3 { text-wrap: balance; }
+  p, li { text-wrap: pretty; }
 </style>
 </head>
 <body>
 
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <nav class="site-header" id="site-header">
   <a class="brand" href="/">
-    <picture><source srcset="/uploads/logo-inverted.webp" type="image/webp"><img src="/uploads/logo-inverted.png" alt="malia" width="200" height="200"></picture>
-    <picture><source srcset="/uploads/malia-wordmark-blanco.webp" type="image/webp"><img class="wordmark" src="/uploads/malia-wordmark-blanco.png" alt="malia" width="1584" height="396"></picture>
+    <picture><source srcset="/uploads/malia-esfera-120.webp" type="image/webp"><img src="/uploads/malia-esfera.png" alt="malia" width="361" height="359"></picture>
+    <picture><source srcset="/uploads/malia-wordmark-recorte.webp" type="image/webp"><img class="wordmark" src="/uploads/malia-wordmark-recorte.png" alt="" width="402" height="126"></picture>
   </a>
   <div class="nav-links">
-    <a href="/#servicios">Servicios</a>
-    <a href="/#casos">Casos</a>
-    <a href="/automatizaciones">Automatizaciones</a>
+    <a href="/">Inicio</a>
+    <a href="/#como-trabajo" class="nav-trabajo">Cómo trabajo</a>
+    <a href="/#casos" class="nav-casos">Casos</a>
     <a class="current" href="/blog">Blog</a>
-    <a href="/#contacto">Contacto</a>
+    <a href="#contacto" class="nav-contacto">Contacto</a>
+    <a class="nav-wa" href="https://wa.me/34611459336?text=Hola%20Manuel%2C%20tengo%20un%20negocio%20y%20quiero%20saber%20qu%C3%A9%20podr%C3%ADa%20automatizar." target="_blank" rel="noopener">WhatsApp</a>
   </div>
 </nav>
+<main id="contenido">
 
 <div class="post-hero-wrap">
   <div class="post-hero">
@@ -339,42 +436,38 @@ __CONTENT__
 <div class="post-cta">
   <div class="box">
     <h3>¿Quieres algo así para tu negocio?</h3>
-    <p>Primera consulta sin coste, sin compromiso.</p>
-    <a class="btn-light" href="mailto:manuelmaliaempr@gmail.com">Agenda una llamada</a>
+    <p>Cuéntame qué tarea te quita más tiempo. La primera consulta es gratis y sin compromiso.</p>
+    <a class="btn-light" href="https://wa.me/34611459336?text=Hola%20Manuel%2C%20tengo%20un%20negocio%20y%20quiero%20saber%20qu%C3%A9%20podr%C3%ADa%20automatizar." target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
   </div>
 </div>
 
-<footer id="contacto">
-  <div class="footer-top">
-    <div class="footer-brand">
-      <div class="footer-logo">
-        <picture><source srcset="/uploads/logo-inverted.webp" type="image/webp"><img src="/uploads/logo-inverted.png" alt="malia" loading="lazy" width="200" height="200"></picture>
-        <picture><source srcset="/uploads/malia-wordmark-blanco.webp" type="image/webp"><img class="wordmark" src="/uploads/malia-wordmark-blanco.png" alt="malia" loading="lazy" width="1584" height="396"></picture>
+</main>
+
+<footer id="contacto" class="pie-nuevo">
+  <div class="pie">
+    <div class="pie-top">
+      <div>
+    <h2>¿Hablamos?</h2>
+    <div class="pie-fila">
+      <p>Cuéntame qué tarea te quita más tiempo. La primera consulta es gratis y sin compromiso, y te contesto yo.</p>
+      <a class="btn-light" href="https://wa.me/34611459336?text=Hola%20Manuel%2C%20tengo%20un%20negocio%20y%20quiero%20saber%20qu%C3%A9%20podr%C3%ADa%20automatizar." target="_blank" rel="noopener">Escríbeme por WhatsApp →</a>
+    </div>
       </div>
-      <h3>¿Hablamos?</h3>
-      <p>Empieza a recuperar tu tiempo. Primera consulta sin coste, sin compromiso.</p>
-      <a class="btn-light" href="mailto:manuelmaliaempr@gmail.com">Agenda una llamada</a>
+      <a class="firma" href="https://www.linkedin.com/in/manuel-malia-vidal-921778224" target="_blank" rel="noopener">
+      <picture><source srcset="/uploads/manuel.webp" type="image/webp"><img class="firma-foto" src="/uploads/manuel.jpg" alt="" width="200" height="200" loading="lazy"></picture>
+      <span class="firma-txt"><b>Manuel Malia Vidal</b><small>Quien te contesta, monta y mantiene tus automatizaciones</small></span>
+      <span class="firma-li"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn ↗</span>
+    </a>
     </div>
-    <div class="footer-divider"></div>
-    <div class="footer-contact">
-      <span class="label">Contacto</span>
-      <a href="mailto:manuelmaliaempr@gmail.com">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-        manuelmaliaempr@gmail.com
-      </a>
-      <a href="tel:+34611459336">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1.5 1.5 0 0 1 1.6-.3c1 .4 2.1.6 3.2.6a1.5 1.5 0 0 1 1.5 1.5V21a1.5 1.5 0 0 1-1.5 1.5C10.4 22.5 1.5 13.6 1.5 3.5A1.5 1.5 0 0 1 3 2h3.6a1.5 1.5 0 0 1 1.5 1.5c0 1.1.2 2.2.6 3.2.2.5 0 1.1-.3 1.6L6.6 10.8Z"/></svg>
-        611 459 336
-      </a>
-      <a href="https://instagram.com/malialabs_" target="_blank" rel="noopener">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
-        @malialabs_
-      </a>
+    <div class="pie-contactos">
+      <a href="tel:+34611459336">Llamar al 611 459 336</a>
+      <a href="mailto:manuelmaliaempr@gmail.com">manuelmaliaempr@gmail.com</a>
+      <a href="https://instagram.com/malialabs_" target="_blank" rel="noopener">Instagram @malialabs_</a>
     </div>
-  </div>
-  <div class="footer-bottom">
-    <p class="tag">Malia — Automatización con IA para pymes · Barbate, Cádiz</p>
-    <p class="copy">© 2026 Malia</p>
+    <div class="pie-legal">
+      <span class="pie-marca"><picture><source srcset="/uploads/malia-esfera-120.webp" type="image/webp"><img src="/uploads/malia-esfera.png" alt="malia" loading="lazy" width="361" height="359"></picture><picture><source srcset="/uploads/malia-wordmark-recorte.webp" type="image/webp"><img class="wordmark" src="/uploads/malia-wordmark-recorte.png" alt="" loading="lazy" width="402" height="126"></picture></span>
+      <span><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · © 2026 Malia</span>
+    </div>
   </div>
 </footer>
 

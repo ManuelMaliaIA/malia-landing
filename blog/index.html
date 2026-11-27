@@ -85,7 +85,7 @@
   .blog-hero-wrap {
     position: relative;
     overflow: hidden;
-    padding-top: 124px;
+    padding-top: 100px;
     background: radial-gradient(ellipse 70% 55% at 18% 0%, rgba(42,44,61,1) 0%, rgba(19,20,31,1) 65%);
   }
   .blog-hero-wrap .divider-h {
@@ -96,7 +96,7 @@
     position: relative;
     max-width: 1320px;
     margin: 0 auto;
-    padding: 48px 6% 56px;
+    padding: 16px 6% 48px;
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
@@ -206,14 +206,14 @@
   .posts-grid {
     max-width: 1320px;
     margin: 0 auto;
-    padding: 44px 6% 110px;
+    padding: 44px 6% 48px;
     display: grid;
     grid-template-columns: 2fr 1fr;
     gap: 28px;
     align-items: start;
   }
   @media (max-width: 900px) {
-    .posts-grid { grid-template-columns: 1fr; padding: 32px 6% 90px; }
+    .posts-grid { grid-template-columns: 1fr; padding: 32px 6% 40px; }
   }
   .posts-grid:empty {
     display: block;
@@ -519,23 +519,126 @@
   @media (max-width: 440px) {
     .blog-hero-wrap { padding-top: 66px; }
   }
+
+  /* Pie igual que la home */
+  footer.pie-nuevo { position: relative; background: #0A0A16; color: #F2EFE3; padding: clamp(160px, 13vw, 190px) 6% 28px; overflow: hidden; }
+  footer.pie-nuevo::before { content: ""; position: absolute; inset: 0; background: url(/uploads/hero-humo-poster.webp) center / cover no-repeat; opacity: 0.28; -webkit-mask-image: linear-gradient(180deg, transparent 0, transparent 80px, #000 260px); mask-image: linear-gradient(180deg, transparent 0, transparent 80px, #000 260px); }
+  footer.pie-nuevo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, #F2EFE3 0, rgba(242,239,227,0.999) 10px, rgba(242,239,227,0.99) 20px, rgba(242,239,227,0.969) 30px, rgba(242,239,227,0.934) 40px, rgba(242,239,227,0.882) 50px, rgba(242,239,227,0.815) 60px, rgba(242,239,227,0.736) 70px, rgba(242,239,227,0.646) 80px, rgba(242,239,227,0.549) 90px, rgba(242,239,227,0.451) 100px, rgba(242,239,227,0.354) 110px, rgba(242,239,227,0.264) 120px, rgba(242,239,227,0.185) 130px, rgba(242,239,227,0.118) 140px, rgba(242,239,227,0.066) 150px, rgba(242,239,227,0.031) 160px, rgba(242,239,227,0.01) 170px, rgba(242,239,227,0.001) 180px, rgba(242,239,227,0) 190px), linear-gradient(180deg, rgba(10,10,22,0.35) 0%, #0A0A16 88%); }
+  .pie { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; }
+  .pie h2 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(48px, 7vw, 104px); line-height: 0.9; letter-spacing: -0.04em; margin: 0; color: #F2EFE3; }
+  .pie-fila { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px 32px; flex-wrap: wrap; margin-top: 32px; }
+  .pie-fila p { font-size: 19px; line-height: 1.5; color: #C9C4B2; max-width: 460px; margin: 0; }
+  .pie .btn-light { display: inline-flex; align-items: center; gap: 10px; background: #F2EFE3; color: #13141F; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16px 30px; border-radius: 100px; }
+  .pie-contactos { display: flex; gap: 14px 28px; flex-wrap: wrap; margin-top: 40px; font-size: 16px; }
+  .pie-contactos a { color: #F2EFE3; text-decoration: none; border-bottom: 1px solid rgba(242,239,227,0.3); padding-bottom: 4px; transition: border-color 0.25s ease; }
+  .pie-contactos a:hover { color: #FFFFFF; border-color: #F2EFE3; }
+  .pie-legal { margin-top: 48px; padding-top: 22px; border-top: 1px solid rgba(242,239,227,0.14); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 14px; color: #C9C4B2; }
+  .pie-legal a { color: #C9C4B2; }
+  .pie-legal a:hover { color: #F2EFE3; }
+  .pie-marca { display: flex; align-items: center; }
+  .pie-marca img { height: 48px; width: auto; }
+  .pie-marca img.wordmark { margin-left: -60px; }
+  @media (max-width: 560px) { .pie-fila p { font-size: 17px; } .pie-contactos { flex-direction: column; align-items: flex-start; } }
+
+  /* Fondo del primer bloque: el mismo humo que el pie */
+  .blog-hero-wrap::before { content: ""; position: absolute; inset: 0; background: url(/uploads/hero-humo-poster.webp) center / cover no-repeat; opacity: 0.28; pointer-events: none; }
+  .blog-hero-wrap::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(19,20,31,0.35) 0%, #13141F 92%); pointer-events: none; }
+  .blog-hero, .blog-hero-wrap .divider-h { z-index: 1; }
+
+  /* Menú igual que la home */
+  .site-header .brand img { height: 58px; }
+  .site-header .brand img.wordmark { margin-left: -76px; }
+  .site-header .nav-links { gap: 36px; }
+  .site-header .nav-links a { font-size: 16px; }
+  .site-header .nav-links .nav-wa { display: none; }
+  @media (max-width: 640px) {
+    .site-header .brand img { height: 46px; }
+    .site-header .brand img.wordmark { margin-left: -58px; }
+    .site-header .nav-links { gap: 16px; }
+    .site-header .nav-links a { font-size: 14px; }
+  }
+  @media (max-width: 440px) {
+    .site-header { padding: 16px 5%; }
+    .site-header .brand img { height: 34px; }
+    .site-header .brand img.wordmark { margin-left: -42px; }
+    .site-header .nav-links { gap: 4px; flex-wrap: nowrap; }
+    .site-header .nav-links a { font-size: 14px; padding: 12px 8px; border-bottom: 0; } .site-header .nav-links a.current { border-bottom: 0; padding-bottom: 12px; text-decoration: underline; text-underline-offset: 6px; }
+    .site-header .nav-links .nav-trabajo, .site-header .nav-links .nav-contacto, .site-header .nav-links .nav-casos { display: none; }
+    .site-header .nav-links .nav-wa { display: inline-block; background: #F2EFE3; color: #13141F; border-radius: 100px; padding: 10px 16px; margin-left: 4px; font-weight: 600; }
+  }
+
+  /* Logo de malia recortado: más nítido */
+  .navbar .brand, .site-header .brand { gap: 8px; }
+  .navbar .brand img, .site-header .brand img { height: 54px; width: auto; margin: -7px 0; }
+  .navbar .brand img.wordmark, .site-header .brand img.wordmark { height: 24px; margin-left: 0; }
+  .pie-marca { gap: 8px; }
+  .pie-marca img { height: 60px; width: auto; margin: -8px 0; }
+  .pie-marca img.wordmark { height: 28px; margin: 0; }
+  @media (max-width: 640px) {
+    .navbar .brand img, .site-header .brand img { height: 44px; }
+    .navbar .brand img.wordmark, .site-header .brand img.wordmark { height: 20px; }
+  }
+  @media (max-width: 440px) {
+    .navbar .brand, .site-header .brand { gap: 8px; }
+    .navbar .brand img, .site-header .brand img { height: 38px; }
+    .navbar .brand img.wordmark, .site-header .brand img.wordmark { height: 17px; }
+  }
+
+  /* Firma de Manuel con enlace a LinkedIn */
+  .pie-top { display: block; }
+  .firma { display: inline-flex; align-items: center; gap: 14px; margin-top: 36px; padding: 10px 18px 10px 10px; border: 1px solid rgba(242,239,227,0.18); border-radius: 100px; text-decoration: none; color: #F2EFE3; transition: border-color 0.3s ease, background-color 0.3s ease; max-width: 100%; }
+  .firma:hover { color: #F2EFE3; border-color: rgba(242,239,227,0.45); background: rgba(242,239,227,0.04); }
+  .firma:focus-visible { outline: 2px solid #F2EFE3; outline-offset: 4px; }
+  .firma-foto { flex-shrink: 0; width: 52px; height: 52px; border-radius: 50%; background: #E4DFCC center / cover no-repeat; color: #13141F; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 17px; }
+  img.firma-foto { object-fit: cover; display: block; }
+  .firma-txt { display: flex; flex-direction: column; min-width: 0; }
+  .firma-txt b { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 17px; }
+  .firma-txt small { font-size: 14px; color: #C9C4B2; }
+  .firma-li { flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; margin-left: 12px; padding-left: 16px; border-left: 1px solid rgba(242,239,227,0.18); font-size: 14px; font-weight: 600; }
+  @media (max-width: 560px) { .firma { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 4px 14px; border-radius: 20px; padding: 12px 16px 12px 12px; } .firma-foto { grid-row: span 2; } .firma-li { grid-column: 2; margin: 2px 0 0; padding: 0; border-left: 0; } }
+
+  /* Firma: arreglo móvil */
+  .firma picture { display: contents; }
+  @media (max-width: 560px) {
+    .firma { display: grid; grid-template-columns: 52px minmax(0, 1fr); align-items: center; }
+    .firma .firma-foto { grid-column: 1; grid-row: 1 / span 2; }
+    .firma .firma-txt { grid-column: 2; grid-row: 1; }
+    .firma .firma-li { grid-column: 2; grid-row: 2; }
+    .firma-txt b { font-size: 16px; }
+    .firma-txt small { font-size: 13px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    html { scroll-behavior: auto; }
+  }
+
+  .saltar { position: absolute; left: 12px; top: -60px; z-index: 300; background: #F2EFE3; color: #13141F; padding: 10px 16px; border-radius: 100px; font-weight: 600; text-decoration: none; }
+  .saltar:focus { top: 12px; }
+  .site-header:focus-within { transform: none; }
+  .post-card .cover { aspect-ratio: 16 / 9; object-fit: cover; }
+  h1, h2, h3 { text-wrap: balance; }
+  p, li { text-wrap: pretty; }
 </style>
 </head>
 <body>
 
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 <nav class="site-header" id="site-header">
   <a class="brand" href="/">
-    <picture><source srcset="/uploads/logo-inverted.webp" type="image/webp"><img src="/uploads/logo-inverted.png" alt="malia" width="200" height="200"></picture>
-    <picture><source srcset="/uploads/malia-wordmark-blanco.webp" type="image/webp"><img class="wordmark" src="/uploads/malia-wordmark-blanco.png" alt="malia" width="1584" height="396"></picture>
+    <picture><source srcset="/uploads/malia-esfera-120.webp" type="image/webp"><img src="/uploads/malia-esfera.png" alt="malia" width="361" height="359"></picture>
+    <picture><source srcset="/uploads/malia-wordmark-recorte.webp" type="image/webp"><img class="wordmark" src="/uploads/malia-wordmark-recorte.png" alt="" width="402" height="126"></picture>
   </a>
   <div class="nav-links">
-    <a href="/#servicios">Servicios</a>
-    <a href="/#casos">Casos</a>
-    <a href="/automatizaciones">Automatizaciones</a>
+    <a href="/">Inicio</a>
+    <a href="/#como-trabajo" class="nav-trabajo">Cómo trabajo</a>
+    <a href="/#casos" class="nav-casos">Casos</a>
     <a class="current" href="/blog">Blog</a>
-    <a href="/#contacto">Contacto</a>
+    <a href="#contacto" class="nav-contacto">Contacto</a>
+    <a class="nav-wa" href="https://wa.me/34611459336?text=Hola%20Manuel%2C%20tengo%20un%20negocio%20y%20quiero%20saber%20qu%C3%A9%20podr%C3%ADa%20automatizar." target="_blank" rel="noopener">WhatsApp</a>
   </div>
 </nav>
+<main id="contenido">
 
 <div class="blog-hero-wrap">
   <div class="blog-hero">
@@ -579,41 +682,37 @@
   </div>
 </div>
 
-<div class="posts-grid" id="posts-grid"><!-- BLOG_POSTS_START --><a class="post-card" href="/blog/ap-automation-tools-guia-2026"><span class="tag">Automatización con IA</span><img class="cover" src="https://theprocesshacker.com/images/2024/03/The-10-Best-AP-Automation-Software-Tools-In-2024.png" alt="Herramientas de automatización AP: guía completa para optimizar cuentas por pagar en 2026"><div class="body"><span class="date">13 de noviembre de 2026</span><h2>Herramientas de automatización AP: guía completa para optimizar cuentas por pagar en 2026</h2><p class="excerpt">Descubre las mejores AP automation tools de 2026 para automatizar cuentas por pagar, optimizar flujos, reducir errores y elegir la solución ideal para tu empresa.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/generative-ai-news-nueva-era-interactiva"><span class="tag">Automatización con IA</span><img class="cover" src="https://images.theconversation.com/files/648758/original/file-20250213-15-mbdunc.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C6709%2C4476&q=50&auto=format&w=768&h=512&fit=crop&dpr=2" alt="Generative AI News: Avances revolucionarios en inteligencia artificial que transforman contenido en experiencias interactivas"><div class="body"><span class="date">11 de noviembre de 2026</span><h2>Generative AI News: Avances revolucionarios en inteligencia artificial que transforman contenido en experiencias interactivas</h2><p class="excerpt">Discover the latest in generative AI: from interactive worlds and video creation to breakthroughs in science, creativity, and multimodal innovation.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/business-automation-ai-transformacion-laboral"><span class="tag">Automatización con IA</span><img class="cover" src="https://www.designfreelogoonline.com/wp-content/uploads/2025/02/AI-Automation-Business.webp" alt="Business automation AI: cómo está revolucionando la automatización empresarial y optimizando procesos"><div class="body"><span class="date">9 de noviembre de 2026</span><h2>Business automation AI: cómo está revolucionando la automatización empresarial y optimizando procesos</h2><p class="excerpt">Discover how business automation AI is revolutionizing work by streamlining processes, reducing manual tasks, and enabling smarter, faster decisions for your business.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/business-automation-tools-nueva-ola"><span class="tag">Automatización con IA</span><img class="cover" src="https://i.ytimg.com/vi/XaOAGhujae4/maxresdefault.jpg" alt="Herramientas de automatización empresarial: cómo transformar procesos y optimizar tu negocio"><div class="body"><span class="date">6 de noviembre de 2026</span><h2>Herramientas de automatización empresarial: cómo transformar procesos y optimizar tu negocio</h2><p class="excerpt">Discover how business automation tools are transforming companies by simplifying tasks, enhancing workflows, and integrating AI. Learn the types, benefits, and risks to choose the best solution for your business.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/automation-in-business-impact"><span class="tag">Automatización con IA</span><img class="cover" src="https://www.sweetprocess.com/wp-content/uploads/2021/09/Business-Automation-Tips-1030x579-1.jpg" alt="Automation in business: el impacto de la automatización en la transformación empresarial"><div class="body"><span class="date">4 de noviembre de 2026</span><h2>Automation in business: el impacto de la automatización en la transformación empresarial</h2><p class="excerpt">Discover how automation in business is transforming companies, enhancing efficiency, reducing costs, and improving decision-making with cutting-edge technology.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/business-automation-software-2026"><span class="tag">Automatización con IA</span><img class="cover" src="https://i.ytimg.com/vi/XaOAGhujae4/maxresdefault.jpg" alt="Cómo el business automation software está transformando los procesos empresariales en 2026"><div class="body"><span class="date">28 de octubre de 2026</span><h2>Cómo el business automation software está transformando los procesos empresariales en 2026</h2><p class="excerpt">Discover how business automation software is transforming workflows in 2026. Learn about BOAT, AI-powered processes, and the keys to smarter automation.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/ai-logo-generator-crear-logotipo-seguro"><span class="tag">Automatización con IA</span><img class="cover" src="https://content-management-files.canva.com/9bda43da-f311-4fdc-bd1e-7c9dc3eed957/product_ai-logo-generator_hero_2x.png?resize-format=auto&resize-quality=70" alt="Cómo usar un ai logo generator para crear un logotipo rápido y seguro para tu marca"><div class="body"><span class="date">26 de octubre de 2026</span><h2>Cómo usar un ai logo generator para crear un logotipo rápido y seguro para tu marca</h2><p class="excerpt">Descubre cómo usar un AI logo generator para crear un logotipo rápido y seguro, evitando problemas legales y errores comunes que puedan dañar tu marca.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/business-workflow-automation-revolucion-2026"><span class="tag">Automatización con IA</span><img class="cover" src="https://cdn.prod.website-files.com/5d9bdb47e33988bf5815bfed/677be452f636b7ef658ee87e_659ddf72cf92ea82864a6a51_Copy%2520of%2520Quick%2520Guide%2520to%2520Workflow%2520Automation.png" alt="Automatización de flujos de trabajo empresariales: cómo transformar procesos con IA y tecnología avanzada"><div class="body"><span class="date">13 de octubre de 2026</span><h2>Automatización de flujos de trabajo empresariales: cómo transformar procesos con IA y tecnología avanzada</h2><p class="excerpt">Discover how business workflow automation and AI agents are revolutionizing processes. Learn key technologies, benefits, risks, and best practices for 2026.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/ai-security-news-ataques-bancos-medidas"><span class="tag">Automatización con IA</span><img class="cover" src="https://image.cnbcfm.com/api/v1/image/108364533-17896662351789666232-48439426304-1080pnbcnews.jpg?v=1789666234&w=750&h=422&vtcrop=y" alt="Noticias de seguridad en IA: agentes fuera de control, ataques a bancos y medidas para proteger sistemas"><div class="body"><span class="date">11 de octubre de 2026</span><h2>Noticias de seguridad en IA: agentes fuera de control, ataques a bancos y medidas para proteger sistemas</h2><p class="excerpt">Discover this week's AI security news: rogue agents, bank attacks in South Korea, security breaches, and new measures from firms and lawmakers tackling AI risks.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/ibm-cloud-pak-business-automation-ai"><span class="tag">Automatización con IA</span><img class="cover" src="https://dw1.s81c.com//IMWUC/MessageImages/ea08de505bcf42fdaa32bf7fb7a6c9a8.png" alt="IBM Cloud Pak for Business Automation: Cómo esta plataforma revoluciona la automatización empresarial con IA"><div class="body"><span class="date">9 de octubre de 2026</span><h2>IBM Cloud Pak for Business Automation: Cómo esta plataforma revoluciona la automatización empresarial con IA</h2><p class="excerpt">Descubre cómo IBM Cloud Pak for Business Automation revoluciona la automatización empresarial con IA, integrando flujos, decisiones y análisis en una suite modular.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/ai-automation-cambio-empresas-empleos"><span class="tag">Automatización con IA</span><img class="cover" src="https://www.hirist.tech/blog/wp-content/uploads/2026/06/What-is-AI-Automation-1024x683.webp" alt="Automatización con IA: cómo está transformando empresas, flujos de trabajo y empleos en 2026"><div class="body"><span class="date">5 de octubre de 2026</span><h2>Automatización con IA: cómo está transformando empresas, flujos de trabajo y empleos en 2026</h2><p class="excerpt">Descubre cómo la AI automation está transformando empresas, tareas y empleos. Avances, desafíos y su impacto en productividad y futuro laboral.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/marketing-automation-transforma-clientes"><span class="tag">Automatización con IA</span><img class="cover" src="https://rocketium.com/academy/wp-content/uploads/2020/11/Untitled-design-1.png" alt="Marketing Automation: Cómo esta tecnología está transformando el marketing y optimizando la relación con los clientes"><div class="body"><span class="date">27 de septiembre de 2026</span><h2>Marketing Automation: Cómo esta tecnología está transformando el marketing y optimizando la relación con los clientes</h2><p class="excerpt">Descubre cómo el marketing automation está transformando las estrategias de empresas al automatizar tareas, mejorar campañas y personalizar audiencias con precisión.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/business-automation-services-ia-cambioempresas"><span class="tag">Automatización con IA</span><img class="cover" src="https://www.sweetprocess.com/wp-content/uploads/2021/09/Business-Automation-Tips-1030x579-1.jpg" alt="Business automation services: cómo transformar empresas con IA y automatización integrada"><div class="body"><span class="date">25 de septiembre de 2026</span><h2>Business automation services: cómo transformar empresas con IA y automatización integrada</h2><p class="excerpt">Discover how business automation services, AI, and advanced workflows are transforming companies. Explore strategies, tools, and trends for 2026 success.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/which-business-processes-automation"><span class="tag">Automatización con IA</span><img class="cover" src="https://assets-site.staticpipefy.com/production/wp-content/uploads/2023/11/how-to-automate-business-processes.png" alt="Qué procesos de negocio conviene automatizar: guía completa para elegir bien"><div class="body"><span class="date">24 de septiembre de 2026</span><h2>Qué procesos de negocio conviene automatizar: guía completa para elegir bien</h2><p class="excerpt">Discover which business processes are best for automation. Learn how to choose tasks based on repetition, rules, and impact to boost efficiency and reduce costs.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/small-business-automation-2026"><span class="tag">Automatización con IA</span><img class="cover" src="https://www.doforms.com/wp-content/uploads/2024/06/small-business-automation.jpg" alt="Automatización para pequeños negocios: cómo la IA está transformando las pymes en 2026"><div class="body"><span class="date">21 de septiembre de 2026</span><h2>Automatización para pequeños negocios: cómo la IA está transformando las pymes en 2026</h2><p class="excerpt">Discover how small business automation is transforming operations in 2026. Learn key tools, AI benefits, and strategies to save time, reduce tasks, and boost growth.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/business-process-automation-revolution-2026"><span class="tag">Automatización con IA</span><img class="cover" src="https://itirra.com/wp-content/uploads/2022/09/unnamed-1-3.png" alt="Business process automation: cómo está transformando el trabajo y las empresas en 2026"><div class="body"><span class="date">21 de septiembre de 2026</span><h2>Business process automation: cómo está transformando el trabajo y las empresas en 2026</h2><p class="excerpt">"Descubre cómo la business process automation está transformando empresas en 2026: automatización de procesos, IA, tendencias clave y casos de uso prácticos."</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/chatgpt-business-automation-tools-2026"><span class="tag">Automatización con IA</span><img class="cover" src="https://miro.medium.com/0*Owmrjdm6WUbBCpFV" alt="Herramientas de ChatGPT para automatizar tu negocio: la guía definitiva para optimizar el trabajo en 2026"><div class="body"><span class="date">14 de septiembre de 2026</span><h2>Herramientas de ChatGPT para automatizar tu negocio: la guía definitiva para optimizar el trabajo en 2026</h2><p class="excerpt">Descubre cómo los ChatGPT Business Automation Tools revolucionarán el trabajo en 2026. Guía completa para automatizar procesos con herramientas avanzadas.</p><span class="read-more">Leer más →</span></div></a><!-- BLOG_POSTS_END --></div>
+<div class="posts-grid" id="posts-grid"><!-- BLOG_POSTS_START --><a class="post-card" href="/blog/ap-automation-tools-guia-2026"><span class="tag">Automatización con IA</span><img class="cover" loading="lazy" decoding="async" src="https://theprocesshacker.com/images/2024/03/The-10-Best-AP-Automation-Software-Tools-In-2024.png" alt="Herramientas de automatización AP: guía completa para optimizar cuentas por pagar en 2026"><div class="body"><span class="date">13 de noviembre de 2026</span><h2>Herramientas de automatización AP: guía completa para optimizar cuentas por pagar en 2026</h2><p class="excerpt">Descubre las mejores AP automation tools de 2026 para automatizar cuentas por pagar, optimizar flujos, reducir errores y elegir la solución ideal para tu empresa.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/generative-ai-news-nueva-era-interactiva"><span class="tag">Automatización con IA</span><img class="cover" loading="lazy" decoding="async" src="https://images.theconversation.com/files/648758/original/file-20250213-15-mbdunc.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C6709%2C4476&q=50&auto=format&w=768&h=512&fit=crop&dpr=2" alt="Generative AI News: Avances revolucionarios en inteligencia artificial que transforman contenido en experiencias interactivas"><div class="body"><span class="date">11 de noviembre de 2026</span><h2>Generative AI News: Avances revolucionarios en inteligencia artificial que transforman contenido en experiencias interactivas</h2><p class="excerpt">Discover the latest in generative AI: from interactive worlds and video creation to breakthroughs in science, creativity, and multimodal innovation.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/business-automation-ai-transformacion-laboral"><span class="tag">Automatización con IA</span><img class="cover" loading="lazy" decoding="async" src="https://www.designfreelogoonline.com/wp-content/uploads/2025/02/AI-Automation-Business.webp" alt="Business automation AI: cómo está revolucionando la automatización empresarial y optimizando procesos"><div class="body"><span class="date">9 de noviembre de 2026</span><h2>Business automation AI: cómo está revolucionando la automatización empresarial y optimizando procesos</h2><p class="excerpt">Discover how business automation AI is revolutionizing work by streamlining processes, reducing manual tasks, and enabling smarter, faster decisions for your business.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/business-automation-tools-nueva-ola"><span class="tag">Automatización con IA</span><img class="cover" loading="lazy" decoding="async" src="https://i.ytimg.com/vi/XaOAGhujae4/maxresdefault.jpg" alt="Herramientas de automatización empresarial: cómo transformar procesos y optimizar tu negocio"><div class="body"><span class="date">6 de noviembre de 2026</span><h2>Herramientas de automatización empresarial: cómo transformar procesos y optimizar tu negocio</h2><p class="excerpt">Discover how business automation tools are transforming companies by simplifying tasks, enhancing workflows, and integrating AI. Learn the types, benefits, and risks to choose the best solution for your business.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/automation-in-business-impact"><span class="tag">Automatización con IA</span><img class="cover" loading="lazy" decoding="async" src="https://www.sweetprocess.com/wp-content/uploads/2021/09/Business-Automation-Tips-1030x579-1.jpg" alt="Automation in business: el impacto de la automatización en la transformación empresarial"><div class="body"><span class="date">4 de noviembre de 2026</span><h2>Automation in business: el impacto de la automatización en la transformación empresarial</h2><p class="excerpt">Discover how automation in business is transforming companies, enhancing efficiency, reducing costs, and improving decision-making with cutting-edge technology.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/business-automation-software-2026"><span class="tag">Automatización con IA</span><img class="cover" loading="lazy" decoding="async" src="https://i.ytimg.com/vi/XaOAGhujae4/maxresdefault.jpg" alt="Cómo el business automation software está transformando los procesos empresariales en 2026"><div class="body"><span class="date">28 de octubre de 2026</span><h2>Cómo el business automation software está transformando los procesos empresariales en 2026</h2><p class="excerpt">Discover how business automation software is transforming workflows in 2026. Learn about BOAT, AI-powered processes, and the keys to smarter automation.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/ai-logo-generator-crear-logotipo-seguro"><span class="tag">Automatización con IA</span><img class="cover" loading="lazy" decoding="async" src="https://content-management-files.canva.com/9bda43da-f311-4fdc-bd1e-7c9dc3eed957/product_ai-logo-generator_hero_2x.png?resize-format=auto&resize-quality=70" alt="Cómo usar un ai logo generator para crear un logotipo rápido y seguro para tu marca"><div class="body"><span class="date">26 de octubre de 2026</span><h2>Cómo usar un ai logo generator para crear un logotipo rápido y seguro para tu marca</h2><p class="excerpt">Descubre cómo usar un AI logo generator para crear un logotipo rápido y seguro, evitando problemas legales y errores comunes que puedan dañar tu marca.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/business-workflow-automation-revolucion-2026"><span class="tag">Automatización con IA</span><img class="cover" loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/5d9bdb47e33988bf5815bfed/677be452f636b7ef658ee87e_659ddf72cf92ea82864a6a51_Copy%2520of%2520Quick%2520Guide%2520to%2520Workflow%2520Automation.png" alt="Automatización de flujos de trabajo empresariales: cómo transformar procesos con IA y tecnología avanzada"><div class="body"><span class="date">13 de octubre de 2026</span><h2>Automatización de flujos de trabajo empresariales: cómo transformar procesos con IA y tecnología avanzada</h2><p class="excerpt">Discover how business workflow automation and AI agents are revolutionizing processes. Learn key technologies, benefits, risks, and best practices for 2026.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/ai-security-news-ataques-bancos-medidas"><span class="tag">Automatización con IA</span><img class="cover" loading="lazy" decoding="async" src="https://image.cnbcfm.com/api/v1/image/108364533-17896662351789666232-48439426304-1080pnbcnews.jpg?v=1789666234&w=750&h=422&vtcrop=y" alt="Noticias de seguridad en IA: agentes fuera de control, ataques a bancos y medidas para proteger sistemas"><div class="body"><span class="date">11 de octubre de 2026</span><h2>Noticias de seguridad en IA: agentes fuera de control, ataques a bancos y medidas para proteger sistemas</h2><p class="excerpt">Discover this week's AI security news: rogue agents, bank attacks in South Korea, security breaches, and new measures from firms and lawmakers tackling AI risks.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/ibm-cloud-pak-business-automation-ai"><span class="tag">Automatización con IA</span><img class="cover" loading="lazy" decoding="async" src="https://dw1.s81c.com//IMWUC/MessageImages/ea08de505bcf42fdaa32bf7fb7a6c9a8.png" alt="IBM Cloud Pak for Business Automation: Cómo esta plataforma revoluciona la automatización empresarial con IA"><div class="body"><span class="date">9 de octubre de 2026</span><h2>IBM Cloud Pak for Business Automation: Cómo esta plataforma revoluciona la automatización empresarial con IA</h2><p class="excerpt">Descubre cómo IBM Cloud Pak for Business Automation revoluciona la automatización empresarial con IA, integrando flujos, decisiones y análisis en una suite modular.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/ai-automation-cambio-empresas-empleos"><span class="tag">Automatización con IA</span><img class="cover" loading="lazy" decoding="async" src="https://www.hirist.tech/blog/wp-content/uploads/2026/06/What-is-AI-Automation-1024x683.webp" alt="Automatización con IA: cómo está transformando empresas, flujos de trabajo y empleos en 2026"><div class="body"><span class="date">5 de octubre de 2026</span><h2>Automatización con IA: cómo está transformando empresas, flujos de trabajo y empleos en 2026</h2><p class="excerpt">Descubre cómo la AI automation está transformando empresas, tareas y empleos. Avances, desafíos y su impacto en productividad y futuro laboral.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/marketing-automation-transforma-clientes"><span class="tag">Automatización con IA</span><img class="cover" loading="lazy" decoding="async" src="https://rocketium.com/academy/wp-content/uploads/2020/11/Untitled-design-1.png" alt="Marketing Automation: Cómo esta tecnología está transformando el marketing y optimizando la relación con los clientes"><div class="body"><span class="date">27 de septiembre de 2026</span><h2>Marketing Automation: Cómo esta tecnología está transformando el marketing y optimizando la relación con los clientes</h2><p class="excerpt">Descubre cómo el marketing automation está transformando las estrategias de empresas al automatizar tareas, mejorar campañas y personalizar audiencias con precisión.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/business-automation-services-ia-cambioempresas"><span class="tag">Automatización con IA</span><img class="cover" loading="lazy" decoding="async" src="https://www.sweetprocess.com/wp-content/uploads/2021/09/Business-Automation-Tips-1030x579-1.jpg" alt="Business automation services: cómo transformar empresas con IA y automatización integrada"><div class="body"><span class="date">25 de septiembre de 2026</span><h2>Business automation services: cómo transformar empresas con IA y automatización integrada</h2><p class="excerpt">Discover how business automation services, AI, and advanced workflows are transforming companies. Explore strategies, tools, and trends for 2026 success.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/which-business-processes-automation"><span class="tag">Automatización con IA</span><img class="cover" loading="lazy" decoding="async" src="https://assets-site.staticpipefy.com/production/wp-content/uploads/2023/11/how-to-automate-business-processes.png" alt="Qué procesos de negocio conviene automatizar: guía completa para elegir bien"><div class="body"><span class="date">24 de septiembre de 2026</span><h2>Qué procesos de negocio conviene automatizar: guía completa para elegir bien</h2><p class="excerpt">Discover which business processes are best for automation. Learn how to choose tasks based on repetition, rules, and impact to boost efficiency and reduce costs.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/small-business-automation-2026"><span class="tag">Automatización con IA</span><img class="cover" loading="lazy" decoding="async" src="https://www.doforms.com/wp-content/uploads/2024/06/small-business-automation.jpg" alt="Automatización para pequeños negocios: cómo la IA está transformando las pymes en 2026"><div class="body"><span class="date">21 de septiembre de 2026</span><h2>Automatización para pequeños negocios: cómo la IA está transformando las pymes en 2026</h2><p class="excerpt">Discover how small business automation is transforming operations in 2026. Learn key tools, AI benefits, and strategies to save time, reduce tasks, and boost growth.</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/business-process-automation-revolution-2026"><span class="tag">Automatización con IA</span><img class="cover" loading="lazy" decoding="async" src="https://itirra.com/wp-content/uploads/2022/09/unnamed-1-3.png" alt="Business process automation: cómo está transformando el trabajo y las empresas en 2026"><div class="body"><span class="date">21 de septiembre de 2026</span><h2>Business process automation: cómo está transformando el trabajo y las empresas en 2026</h2><p class="excerpt">"Descubre cómo la business process automation está transformando empresas en 2026: automatización de procesos, IA, tendencias clave y casos de uso prácticos."</p><span class="read-more">Leer más →</span></div></a><a class="post-card" href="/blog/chatgpt-business-automation-tools-2026"><span class="tag">Automatización con IA</span><img class="cover" loading="lazy" decoding="async" src="https://miro.medium.com/0*Owmrjdm6WUbBCpFV" alt="Herramientas de ChatGPT para automatizar tu negocio: la guía definitiva para optimizar el trabajo en 2026"><div class="body"><span class="date">14 de septiembre de 2026</span><h2>Herramientas de ChatGPT para automatizar tu negocio: la guía definitiva para optimizar el trabajo en 2026</h2><p class="excerpt">Descubre cómo los ChatGPT Business Automation Tools revolucionarán el trabajo en 2026. Guía completa para automatizar procesos con herramientas avanzadas.</p><span class="read-more">Leer más →</span></div></a><!-- BLOG_POSTS_END --></div>
 
 <script type="application/json" id="quotes-data">[{"name":"Jensen Huang","role":"CEO de Nvidia","quote":"No vas a perder tu trabajo por culpa de la IA. Vas a perderlo frente a alguien que sabe usarla.","avatar":"JH","photo":"https://commons.wikimedia.org/wiki/Special:FilePath/Jensen_Huang_(cropped).jpg"},{"name":"Ginni Rometty","role":"Ex-CEO de IBM","quote":"Algunos lo llaman inteligencia artificial, pero la realidad es que esta tecnología nos va a potenciar: más que artificial, va a ser inteligencia aumentada.","avatar":"GR","photo":"https://commons.wikimedia.org/wiki/Special:FilePath/Ginni_Rometty_of_IBM_and_interviewer_Jessi_Hempel_of_Fortune.jpg"},{"name":"Satya Nadella","role":"CEO de Microsoft","quote":"El verdadero indicador será si el mundo crece más rápido: si la productividad sube y la economía acelera, entonces como sector habremos hecho las cosas bien.","avatar":"SN","photo":"https://commons.wikimedia.org/wiki/Special:FilePath/Satya_Nadella_(cropped).jpg"},{"name":"Rene Haas","role":"CEO de Arm","quote":"Creo que, durante nuestra vida, la inteligencia artificial ayudará a curar el cáncer.","avatar":"RH","photo":"https://commons.wikimedia.org/wiki/Special:FilePath/Rene_Haas_at_Web_Summit_2022.jpg"},{"name":"Tim Cook","role":"CEO de Apple","quote":"Lo que todos tenemos que hacer es asegurarnos de que estamos usando la IA de una manera que sea en beneficio de la humanidad, no en detrimento de la humanidad.","avatar":"TC","photo":"https://commons.wikimedia.org/wiki/Special:FilePath/Tim_Cook_(2017,_cropped).jpg"},{"name":"Aidan Gomez","role":"CEO y cofundador de Cohere","quote":"Lo que realmente importa es quién es el principal proveedor de servicios de esta tecnología; no quién obtiene primero la tecnología, sino quién la comercializa a escala. Estados Unidos y Canadá se encuentran en una posición increíble para ser el socio mundial en la adopción de esta tecnología. Creo que ganaremos a China.","avatar":"AG","photo":"https://upload.wikimedia.org/wikipedia/commons/4/46/Aidan_Gomez_at_%22ALL_IN%22_2025_06.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"},{"name":"Sundar Pichai","role":"Director ejecutivo de Alphabet","quote":"«Nos enorgullece el trabajo que hacemos para ofrecer información lo más precisa posible, pero la tecnología de inteligencia artificial más avanzada actualmente es propensa a cometer errores.»","avatar":"SP","photo":"https://upload.wikimedia.org/wikipedia/commons/c/c3/Sundar_Pichai_-_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"},{"name":"Jen Gennai","role":"Socia de T3 y responsable de IA responsable","quote":"La IA es una herramienta; debe seguir siendo una herramienta que nos ayude a mejorar y a abordar problemas que nunca antes habíamos podido resolver.","avatar":"JG","photo":"https://machinelearningweek.com/wp-content/uploads/sites/29/2023/11/7272-800x800.jpg"},{"name":"Fei-Fei Li","role":"Cofundadora y CEO de World Labs; profesora de informática en Stanford","quote":"«En realidad, al final del día, las personas son el centro de todo. Las personas crearon la IA, las personas la usarán, las personas se verán afectadas por ella y las personas deberían tener voz en la IA.»","avatar":"FL","photo":"http://digitaleconomy.stanford.edu/app/uploads/2025/12/feifeili.jpg"},{"name":"Demis Hassabis","role":"CEO de Google DeepMind","quote":"“Es necesario investigar urgentemente más sobre las amenazas de la inteligencia artificial (IA).”","avatar":"DH","photo":"https://upload.wikimedia.org/wikipedia/commons/2/2b/Demis_Hassabis%2C_2024_Nobel_Prize_Laureate_in_Chemistry_7_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"},{"name":"Sal Khan","role":"Fundador y CEO de Khan Academy","quote":"En esencia, toda tecnología es neutral, pero amplifica la intención humana. Es como el fuego: cuando aprendimos a dominarlo, podíamos quemar a alguien o salvarle la vida, mantenerlo caliente y preparar comida.","avatar":"SK","photo":"https://upload.wikimedia.org/wikipedia/commons/d/d2/Salman_Khan_TED_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"}]</script>
 
-<footer id="contacto">
-  <div class="footer-top">
-    <div class="footer-brand">
-      <div class="footer-logo">
-        <picture><source srcset="/uploads/logo-inverted.webp" type="image/webp"><img src="/uploads/logo-inverted.png" alt="malia" loading="lazy" width="200" height="200"></picture>
-        <picture><source srcset="/uploads/malia-wordmark-blanco.webp" type="image/webp"><img class="wordmark" src="/uploads/malia-wordmark-blanco.png" alt="malia" loading="lazy" width="1584" height="396"></picture>
+</main>
+
+<footer id="contacto" class="pie-nuevo">
+  <div class="pie">
+    <div class="pie-top">
+      <div>
+    <h2>¿Hablamos?</h2>
+    <div class="pie-fila">
+      <p>Cuéntame qué tarea te quita más tiempo. La primera consulta es gratis y sin compromiso, y te contesto yo.</p>
+      <a class="btn-light" href="https://wa.me/34611459336?text=Hola%20Manuel%2C%20tengo%20un%20negocio%20y%20quiero%20saber%20qu%C3%A9%20podr%C3%ADa%20automatizar." target="_blank" rel="noopener">Escríbeme por WhatsApp →</a>
+    </div>
       </div>
-      <h3>¿Hablamos?</h3>
-      <p>Empieza a recuperar tu tiempo. Primera consulta sin coste, sin compromiso.</p>
-      <a class="btn-light" href="mailto:manuelmaliaempr@gmail.com">Agenda una llamada</a>
+      <a class="firma" href="https://www.linkedin.com/in/manuel-malia-vidal-921778224" target="_blank" rel="noopener">
+      <picture><source srcset="/uploads/manuel.webp" type="image/webp"><img class="firma-foto" src="/uploads/manuel.jpg" alt="" width="200" height="200" loading="lazy"></picture>
+      <span class="firma-txt"><b>Manuel Malia Vidal</b><small>Quien te contesta, monta y mantiene tus automatizaciones</small></span>
+      <span class="firma-li"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn ↗</span>
+    </a>
     </div>
-    <div class="footer-divider"></div>
-    <div class="footer-contact">
-      <span class="label">Contacto</span>
-      <a href="mailto:manuelmaliaempr@gmail.com">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-        manuelmaliaempr@gmail.com
-      </a>
-      <a href="tel:+34611459336">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1.5 1.5 0 0 1 1.6-.3c1 .4 2.1.6 3.2.6a1.5 1.5 0 0 1 1.5 1.5V21a1.5 1.5 0 0 1-1.5 1.5C10.4 22.5 1.5 13.6 1.5 3.5A1.5 1.5 0 0 1 3 2h3.6a1.5 1.5 0 0 1 1.5 1.5c0 1.1.2 2.2.6 3.2.2.5 0 1.1-.3 1.6L6.6 10.8Z"/></svg>
-        611 459 336
-      </a>
-      <a href="https://instagram.com/malialabs_" target="_blank" rel="noopener">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
-        @malialabs_
-      </a>
+    <div class="pie-contactos">
+      <a href="tel:+34611459336">Llamar al 611 459 336</a>
+      <a href="mailto:manuelmaliaempr@gmail.com">manuelmaliaempr@gmail.com</a>
+      <a href="https://instagram.com/malialabs_" target="_blank" rel="noopener">Instagram @malialabs_</a>
     </div>
-  </div>
-  <div class="footer-bottom">
-    <p class="tag">Malia — Automatización con IA para pymes · Barbate, Cádiz</p>
-    <p class="copy">© 2026 Malia</p>
+    <div class="pie-legal">
+      <span class="pie-marca"><picture><source srcset="/uploads/malia-esfera-120.webp" type="image/webp"><img src="/uploads/malia-esfera.png" alt="malia" loading="lazy" width="361" height="359"></picture><picture><source srcset="/uploads/malia-wordmark-recorte.webp" type="image/webp"><img class="wordmark" src="/uploads/malia-wordmark-recorte.png" alt="" loading="lazy" width="402" height="126"></picture></span>
+      <span><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · © 2026 Malia</span>
+    </div>
   </div>
 </footer>
 

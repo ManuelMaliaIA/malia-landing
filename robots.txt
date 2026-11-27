@@ -1,7 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /blog/preview
-Disallow: /automatizaciones/_template
 Disallow: /blog/_template
 
 Sitemap: https://malia-ai-labs.com/sitemap.xml

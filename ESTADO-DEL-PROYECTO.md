@@ -1,6 +1,27 @@
 # Malia — web malia-ai-labs.com
 
-**Última actualización:** 2026-11-05 (tarde)
+**Última actualización:** 2026-11-27 (rediseño por partes de la home sobre el diseño original; TODO SIN COMMIT; lo publicado es `d83f739`)
+
+> **2026-11-26 — Manuel descarta «Tortuga» y todo lo hecho con Impeccable en la home y el blog.** Vuelve al diseño del principio (commit `204b4ff`, 2026-11-04, antes de Impeccable). Hecho en local:
+> - `index.html` y `uploads/2.mp4` sacados de `204b4ff`.
+> - Blog: `git pull --ff-only` trajo 4 posts nuevos de n8n (hasta `08fdd1c`); a todo `blog/` se le quitó el retoque de Impeccable (sombra teñida y fuente del `.kicker`), así que queda como en `204b4ff` más esos 4 posts.
+> - Respaldo de «Tortuga» en `.impeccable/mocks/tortuga-respaldo/` (home y blog con `blog.css`).
+> - Sin tocar: `automatizaciones/`, páginas legales, logos nuevos de `uploads/` (la home antigua no los usa).
+> - Ojo: `DESIGN.md`, `PRODUCT.md` y `.impeccable/` siguen describiendo «Tortuga»; no valen para este diseño.
+> - Después (sin commit aún): franja «Nuestros clientes» con 6 logos — se añadieron BarbateHomes, Barlovento (SVG, necesita `width` fijo: clase `.is-svg`) y Rosado Pescados (`uploads/rosado-logo.png`, lo pasó Manuel). Clase `.is-wide` para logos alargados; gap 40/48px. Verificado en 1440 y 600 px. Manuel: «perfecto».
+> - **Mejora del original (2026-11-26, sin commit, local):** Manuel eligió «Mejorar el original» (Tortuga falló por perder identidad, ser frío/técnico y difícil de entender). Se mantienen el vídeo de humo, la esfera y el wordmark, los colores, Space Grotesk + Inter y los 6 logos. Novedades:
+>   - botón de WhatsApp en el hero, con la línea «Te atiendo yo, Manuel»;
+>   - sección «Ya funciona en negocios de Barbate», con 4 casos y sus cifras reales (35, 6, 24 y 21);
+>   - «Cómo trabajo contigo», en 5 pasos más el precio cerrado y la cuota fija;
+>   - biblioteca con las cifras 19/14/5;
+>   - 6 preguntas frecuentes;
+>   - contacto con WhatsApp primero y enlaces legales;
+>   - en móvil, el menú queda en «Casos», «Blog» y una píldora de WhatsApp;
+>   - fuera «Con qué trabajamos».
+>
+>   Revisor final: correcciones aplicadas. Queda pendiente de Manuel decidir si cambia las 4 ventajas: «Disponible 24/7» y «Crece sin contratar» no tienen respaldo en PRODUCT.md. `DESIGN.md` y `design.json` están reescritos para este diseño (metáfora «La noche con humo», sin confirmar). n8n no usa marcadores en la home.
+> - **Rediseño por partes (2026-11-26):** 1) Logos + problema HECHO: cinta de logos en movimiento (bucle de 42 s, se para al pasar el ratón, quieta si se pide menos movimiento) y bloque «A mano / Con malia» con 4 tareas reales en lugar de las 4 ventajas (adiós a «Disponible 24/7» y «Crece sin contratar»). También menos espacio entre secciones (máx. 88 px). Después, por «mucho espacio vacío»: todo compactado (secciones máx. 72 px, problema en contenedor de 1180 px con columnas 5/7 sin línea central, biblioteca en dos columnas, botón de WhatsApp bajo el título de preguntas, pie más corto); la página pasa de 6150 a ~5100 px. Más cambios del 26-11: titular del problema = «¿Cuántas horas a la semana se te van en esto?»; quitada la pantalla de carga del logo; imagen de espera del vídeo = primer fotograma (`uploads/hero-humo-poster.webp`); quitado el bloque de la biblioteca y «Automatizaciones» del menú (quedan los «Ver cómo funciona» de cada caso); casos: probadas 3 opciones (`.impeccable/mocks/casos-opciones.html`), Manuel eligió la B: fondo oscuro con Barlovento destacado (35 + recorrido factura → IA → persona → Holded) y 3 tarjetas pequeñas (6, 24, 21), sin enlaces a la biblioteca; al pulsar una tarjeta pequeña, ese negocio pasa a destacado con animación (sale el anterior, entra el nuevo y la cifra crece) y el anterior ocupa su hueco; cada negocio tiene su recorrido propio; «Cómo trabajo» rehecho (opción B de `.impeccable/mocks/trabajo-opciones.html`): «Tú cuentas el problema. Yo hago el resto.», tabla de 5 pasos con fila «Tú» (en oscuro) y fila «Yo, Manuel», más 3 píldoras de precio; en móvil, cada paso con «Tú:» y «Yo:». Logos de los casos: Rosado + Barlovento juntos, Mavimar + Vidal Malia juntos, versiones recortadas `motodest-recorte.png`, `vidal-malia-recorte.png` y `mavimar-claro.png`. Menú: logo más compacto (58 px) y enlaces a 16 px. Preguntas: diseño de filas con líneas (se probó otro con tarjetas y no gustó), 7 preguntas con respuestas largas basadas en PRODUCT.md (nueva: «¿Qué tareas se pueden automatizar?»). Pie: opción A de `.impeccable/mocks/pie-opciones.html`, «¿Hablamos?» enorme sobre el fotograma del humo, botón de WhatsApp, contactos en línea y legales con logo («¿Hablamos?» reducido a máx. 104 px). Blog: el primer bloque de `blog/index.html` lleva el mismo fondo de humo, y el pie nuevo (clase `pie-nuevo`) está en `blog/index.html`, `blog/_template.html` y los 17 posts. El menú del blog sigue siendo el antiguo (Servicios, Automatizaciones…). Siguientes partes por decidir: hero, casos, cómo trabajo, biblioteca, preguntas, pie.
+> - Manuel quiere SOLO la landing; él decide luego por dónde seguir. Las secciones §5–§7ter quedan como historia.
 
 ## 1. De qué va
 
@@ -142,7 +163,9 @@ Contrato de dirección en `.impeccable/surfaces/index-html.md`. Cambios en `inde
 - **Verificado:** capturas a 1440, 1000 y 390 sin desbordes. El detector da 15 avisos, todos ya aceptados: icon-tile del flujo y de las filas, relleno, fuentes y arena.
 - **Siguiente (hilo nuevo):** re-critique de la home. Queda pendiente la foto de Manuel.
 
-**Biblioteca con los clientes y sus logos (2026-11-05 tarde, sin commit). Decisiones de Manuel (no volver a preguntar):**
+**Publicado el 2026-11-05 (commit `d307e7d` en `master`, con push):** los arreglos tras el 28/40 y la biblioteca con los clientes.
+
+**Biblioteca con los clientes y sus logos (2026-11-05 tarde). Decisiones de Manuel (no volver a preguntar):**
 - Quitar de la home las filas «Blog de malia» y «Vigilancia de marketplace». Siguen en `/automatizaciones`.
 - Quitar de «Casos» el bloque «Y otros negocios». Casos se queda con MOTODEST en detalle.
 - Crear ya las páginas de la biblioteca de los clientes que no la tenían.
@@ -180,6 +203,75 @@ Contrato de dirección en `.impeccable/surfaces/index-html.md`. Cambios en `inde
 2. Escribir el contrato de dirección en el surface brief (`seed:f9eca3b5b7ae3e9d`).
 3. Leer `craft-floor.md` y construir.
 
+## 7bis. NUEVO RUMBO: web desde cero (decidido el 2026-11-05, noche; sustituye al rediseño del §7)
+
+A Manuel no le gusta la web actual (la publicada en `d307e7d`) y quiere crearla **desde cero**. Respuestas ya dadas (no volver a preguntar):
+- **Alcance:** toda la web, es decir, home, blog y biblioteca. Hay que respetar los marcadores y las clases que usa el kit de n8n para publicar solo (`AUTOMATION_CARDS_*`, `GROUPS_*`, `GROUP_ITEMS_*`, los `_template.html` del blog y de la biblioteca). Revisar ese kit antes de tocar las plantillas.
+- **Se conserva:** solo los colores arena `#F2EFE3` y tinta `#13141F`, y el contenido (textos, clientes, casos, FAQ, páginas legales, fichas de la biblioteca).
+- **No se conservan:** el vídeo de humo del hero, el logo de semitonos en su uso actual y las tipografías. Antes de quitar o cambiar el logo, preguntar.
+- **Lo que no le gusta:** se ve genérica y no transmite IA ni tecnología.
+- **Referencias:** ninguna. Claude propone 2-3 direcciones visuales para que elija **antes de programar** (`/impeccable shape` + new-work). Al elegir, reescribir `DESIGN.md` y el surface brief.
+- La versión actual queda en git (`d307e7d`) por si hay que recuperar algo.
+- **`PRODUCT.md` actualizado el 2026-11-05** a partir de los ESTADO de MOTODEST, Contabilidad (gestoría de Pedro), Fincas, Anonimizador, Pescados Rosados (Barlovento) y BarbateHomes. Ahora recoge el canal WhatsApp, el precio cerrado más la cuota, el principio «la IA prepara, la persona decide», las cifras reales de cada cliente y la regla de privacidad de los clientes. Siguiente paso: `/impeccable shape` en un hilo nuevo.
+
+### 7bis.1 Shape: dos tandas de direcciones descartadas (2026-11-05)
+
+- **Tanda 1** (bocetos `.impeccable/mocks/decision/r5-*.html`, payload `payload-7bis.json`), descartada entera: Plano de líneas (red de metro, cada cliente una línea), Panel de la lonja (LED ámbar sobre tinta) y Caja de ritmos (secuenciador de pasos). En el catálogo también salieron, como descartadas: tren constructivista, cartel de serie B, ASCII, ciudad dormida y telar Jacquard.
+- **Tanda 2** (`r6-etiqueta.html`, `r6-mesa-revision.html`), descartada: Etiqueta de trazabilidad (código de barras, ficha por automatización) y Mesa de revisión (factura ↔ datos, «Tú decides»). En el catálogo también salieron, como descartadas: cabina de avión, algorave, identidad cafetería de los 90, libro futurista y papel recortado de Łowicz. Tampoco se eligió el «estándar del sector».
+- **Decisión de Manuel:** él mismo elegirá un modelo de la web de Impeccable (impeccable.style, galería o mundos del catálogo). Al retomar, pedirle el enlace o el nombre del modelo, tomarlo como dirección fijada por el usuario (manda sobre el sorteo) y seguir con el brief de shape y el contrato de dirección en `.impeccable/surfaces/index-html.md`.
+- Sin imágenes generadas en este equipo: la construcción va por código (sin comps).
+- **Elegido por Manuel (2026-11-05, noche):** le gustan 5 modelos de impeccable.style (capturas en el hilo, no guardadas en el repo): Orbitron (detector de partículas, oscuro), Eventide (agujero negro), Lumen Hall (sol interior ámbar), **Suimen (tinta que fluye sobre papel)** y Aurelia (borde de nube iridiscente). Idea común: un fenómeno observado como un instrumento científico (visual vivo grande + titular + ficha de datos en directo). **Manda Suimen**: arena como papel, tinta como única tinta (con sus aguadas), simulación de tinta en canvas en el hero (un documento cae y su tinta se reparte hacia Holded/Odoo/CeConta), nav lateral, fichas de datos con cifras reales. De Orbitron, la ficha de datos; de Aurelia, la línea de tiempo «Qué está pasando». Brief de shape presentado, pendiente de confirmar.
+- **Prototipo para verlo antes de decidir** (Manuel no decide sin verlo; 2026-11-05): `.impeccable/mocks/r7-suimen-prototipo.html`, una sola página, fuera de la web real. Contiene: hero estilo Suimen con tinta en vivo (canvas) que va de «Factura que entra» a Holded/CeConta/Odoo/Notion; columna lateral con la hora real y el próximo aviso de Barlovento; margen de cifras reales; «Lo que ya no se hace a mano» (volúmenes por cliente, estilo Orbitron); «Cinco pasos» como selector (estilo Eventide); «Un día normal» (línea de tiempo, estilo Aurelia); casos con selector de cliente (estilo Lumen Hall); «La IA prepara, una persona decide»; contacto sobre tinta. Fuente de prueba: Commissioner. Capturas en `.impeccable/review/r7-*.png`.
+- **Pendiente de Manuel:** horas reales de tiempo ahorrado por cliente. Manuel quiere cifras de ahorro, pero PRODUCT.md prohíbe inventarlas; en el prototipo van como «— h · Dato pendiente».
+
+## 7ter. RUMBO ACTUAL: mejorar la web actual con lo aprendido (decidido el 2026-11-05, noche; sustituye al §7bis)
+
+El prototipo Suimen (`r7`) no convenció: **a Manuel le gusta más su web actual** (`d307e7d`: hero con vídeo de humo, Space Grotesk, arena y tinta), pero la ve **muy monótona**. Es una mejora de la web actual, no un rediseño: se conservan su identidad, sus textos y su funcionamiento (y los marcadores del kit de n8n). Respuestas ya dadas (no volver a preguntar):
+- **Ideas elegidas de los modelos (las cuatro):**
+  1. **Cifras grandes por cliente** (tipo instrumento, Orbitron): ~35 facturas/día Barlovento, 24 empresas Mavimar·Vidal, 6 automatizaciones MOTODEST, 21 inmuebles BarbateHomes; las horas ahorradas como «dato pendiente» hasta que Manuel las dé (no inventarlas).
+  2. **Ficha «ahora mismo» en el hero:** hora real y próximo aviso de Barlovento (20:00, L–S).
+  3. **Selectores interactivos** para los 5 pasos y para los casos de clientes (en vez de listas fijas).
+  4. **Línea de tiempo «Un día normal»** con horas reales.
+- **Color:** Manuel quiere **verlo con y sin un acento ámbar** (reservado para lo vivo: ficha «ahora mismo», paso activo, WhatsApp) y decidir después.
+- La monotonía también es de ritmo: variar escala, composición y fondos entre secciones, dentro del mismo lenguaje.
+- Referencia de cómo quedaron estas piezas: `.impeccable/mocks/r7-suimen-prototipo.html` (traducirlas al estilo de la web actual, no copiar el aspecto Suimen).
+- ~~Siguiente paso: `/impeccable bolder index.html`~~ → hecho, ver §7ter.1.
+
+### 7ter.1 Bolder aplicado en `index.html` (2026-11-05 noche, sin commit)
+
+- **Hero:** ficha «Ahora en Barbate» abajo a la izquierda (en móvil, bajo los botones): hora real de Europe/Madrid y «Próxima comprobación de facturas de Pescados Barlovento: hoy/mañana/el lunes a las 20:00». Sin JS solo muestra el horario fijo.
+- **Cómo trabajo:** los 5 nodos son pestañas (flechas, Inicio/Fin). El elegido se rellena y su detalle (texto ampliado + «Paso N de 5» + nota) cuelga debajo unido por una línea de 1px. En móvil (≤899px) no hay selector: el flujo vertical enseña el texto de cada paso. El pie (precio + CTA) pasa a 1240px para alinearse con el flujo.
+- **Sección nueva `#cifras` «Lo que ya no se hace a mano»** (arena, tras Cómo trabajo): una fila por cliente con la cifra a 76–156px (35 facturas/día, 24 empresas, 6 automatizaciones, 21 inmuebles) y «Tiempo recuperado · Dato pendiente».
+- **Sección nueva `#un-dia` «Un día normal»** (tinta): eje horario 08:00–21:00 sobre la línea de la cruz, 5 hitos alternos arriba/abajo; lo pasado se rellena, lo siguiente late y una línea «Ahora · HH:MM» marca la hora real. En móvil, lista vertical. **Texto:** «Las horas son orientativas, salvo la comprobación de las 20:00» (solo las 20:00 está documentada).
+- **Casos:** selector de los 4 clientes (marcador = nodo del flujo, relleno en el elegido). MOTODEST conserva su texto; los otros 3 paneles salen de PRODUCT.md, sin jerga ni datos privados. Entradilla: «Elige uno y mira lo que tiene automatizado».
+- **Acento ámbar** `#E9A23B` (sobre arena, `#B8741A` solo en marcadores): botones de WhatsApp, ficha «ahora», paso y cliente elegidos, hito siguiente y línea «Ahora». **Conmutador TEMPORAL** abajo a la izquierda («Acento ámbar: sí/no», también `?acento=ambar`): quitar botón + CSS `.acento-toggle` + JS marcado «TEMPORAL» cuando Manuel decida.
+- **Verificado:** capturas a 1440 (con y sin acento) y 390 sin desbordes. El detector solo da avisos ya aceptados (fuentes, arena, bandas con gutter) y valores nuevos que hay que apuntar (cifra gigante, radios 5–6px del marcador, hover ámbar `#F0B457`).
+- **Barra lateral en escritorio (≥1081px), pedida por Manuel a partir de una captura de una app de transporte («a la izquierda y más innovador»):** panel flotante de tinta de 248px (radio 28px) con logo, navegación como flujo (cada sección es un nodo unido por una línea; lo recorrido queda en arena, el nodo actual en `--vivo` y el tramo que sale de él se llena según lo leído), «Inicio» añadido al menú, píldora de WhatsApp y abajo «Próxima comprobación · Pescados Barlovento» + hora de Barbate. En escritorio la ficha «Ahora» del hero se oculta (su contenido vive en la barra). El contenido y la cruz se desplazan 280px; las bandas siguen a sangre. En ≤1080px sigue la barra superior con menú. El conmutador de acento pasa arriba a la derecha.
+- **Hero tipo observatorio (pedido por Manuel con una captura de Eventide, «así pero con mi fondo»):** se mantiene el vídeo de humo. H1 alineado a la izquierda en Space Grotesk 300 (se carga el peso 300). Debajo, el panel «Funcionando ahora» (cliente con 3 datos reales) y 4 botones de cliente (Barlovento, Gestoría, MOTODEST, BarbateHomes). A la derecha (≥1081px) un dial de 24 h en SVG: jornada 08–21, hito de las 20:00, aguja con la hora real, textos en arco «La IA prepara · una persona decide» y «Barbate · 36,19° N · 5,92° O»; la cruz se cruza en su centro. En ≤1080px no hay dial ni cruz en el hero. La ficha «Ahora» del hero se ha eliminado (su contenido vive en la barra y en el panel).
+- **Quitado por Manuel (2026-11-05):** el panel «Funcionando ahora» del hero y sus 4 botones de cliente (no le gustó). El hero queda con el texto a la izquierda y el dial a la derecha.
+- **Pendiente de Manuel:** (1) con o sin ámbar; (2) horas ahorradas por cliente (sustituyen «Dato pendiente»); (3) horas reales del día de Barlovento y MOTODEST, si quiere quitar «orientativas»; (4) revisar los textos de los paneles de Mavimar, Barlovento y BarbateHomes; (5) commit/push solo cuando lo pida. Después: `/impeccable polish`.
+
+### 7ter.2 SIGUIENTE (hilo nuevo): aplicar un modelo de la galería de Impeccable (decidido el 2026-11-05, noche)
+
+- A Manuel le gusta mucho este diseño y quiere aplicarlo: https://impeccable.style/gallery/?model=gpt-6-sol&niche=01-observability&sample=1fa79279fe619e6e#01-observability (galería de Impeccable, nicho «01 Observability», modelo gpt-6-sol).
+- **Al empezar el hilo nuevo:** abrir el enlace (agente web-fetch o captura que aporte Manuel) y describir el modelo. Como en §7bis.1, es una dirección fijada por el usuario: manda sobre el sorteo de new-work. Después, preguntar una sola vez qué se conserva del estado actual (§7ter.1: barra lateral, dial del hero, selectores, cifras, «Un día normal», acento ámbar) y si se aplica a la home o a toda la web.
+- Lo que no cambia, salvo que Manuel diga lo contrario: el contenido real y las reglas de PRODUCT.md (no inventar cifras ni citas, privacidad de los clientes), los marcadores del kit de n8n (`AUTOMATION_CARDS_*` y demás) y el vídeo de humo, que Manuel pidió mantener («con mi fondo»).
+- El estado actual de `index.html` (sin commit) es la base de partida. La versión publicada sigue en `d307e7d`.
+
+### 7ter.3 Aplicado el modelo «Tortuga» (2026-11-05 noche, sin commit)
+
+- **APROBADO por Manuel (2026-11-06):** «me gusta, quedémonos con ella, solo el landing y el blog». Es la versión definitiva de la home y el blog; `automatizaciones/` y las legales se quedan como están. Lo siguiente es el commit y el push, cuando él lo pida.
+
+- **Modelo:** galería de Impeccable, nicho Observability, gpt-6-sol, muestra `1fa79279fe619e6e` («Tortuga»): plano técnico u hoja de ingeniería. El HTML está en `impeccable.style/gallery/examples/1fa79279fe619e6e/index.html`.
+- **Respuestas de Manuel (no volver a preguntar):** solo la **home y el blog**; **quitar la pestaña de automatizaciones** del menú (se ha quitado «Biblioteca»/«Automatizaciones» del menú de la home y del blog; la carpeta `automatizaciones/` y la sección `#automatizaciones-destacadas` de la home se quedan, porque las alimenta n8n); **no conservar nada** del §7ter.1 (barra lateral, dial, selectores, cifras, «Un día normal», ámbar y su conmutador); **sin acento** (solo arena y tinta); **tipografía del modelo:** Barlow Condensed (titulares en mayúsculas), Public Sans (texto) y Roboto Mono (datos y rótulos).
+- **Home (`index.html`, reescrita):** cabecera de tinta fija; hero de tinta con el vídeo de humo, H1 condensado a la izquierda y a la derecha una «hoja de plano» con el recorrido real de una factura de Pescados Barlovento (PDF → la IA la lee → una persona aprueba → Holded, con las ramas «Aviso a las 20:00», «Aviso de error» y «Control de stock»), sello «Funciona en real» y selector A/B («Todo lo que hace» / «Cada factura»; en la B, las ramas pasan a discontinuo y se rellena el nodo de la persona). Las uniones se dibujan una vez al cargar. Después: Cómo trabajo (5 pasos en filas regladas + ficha de precio en mono), Casos sobre tinta (4 columnas regladas), Tu negocio (filas), Biblioteca (hoja con filas; los marcadores `AUTOMATION_CARDS_*` están intactos), Preguntas y Contacto de tinta. El WhatsApp flotante solo aparece en ≤1080px.
+- **Blog:** hoja de estilos compartida nueva, `blog/blog.css`. `blog/index.html` (hero de tinta con el último post como hoja, cita de la semana, temas, el primer post como hoja grande y el resto en filas con paginación), `blog/_template.html` y los 13 posts se han rehecho con un script que conserva el contenido. Verificado: los 10 marcadores `__…__` de la plantilla, la línea `#posts-grid` con `BLOG_POSTS_*` y el bloque `#quotes-data` siguen idénticos. El CTA de los posts ahora va por WhatsApp (antes era «Agenda una llamada» por email).
+- **Copias de seguridad** de la versión anterior (§7ter.1) en `.impeccable/mocks/`: `index-7ter1-respaldo.html`, `blog-index-respaldo.html` y `blog-template-respaldo.html`.
+- **Verificado:** capturas a 1440 y 390 de la home, el listado y un post, sin desbordes. Detector: solo quedan avisos aceptados (arena, cuadrícula del plano, `DESIGN.md` antiguo).
+- **Revisión final (revisor de Impeccable, veredicto «fix», ya aplicado):** el sector de cada cliente va debajo del nombre (no encima); los pasos llevan «1/5» a la izquierda del título; el post ya no sale dos veces en el blog (la hoja del hero del listado es ahora la cita de la semana y la etiqueta de tema de las tarjetas está oculta); los temas en móvil van en una fila con scroll; el paso a discontinuo de la vista B se anima (fundido entre trazo continuo y discontinuo); el pie del plano lleva `aria-live`. Segunda ronda de capturas hecha. Quedan como ideas, no como fallos: más lenguaje de plano en Cómo trabajo, Casos y la cabecera de los posts (cotas, cartelas, sellos).
+- **`DESIGN.md` reescrito** desde la web construida (y `.impeccable/design.json`), por decisión de Manuel.
+- **Pendiente:** (1) confirmar la metáfora «La hoja de plano» y los nombres de colores de `DESIGN.md`; (2) que Manuel lo vea en el navegador; (3) commit y push solo cuando lo pida; (4) opcional: llevar el mismo lenguaje a `automatizaciones/` (sus plantillas las usa el kit de n8n).
+
 ## 8. Pendiente
 
 - Revisar malia-ai-labs.com en navegador y móvil (vídeo, menú, botón flotante de WhatsApp).
@@ -187,3 +279,22 @@ Contrato de dirección en `.impeccable/surfaces/index-html.md`. Cambios en `inde
 - Foto real de Manuel para el hero o el pie (ahora solo hay texto; el «avatar» es el logo de semitonos).
 - Testimonios literales de MOTODEST, Mavimar y Vidal; un caso de hostelería cuando exista.
 - Opcional: llevar la navbar nueva (WhatsApp + menú móvil) al blog y la biblioteca; toca los `_template.html` que usa el kit de n8n.
+
+> - **2026-11-26 (tarde):** «Tú cuentas el problema» ahora es una conversación de WhatsApp de EJEMPLO (marcada «Ejemplo», aspecto real: cabecera verde, burbujas, checks, PDF del plan) con los 5 pasos; sustituye a la tabla Tú/Yo. Logo de malia recortado (uploads/malia-esfera.*, uploads/malia-wordmark-recorte.*) en menú y pie de home y blog. Pie con degradado suave (smootherstep, 190 px) desde el crema. Blog: menú igual que la home + «Inicio», fondo de humo en el primer bloque, pie nuevo. Todo sin commit.
+> - **2026-11-27:** «Tú cuentas el problema» rehecho otra vez: móvil inclinado en 3D (280 px, pantalla de 480 px) con el chat de WhatsApp de ejemplo; 5 botones de pasos a la izquierda y flechas ← → dentro del móvil; avanza solo cada ~5 s al verlo y se para si el usuario toca. Sección compactada. Sin commit.
+> - **2026-11-27, cierre del día (todo sin commit):**
+>   - **Home:**
+>     - frase del hero en primera persona («Monto automatizaciones…»);
+>     - «Manuel» enlaza a su LinkedIn (www.linkedin.com/in/manuel-malia-vidal-921778224), que también está en el pie y en el `sameAs` del JSON-LD;
+>     - tabla «A mano / Con malia» con 4 filas (Pescados Rosado, Mavimar y Vidal Malia, MOTODEST unida, BarbateHomes con enlace a barbatehomes.es);
+>     - cifra destacada «+50 h al mes» de Pescados Rosado, a partir de 1.000 facturas/mes × 3 min estimados, con la estimación dicha en el texto;
+>     - sin «Barbate» en los textos visibles (sí en los metadatos SEO);
+>     - avatar del chat = brillo en CSS (los puntos no se ven a 42 px).
+>   - **Blog:** el CTA de cada artículo y de la plantilla pasa a «Escríbeme por WhatsApp»; LinkedIn en el pie.
+>   - **Legales:** cabecera oscura con el menú nuevo y el pie nuevo.
+>   - **`uploads/og-image.jpg`:** nueva (humo + titular); la anterior está en `.impeccable/mocks/og-image-anterior.jpg`.
+>   - **Detector:** corregidos el contraste y los textos de 10,5 px del chat. Quedan avisos aceptados: marca crema, cinta de logos y puntos de «escribiendo» pedidos por Manuel, y la retícula del diseño original.
+>   - **Pendiente:** probar en un móvil real; commit y push cuando Manuel lo pida.> - **2026-11-27:** foto de Manuel (`uploads/manuel.jpg` / `.webp`) en la firma del pie con enlace a LinkedIn. **Biblioteca `automatizaciones/` ELIMINADA** por decisión de Manuel: 27 archivos borrados, 26 URL fuera del sitemap y de robots.txt, y `vercel.json` nuevo que redirige `/automatizaciones` y `/automatizaciones/*` a la home (301). Avisado en el ESTADO del kit de n8n y en el CLAUDE.md del kit. Sin commit.
+> - **2026-11-27, revisión Impeccable (crítica 23/32 + auditoría 13/20) y arreglos técnicos:** firma del pie arreglada en móvil (22 páginas); vídeo: `uploads/2-movil.mp4` (290 KB) en móvil, carga al abrir y no se reproduce con «menos movimiento»; `<main>` + «Saltar al contenido» en home y blog; el menú escondido vuelve al usar el teclado; chat con botón «Pausar» y aviso por voz solo de «Paso n de 5»; cinta de logos con botón «Pausar»; sin `<h3>` dentro de botones; favicon ligero (`favicon-64.png` + `apple-touch-icon.png`); logo de 120 px (`malia-esfera-120.*`); sitemap con los 18 posts y `lastmod`; `vercel.json` con caché de un mes para `/uploads`; blog con «menos movimiento» y portadas con carga diferida y proporción fija. «+50 h» cambiado por «1.000 facturas al mes» (dato real). Pendiente para el kit de n8n: portadas propias y meta en español (anotado en su ESTADO). Sin commit.
+> - **2026-11-27, doctor + informes + polish:** `doctor` quitó de DESIGN.md la ruta muerta `automatizaciones/` (quedan avisos: DESIGN.md largo → `design-compact`, hook de diseño sin instalar, sidecar `design.json` a refrescar con `document`). Informes guardados en `.impeccable/critique/2026-11-27T18-02-33Z__index-html.md` (23/32) y `.impeccable/audit/2026-11-27T18-02-33Z__project.md` (13/20, antes de los arreglos). Polish: `text-wrap` equilibrado en todas las páginas, píldoras de precio como lista con punto (ya no parecen botones), unidades bajo las cifras de las tarjetas de casos. `concept-seed` y la marca visual de fallos en el navegador NO se ejecutaron (ver hilo). Sin commit.
+> - **2026-11-27:** vigilante de diseño de Impeccable instalado (`hooks on` desde la raíz del kit, cableado en `.claude`): a partir de la próxima sesión pasa el detector solo tras cada edición de la web. DESIGN.md resumido por `design-compact` (de 23,6 KB a 7 KB); el original completo está en `.impeccable/design-full.md`.
