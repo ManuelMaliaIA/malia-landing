@@ -15,6 +15,18 @@
         "value": "roboto",
         "createdAt": "2026-12-04T19:53:44.483Z",
         "reason": "DESIGN.md: la pila de fuentes del sistema solo en la maqueta del móvil de WhatsApp (preexistente)"
+      },
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-04T22:12:33.108Z",
+        "reason": "Marca fijada en DESIGN.md y en el brief de la home: Space Grotesk + Inter se conservan (decisión de Manuel, 2026-11-26)"
+      },
+      {
+        "rule": "overused-font",
+        "value": "space grotesk",
+        "createdAt": "2026-12-04T22:12:33.217Z",
+        "reason": "Marca fijada en DESIGN.md y en el brief de la home: Space Grotesk + Inter se conservan (decisión de Manuel, 2026-11-26)"
       }
     ]
   }

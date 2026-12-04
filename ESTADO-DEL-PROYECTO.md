@@ -1,6 +1,6 @@
 # Malia — web malia-ai-labs.com
 
-**Última actualización:** 2026-12-04 (malia pasa a consultora de IA: home reescrita, SIN commit)
+**Última actualización:** 2026-12-04 (malia pasa a consultora de IA: PUBLICADO, `master` en `bb39329`)
 
 > **2026-12-04 — malia pasa a ser una consultora de IA.** Respuestas de Manuel (no volver a preguntar): servicios = **diagnóstico de IA + implantación** (sin formación ni acompañamiento aparte); público = **las mismas pymes locales**; alcance = **mismo diseño, textos nuevos + sección «Servicios»**; Instagram = **@malia__ai**.
 > - Home: título, descripción, OG, Twitter y JSON-LD como «Consultoría de IA para pymes»; H1 «Te digo dónde la IA le ahorra tiempo a tu negocio, y la pongo a trabajar.» (bloque del hero ensanchado a 880 px para que quede en 3 líneas); mensajes precargados de WhatsApp nuevos; «Servicios» en el menú (oculto en móvil).
@@ -9,7 +9,8 @@
 > - Preguntas: nueva «¿Qué hace exactamente una consultoría de IA?»; «¿Cuánto cuesta?» habla del presupuesto después del diagnóstico.
 > - En las 22 páginas (home, legales, blog, `_template.html`): Instagram @malia__ai y firma del pie «Quien te contesta, analiza tu negocio e implanta la IA». El kit de n8n no contiene el Instagram antiguo.
 > - Respaldo previo: `.impeccable/mocks/index-antes-consultora.html`. Verificado con capturas a 1440 y 390 px y detector (solo avisos ya aceptados).
-> - **Pendiente de Manuel:** (1) si el diagnóstico es gratis, de pago o se descuenta, y si lo que entrega (lista de la web) es correcto; (2) `uploads/og-image.jpg` lleva el titular antiguo grabado: rehacerla; (3) el menú y los títulos del blog siguen hablando de automatización (lo genera el kit de n8n); (4) commit y push cuando lo pida.
+> - **El diagnóstico es GRATIS** (Manuel, 2026-12-04): «primera consulta gratis» pasa a «el diagnóstico es gratis» en la home (hero, Servicios con «Gratis» en negrita, botón, paso 2, chat, preguntas y pie) y en el pie y la llamada final de las 21 páginas del blog y las legales. SIN commit: falta el «sí» de Manuel para publicar.
+> - **Pendiente de Manuel:** (1) confirmar si lo que entrega el diagnóstico (lista de la web) es correcto; (2) `uploads/og-image.jpg` lleva el titular antiguo grabado: rehacerla; (3) el menú y los títulos del blog siguen hablando de automatización (lo genera el kit de n8n); (4) ~~commit y push~~ hecho: `bb39329`, comprobado en malia-ai-labs.com.
 
 > **2026-11-26 — Manuel descarta «Tortuga» y todo lo hecho con Impeccable en la home y el blog.** Vuelve al diseño del principio (commit `204b4ff`, 2026-11-04, antes de Impeccable). Hecho en local:
 > - `index.html` y `uploads/2.mp4` sacados de `204b4ff`.

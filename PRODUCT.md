@@ -30,7 +30,7 @@ Malia es una **consultora de IA para pymes** (decidido por Manuel el 2026-12-04)
 
 - Canal principal: **WhatsApp** (`wa.me/34611459336`, con mensaje precargado). También teléfono (611 459 336, el mismo número) y email (`manuelmaliaempr@gmail.com`). Instagram `@malia__ai` (desde 2026-12-04; antes `@malialabs_`).
 - Proceso en 5 pasos: me escribes → analizo tu negocio (primera consulta gratis) → te doy el plan, por prioridades y con presupuesto cerrado → lo implanto y lo probamos con casos reales → funciona solo, con mantenimiento semanal.
-- Por confirmar con Manuel: si el diagnóstico es gratis, de pago o se descuenta de la implantación, y qué entrega exactamente (en la web: tareas por prioridad, qué se puede hacer con lo que ya usa, lo que no merece la pena y presupuesto de cada mejora).
+- **El diagnóstico es gratis** (decidido por Manuel, 2026-12-04); sustituye a la «primera consulta gratis» en toda la web. Por confirmar: qué entrega exactamente (en la web: tareas por prioridad, qué se puede hacer con lo que ya usa, lo que no merece la pena y presupuesto de cada mejora).
 - Tecnología (para contar solo si ayuda, nunca como gancho): n8n autoalojado en un VPS de Hostinger con Easypanel, IA (Claude) para leer documentos, y herramientas locales en el ordenador del cliente cuando los datos no deben salir de allí.
 - La biblioteca de automatizaciones y el blog los publica automáticamente el kit de n8n (`IMPORTANTES/kit-automatizaciones-n8n`), que hace commit y push al repo.
 
