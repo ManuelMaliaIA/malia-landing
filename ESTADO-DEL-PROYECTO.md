@@ -1,6 +1,15 @@
 # Malia — web malia-ai-labs.com
 
-**Última actualización:** 2026-11-27 (rediseño por partes de la home sobre el diseño original; PUBLICADO con push, `master` en `af75d35`)
+**Última actualización:** 2026-12-04 (malia pasa a consultora de IA: home reescrita, SIN commit)
+
+> **2026-12-04 — malia pasa a ser una consultora de IA.** Respuestas de Manuel (no volver a preguntar): servicios = **diagnóstico de IA + implantación** (sin formación ni acompañamiento aparte); público = **las mismas pymes locales**; alcance = **mismo diseño, textos nuevos + sección «Servicios»**; Instagram = **@malia__ai**.
+> - Home: título, descripción, OG, Twitter y JSON-LD como «Consultoría de IA para pymes»; H1 «Te digo dónde la IA le ahorra tiempo a tu negocio, y la pongo a trabajar.» (bloque del hero ensanchado a 880 px para que quede en 3 líneas); mensajes precargados de WhatsApp nuevos; «Servicios» en el menú (oculto en móvil).
+> - Sección nueva `#servicios` (papel, entre el problema y los casos): «Primero entiendo tu negocio. Después pongo la IA a trabajar.», dos columnas Diagnóstico de IA → Implantación separadas por filete con flecha, y botón «Pide tu diagnóstico por WhatsApp». El bloque del problema pasa a `id="problema"`. Token nuevo `title-lg` en DESIGN.md para los títulos de esas columnas.
+> - Cómo trabajo: pasos 2-4 = «Analizo tu negocio», «Te doy el plan», «Lo implanto y lo probamos»; el chat de ejemplo cuenta lo mismo («Diagnóstico y plan.pdf»).
+> - Preguntas: nueva «¿Qué hace exactamente una consultoría de IA?»; «¿Cuánto cuesta?» habla del presupuesto después del diagnóstico.
+> - En las 22 páginas (home, legales, blog, `_template.html`): Instagram @malia__ai y firma del pie «Quien te contesta, analiza tu negocio e implanta la IA». El kit de n8n no contiene el Instagram antiguo.
+> - Respaldo previo: `.impeccable/mocks/index-antes-consultora.html`. Verificado con capturas a 1440 y 390 px y detector (solo avisos ya aceptados).
+> - **Pendiente de Manuel:** (1) si el diagnóstico es gratis, de pago o se descuenta, y si lo que entrega (lista de la web) es correcto; (2) `uploads/og-image.jpg` lleva el titular antiguo grabado: rehacerla; (3) el menú y los títulos del blog siguen hablando de automatización (lo genera el kit de n8n); (4) commit y push cuando lo pida.
 
 > **2026-11-26 — Manuel descarta «Tortuga» y todo lo hecho con Impeccable en la home y el blog.** Vuelve al diseño del principio (commit `204b4ff`, 2026-11-04, antes de Impeccable). Hecho en local:
 > - `index.html` y `uploads/2.mp4` sacados de `204b4ff`.
@@ -33,9 +42,9 @@ Web principal de Manuel: "malia — Automatización con IA para pymes | Barbate,
 
 ## 2. Relación con otros kits (IMPORTANTE)
 
-- **`automatizaciones/`** la alimenta el kit de n8n (`Kits/IMPORTANTES/kit-automatizaciones-n8n`, skill `automatizaciones-n8n`, Pasos 4 y 4.5), que hace commit y push automáticos. No reorganizar esa carpeta ni `_template.html` sin revisar antes esa skill.
+- **`automatizaciones/`** la alimenta el kit de n8n (`IMPORTANTES/kit-automatizaciones-n8n`, skill `automatizaciones-n8n`, Pasos 4 y 4.5), que hace commit y push automáticos. No reorganizar esa carpeta ni `_template.html` sin revisar antes esa skill.
 - **`blog/`** la alimenta el workflow de blog de n8n (ver `kit-automatizaciones-n8n/Blog/ESTADO-DEL-PROYECTO.md`).
-- El 2026-10-28 la carpeta se movió de `Proyecto/WEB/Malia` a `Kits/IMPORTANTES/kit-impeccable/Malia`; las rutas del kit de n8n ya están actualizadas.
+- El 2026-10-28 la carpeta se movió de `Proyecto/WEB/Malia` a `IMPORTANTES/kit-impeccable/Malia`; las rutas del kit de n8n ya están actualizadas.
 
 ## 3. Estado actual
 
@@ -300,4 +309,4 @@ El prototipo Suimen (`r7`) no convenció: **a Manuel le gusta más su web actual
 > - **2026-11-27:** vigilante de diseño de Impeccable instalado (`hooks on` desde la raíz del kit, cableado en `.claude`): a partir de la próxima sesión pasa el detector solo tras cada edición de la web. DESIGN.md resumido por `design-compact` (de 23,6 KB a 7 KB); el original completo está en `.impeccable/design-full.md`.
 > - **2026-11-27: PUBLICADO.** Commit `af75d35` en `master` con push (75 archivos). Vercel lo despliega solo.
 > - **2026-11-27:** fuentes alojadas en `/fonts/` (Space Grotesk e Inter variables, `fonts/fonts.css`), sin Google Fonts en ninguna página. Privacidad: «no usa cookies de ningún tipo ni guarda información en tu navegador». No hace falta aviso de cookies (sin analítica ni seguimiento). PUBLICADO: `3e7590c`.
-> - **2026-11-27: SEO del blog arreglado (SIN COMMIT).** 17 posts con título de búsqueda de 60 caracteres como máximo y descripción en español (meta, OG, Twitter y JSON-LD), descripción rota reparada y JSON-LD `Blog` en la portada del blog. Avisado en el kit de n8n.
+> - **2026-11-27: SEO del blog arreglado y PUBLICADO (`f248312`).** 17 posts con título de búsqueda de 60 caracteres como máximo y descripción en español (meta, OG, Twitter y JSON-LD), descripción rota reparada y JSON-LD `Blog` en la portada del blog. Avisado en el kit de n8n.

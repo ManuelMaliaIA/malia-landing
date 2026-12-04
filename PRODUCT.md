@@ -2,7 +2,7 @@
 
 <!-- impeccable:product-schema 1 -->
 
-Última revisión: 2026-11-05 (actualizado a partir de los ESTADO de cada proyecto de cliente).
+Última revisión: 2026-12-04 (malia pasa a ser una consultora de IA; antes, 2026-11-05, a partir de los ESTADO de cada proyecto de cliente).
 
 ## Platform
 
@@ -10,11 +10,11 @@ web
 
 ## Users
 
-Dueños y gerentes de pymes locales de la provincia de Cádiz (Barbate y alrededores): comercios, hostelería, negocios de servicios, gestorías, mayoristas e inmobiliarias. Llevan el negocio ellos mismos, van justos de tiempo y repiten a mano las mismas tareas cada día (facturas, papeleo, altas de clientes, documentos, avisos, actualizar la web). Llegan a la web para entender si la automatización con IA les sirve a *ellos* y para decidir si hablan con Manuel. No son perfiles técnicos: muchos llevan años trabajando igual y desconfían de lo que suena a "tecnología".
+Dueños y gerentes de pymes locales de la provincia de Cádiz (Barbate y alrededores): comercios, hostelería, negocios de servicios, gestorías, mayoristas e inmobiliarias. Llevan el negocio ellos mismos, van justos de tiempo y repiten a mano las mismas tareas cada día (facturas, papeleo, altas de clientes, documentos, avisos, actualizar la web). Llegan a la web para entender si la IA les sirve a *ellos* y por dónde empezar y para decidir si hablan con Manuel. No son perfiles técnicos: muchos llevan años trabajando igual y desconfían de lo que suena a "tecnología".
 
 ## Product Purpose
 
-Malia diseña, monta y mantiene automatizaciones con IA a medida que se encargan del trabajo repetitivo de una pyme, para que el dueño dedique su tiempo a hacer crecer el negocio. La web existe para convertir visitas en una primera conversación (consulta inicial gratuita y sin compromiso). Éxito: el visitante escribe por WhatsApp (o llama, o manda un email).
+Malia es una **consultora de IA para pymes** (decidido por Manuel el 2026-12-04). Ofrece dos servicios, y solo esos dos: **diagnóstico de IA** (ver cómo trabaja el negocio, dónde se pierde el tiempo y qué merece la pena hacer con IA, con un plan por prioridades y presupuesto cerrado de cada mejora) e **implantación** (montar a medida automatizaciones, herramientas y webs sobre los programas del cliente, probarlas con casos reales y mantenerlas). No ofrece formación ni acompañamiento mensual aparte del mantenimiento. Público: el mismo, pymes locales. La web existe para convertir visitas en una primera conversación (consulta inicial gratuita y sin compromiso). Éxito: el visitante escribe por WhatsApp (o llama, o manda un email).
 
 ## Positioning
 
@@ -28,10 +28,11 @@ Malia diseña, monta y mantiene automatizaciones con IA a medida que se encargan
 
 ## Operating Context
 
-- Canal principal: **WhatsApp** (`wa.me/34611459336`, con mensaje precargado). También teléfono (611 459 336, el mismo número) y email (`manuelmaliaempr@gmail.com`). Instagram `@malialabs_`.
-- Proceso en 5 pasos: me escribes → vemos la tarea (primera consulta gratis) → te dibujo el plan con presupuesto cerrado → lo monto y lo probamos con casos reales → funciona solo, con mantenimiento semanal.
+- Canal principal: **WhatsApp** (`wa.me/34611459336`, con mensaje precargado). También teléfono (611 459 336, el mismo número) y email (`manuelmaliaempr@gmail.com`). Instagram `@malia__ai` (desde 2026-12-04; antes `@malialabs_`).
+- Proceso en 5 pasos: me escribes → analizo tu negocio (primera consulta gratis) → te doy el plan, por prioridades y con presupuesto cerrado → lo implanto y lo probamos con casos reales → funciona solo, con mantenimiento semanal.
+- Por confirmar con Manuel: si el diagnóstico es gratis, de pago o se descuenta de la implantación, y qué entrega exactamente (en la web: tareas por prioridad, qué se puede hacer con lo que ya usa, lo que no merece la pena y presupuesto de cada mejora).
 - Tecnología (para contar solo si ayuda, nunca como gancho): n8n autoalojado en un VPS de Hostinger con Easypanel, IA (Claude) para leer documentos, y herramientas locales en el ordenador del cliente cuando los datos no deben salir de allí.
-- La biblioteca de automatizaciones y el blog los publica automáticamente el kit de n8n (`Kits/IMPORTANTES/kit-automatizaciones-n8n`), que hace commit y push al repo.
+- La biblioteca de automatizaciones y el blog los publica automáticamente el kit de n8n (`IMPORTANTES/kit-automatizaciones-n8n`), que hace commit y push al repo.
 
 ## Capabilities and Constraints
 
@@ -43,7 +44,7 @@ Malia diseña, monta y mantiene automatizaciones con IA a medida que se encargan
 
 ## Brand Commitments
 
-- Nombre: **malia** (en minúscula en la marca y el wordmark; "Malia" en textos legales). Handle de Instagram: `@malialabs_`.
+- Nombre: **malia** (en minúscula en la marca y el wordmark; "Malia" en textos legales). Handle de Instagram: `@malia__ai`.
 - Colores de marca que se conservan: arena `#F2EFE3` y tinta `#13141F`.
 - Voz: directa, cercana, en primera persona ("Te atiendo yo, Manuel, desde Barbate"), sin jerga técnica ni contable; habla del tiempo perdido y del tiempo recuperado ("Automatiza lo repetitivo…", "Esto no es una demo: ya está funcionando").
 - Recursos: wordmark y logo en `uploads/` (`malia-wordmark-blanco`, `logo-inverted`), avatar (`uploads/avatar-round-*`), logos de clientes (`motodest-horizontal.webp`, `mavimar-logo.webp`, `vidal-malia-logo.webp`, `barlovento-logo.svg`, `barbatehomes-logo.webp`). Aún no hay foto real de Manuel.

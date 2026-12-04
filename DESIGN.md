@@ -61,6 +61,12 @@ typography:
     fontWeight: 700
     lineHeight: 1.12
     letterSpacing: "-0.02em"
+  title-lg:
+    fontFamily: "Space Grotesk, sans-serif"
+    fontSize: "clamp(24px, 2.2vw, 30px)"
+    fontWeight: 700
+    lineHeight: 1.15
+    letterSpacing: "-0.02em"
   title:
     fontFamily: "Space Grotesk, sans-serif"
     fontSize: "19px"

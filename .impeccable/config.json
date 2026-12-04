@@ -5,5 +5,17 @@
       "maxFindings": 5,
       "maxChars": 8000
     }
+  },
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "roboto",
+        "createdAt": "2026-12-04T19:53:44.483Z",
+        "reason": "DESIGN.md: la pila de fuentes del sistema solo en la maqueta del móvil de WhatsApp (preexistente)"
+      }
+    ]
   }
 }
