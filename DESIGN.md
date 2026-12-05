@@ -30,7 +30,7 @@ typography:
     letterSpacing: "-0.04em"
   display:
     fontFamily: "Space Grotesk, sans-serif"
-    fontSize: "clamp(28px, 5vw, 64px)"
+    fontSize: "clamp(32px, 4.2vw, 60px)"
     fontWeight: 700
     lineHeight: 1.15
     letterSpacing: "-0.02em"
