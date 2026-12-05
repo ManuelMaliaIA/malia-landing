@@ -172,29 +172,24 @@
     z-index: 1;
   }
   .hero .content {
-    position: relative;
-    z-index: 2;
-    min-height: max(640px, 100vh);
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    display: flex;
     align-items: center;
-    gap: 40px 112px;
-    padding: 132px 6% 72px;
-    max-width: 1440px;
-    margin: 0 auto;
-    box-sizing: border-box;
+    justify-content: center;
+    padding: 0 6%;
+    text-align: center;
   }
-  .hero .content > div:first-child { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; }
+  .hero .content > div { max-width: 880px; width: 100%; min-width: 0; display: flex; flex-direction: column; align-items: center; }
   .hero h1 {
     font-family: 'Space Grotesk', sans-serif;
     font-weight: 700;
-    font-size: clamp(32px, 4.2vw, 60px);
-    line-height: 1.1;
-    letter-spacing: -0.025em;
+    font-size: clamp(28px, 5vw, 64px);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
     color: #F2EFE3;
-    margin: 0 0 20px 0;
-    max-width: 640px;
-    text-wrap: balance;
+    margin: 0 0 18px 0;
+    max-width: 860px;
     width: 100%;
   }
   .hero p {
@@ -659,29 +654,25 @@
     .faq .wrap { grid-template-columns: 1fr; }
   }
 
-  /* Pregúntale a tu IA: caja del prompt en la portada */
-  .ia-caja { background: #0A0A16; color: #F2EFE3; border: 1px solid rgba(242,239,227,0.16); border-radius: 20px; overflow: hidden; min-width: 0; box-shadow: 0 30px 60px -30px rgba(0,0,0,0.7); }
-  .ia-pie { padding: 16px 24px 20px; border-top: 1px solid rgba(242,239,227,0.12); }
-  .ia-pie p { margin: 0; font-size: 14px; line-height: 1.5; color: #C9C4B2; }
-  .ia-abrir { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-  .ia-enlace { display: inline-flex; align-items: center; gap: 6px; color: #F2EFE3; text-decoration: none; font-size: 14px; font-weight: 600; padding: 9px 16px; border-radius: 100px; border: 1px solid rgba(242,239,227,0.3); transition: background-color 0.25s ease, border-color 0.25s ease; }
-  .ia-enlace:hover { color: #FFFFFF; background: rgba(242,239,227,0.08); border-color: rgba(242,239,227,0.6); }
+  /* Pregúntale a tu IA: prompt para copiar */
+  .tu-ia { background: #F2EFE3; padding: clamp(48px, 5vw, 72px) 6% 0; }
+  .tu-ia .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px 64px; align-items: start; padding-top: clamp(40px, 4vw, 56px); border-top: 1px solid rgba(19,20,31,0.16); }
+  .ia-abrir { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .ia-abrir .btn-outline svg { flex-shrink: 0; }
+  .ia-nota { margin: 14px 0 0; font-size: 14px; line-height: 1.5; color: #5C5E6B; max-width: 420px; }
+  .ia-caja { background: #13141F; color: #F2EFE3; border-radius: 20px; overflow: hidden; }
   .ia-cab { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 14px 14px 24px; border-bottom: 1px solid rgba(242,239,227,0.12); font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 15px; color: #C9C4B2; }
   .ia-copiar { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; background: #F2EFE3; color: #13141F; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 15px; padding: 10px 18px; border-radius: 100px; transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1); }
   .ia-copiar[hidden] { display: none; }
   .ia-copiar:hover { transform: translateY(-1px); box-shadow: 0 10px 24px -8px rgba(0,0,0,0.5); }
   .ia-copiar:focus-visible { outline: 2px solid #F2EFE3; outline-offset: 3px; }
   .ia-copiar.copiado { background: #FAF8F1; }
-  .ia-prompt { white-space: pre-line; font-size: 15px; line-height: 1.6; color: #E4DFCC; padding: 20px 24px 28px; max-height: 260px; overflow-y: auto; scrollbar-color: rgba(242,239,227,0.3) transparent; -webkit-mask-image: linear-gradient(180deg, #000 85%, transparent); mask-image: linear-gradient(180deg, #000 85%, transparent); }
+  .ia-prompt { white-space: pre-line; font-size: 15px; line-height: 1.6; color: #E4DFCC; padding: 20px 24px 28px; max-height: 340px; overflow-y: auto; scrollbar-color: rgba(242,239,227,0.3) transparent; -webkit-mask-image: linear-gradient(180deg, #000 85%, transparent); mask-image: linear-gradient(180deg, #000 85%, transparent); }
   .ia-prompt:focus-visible { outline: 2px solid #F2EFE3; outline-offset: -4px; border-radius: 20px; }
   .ia-prompt::selection { background: #F2EFE3; color: #13141F; }
   @media (max-width: 860px) {
-    .ia-prompt { max-height: 220px; }
-  }
-
-  @media (max-width: 1020px) {
-    .hero .content { grid-template-columns: minmax(0, 1fr); padding: 120px 6% 56px; align-content: center; }
-    .hero .divider-v { display: none; }
+    .tu-ia .wrap { grid-template-columns: 1fr; border-top: 0; padding-top: 0; }
+    .ia-prompt { max-height: 300px; }
   }
 
   /* Footer: cierre grande */
@@ -847,42 +838,6 @@
       <p>Consultoría de IA para pymes: analizo cómo trabajas, te doy un plan claro y lo implanto a medida.</p>
       <a class="btn-light" href="https://wa.me/34611459336?text=Hola%20Manuel%2C%20tengo%20un%20negocio%20y%20quiero%20saber%20d%C3%B3nde%20me%20puede%20ayudar%20la%20IA." target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 10.5h6M9 13.5h4"/></svg>Escríbeme por WhatsApp</a>
       <p class="hero-note">Te atiendo yo, <a href="https://www.linkedin.com/in/manuel-malia-vidal-921778224" target="_blank" rel="noopener">Manuel</a> · el diagnóstico es gratis</p>
-    </div>
-    <div class="ia-caja" id="pregunta-a-tu-ia">
-      <div class="ia-cab">
-        <span>Pregúntale a tu IA por malia</span>
-        <button type="button" class="ia-copiar" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copiar</span></button>
-      </div>
-      <div class="ia-prompt" id="iaPrompt" tabindex="0" role="region" aria-label="Texto para copiar en tu IA">Quiero saber si malia me puede ayudar con mi negocio. Te paso su información:
-
-malia (malia-ai-labs.com) es una consultoría de IA para pymes de Barbate (Cádiz). La lleva Manuel Malia Vidal, que es quien atiende, monta y mantiene todo. Trabaja en dos fases:
-
-1. Diagnóstico de IA (gratis): ve cómo funciona el negocio hoy, qué tareas se repiten y dónde se pierde el tiempo. Entrega las tareas en las que la IA ahorra más tiempo, por orden de prioridad; qué se puede hacer con los programas que ya usa el negocio; lo que no merece la pena; y un presupuesto cerrado de cada mejora.
-
-2. Implantación (si el negocio decide seguir): monta a medida automatizaciones, herramientas y webs sobre los programas del negocio (Holded, Odoo, Notion, CeConta, el correo…), las prueba con casos reales y las mantiene con una cuota fija al mes, sin licencias que suban con el uso. En lo delicado (contabilidad, facturas, datos personales) la IA prepara el trabajo y una persona del negocio lo revisa y lo aprueba.
-
-Casos reales:
-- Pescados Rosado, mayorista de pescado: unas 35 facturas de compra al día se leen con IA y pasan a Holded después de que una persona las apruebe.
-- Mavimar Consultores y Vidal Malia, gestoría: una herramienta lee facturas, nóminas y extractos del banco y deja preparada la contabilidad de 24 empresas para CeConta.
-- MOTODEST, concesionario y taller de motos: 6 automatizaciones; con un botón salen los documentos de cada venta en PDF y el cliente se da de alta solo en Odoo.
-- BarbateHomes, inmobiliaria: web con unos 21 inmuebles y un panel para publicarlos o cambiarlos sin tocar código.
-
-Contacto: WhatsApp o teléfono 611 459 336.
-
-Ahora hazme las preguntas que necesites sobre mi negocio (a qué me dedico, cuántas personas somos, qué programas uso y qué tareas repito cada semana). Después dime:
-- qué tareas de mi negocio podría hacer la IA, empezando por las que más tiempo me ahorrarían;
-- si encajan con lo que hace malia y cómo lo haría;
-- qué debería preguntarle a Manuel en el diagnóstico gratis.
-
-Sé sincero: si algo no merece la pena hacerlo con IA, dímelo.</div>
-      <div class="ia-pie">
-        <p>Pégalo en ChatGPT, Claude o la IA que uses: te hará unas preguntas y te dirá qué puede hacer malia por tu negocio.</p>
-        <div class="ia-abrir">
-          <a class="ia-enlace" href="https://chatgpt.com/?q=Quiero%20saber%20si%20malia%20me%20puede%20ayudar%20con%20mi%20negocio.%20Te%20paso%20su%20informaci%C3%B3n%3A%0A%0Amalia%20%28malia-ai-labs.com%29%20es%20una%20consultor%C3%ADa%20de%20IA%20para%20pymes%20de%20Barbate%20%28C%C3%A1diz%29.%20La%20lleva%20Manuel%20Malia%20Vidal%2C%20que%20es%20quien%20atiende%2C%20monta%20y%20mantiene%20todo.%20Trabaja%20en%20dos%20fases%3A%0A%0A1.%20Diagn%C3%B3stico%20de%20IA%20%28gratis%29%3A%20ve%20c%C3%B3mo%20funciona%20el%20negocio%20hoy%2C%20qu%C3%A9%20tareas%20se%20repiten%20y%20d%C3%B3nde%20se%20pierde%20el%20tiempo.%20Entrega%20las%20tareas%20en%20las%20que%20la%20IA%20ahorra%20m%C3%A1s%20tiempo%2C%20por%20orden%20de%20prioridad%3B%20qu%C3%A9%20se%20puede%20hacer%20con%20los%20programas%20que%20ya%20usa%20el%20negocio%3B%20lo%20que%20no%20merece%20la%20pena%3B%20y%20un%20presupuesto%20cerrado%20de%20cada%20mejora.%0A%0A2.%20Implantaci%C3%B3n%20%28si%20el%20negocio%20decide%20seguir%29%3A%20monta%20a%20medida%20automatizaciones%2C%20herramientas%20y%20webs%20sobre%20los%20programas%20del%20negocio%20%28Holded%2C%20Odoo%2C%20Notion%2C%20CeConta%2C%20el%20correo%E2%80%A6%29%2C%20las%20prueba%20con%20casos%20reales%20y%20las%20mantiene%20con%20una%20cuota%20fija%20al%20mes%2C%20sin%20licencias%20que%20suban%20con%20el%20uso.%20En%20lo%20delicado%20%28contabilidad%2C%20facturas%2C%20datos%20personales%29%20la%20IA%20prepara%20el%20trabajo%20y%20una%20persona%20del%20negocio%20lo%20revisa%20y%20lo%20aprueba.%0A%0ACasos%20reales%3A%0A-%20Pescados%20Rosado%2C%20mayorista%20de%20pescado%3A%20unas%2035%20facturas%20de%20compra%20al%20d%C3%ADa%20se%20leen%20con%20IA%20y%20pasan%20a%20Holded%20despu%C3%A9s%20de%20que%20una%20persona%20las%20apruebe.%0A-%20Mavimar%20Consultores%20y%20Vidal%20Malia%2C%20gestor%C3%ADa%3A%20una%20herramienta%20lee%20facturas%2C%20n%C3%B3minas%20y%20extractos%20del%20banco%20y%20deja%20preparada%20la%20contabilidad%20de%2024%20empresas%20para%20CeConta.%0A-%20MOTODEST%2C%20concesionario%20y%20taller%20de%20motos%3A%206%20automatizaciones%3B%20con%20un%20bot%C3%B3n%20salen%20los%20documentos%20de%20cada%20venta%20en%20PDF%20y%20el%20cliente%20se%20da%20de%20alta%20solo%20en%20Odoo.%0A-%20BarbateHomes%2C%20inmobiliaria%3A%20web%20con%20unos%2021%20inmuebles%20y%20un%20panel%20para%20publicarlos%20o%20cambiarlos%20sin%20tocar%20c%C3%B3digo.%0A%0AContacto%3A%20WhatsApp%20o%20tel%C3%A9fono%20611%20459%20336.%0A%0AAhora%20hazme%20las%20preguntas%20que%20necesites%20sobre%20mi%20negocio%20%28a%20qu%C3%A9%20me%20dedico%2C%20cu%C3%A1ntas%20personas%20somos%2C%20qu%C3%A9%20programas%20uso%20y%20qu%C3%A9%20tareas%20repito%20cada%20semana%29.%20Despu%C3%A9s%20dime%3A%0A-%20qu%C3%A9%20tareas%20de%20mi%20negocio%20podr%C3%ADa%20hacer%20la%20IA%2C%20empezando%20por%20las%20que%20m%C3%A1s%20tiempo%20me%20ahorrar%C3%ADan%3B%0A-%20si%20encajan%20con%20lo%20que%20hace%20malia%20y%20c%C3%B3mo%20lo%20har%C3%ADa%3B%0A-%20qu%C3%A9%20deber%C3%ADa%20preguntarle%20a%20Manuel%20en%20el%20diagn%C3%B3stico%20gratis.%0A%0AS%C3%A9%20sincero%3A%20si%20algo%20no%20merece%20la%20pena%20hacerlo%20con%20IA%2C%20d%C3%ADmelo." target="_blank" rel="noopener">Abrir en ChatGPT <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-          <a class="ia-enlace" href="https://claude.ai/new?q=Quiero%20saber%20si%20malia%20me%20puede%20ayudar%20con%20mi%20negocio.%20Te%20paso%20su%20informaci%C3%B3n%3A%0A%0Amalia%20%28malia-ai-labs.com%29%20es%20una%20consultor%C3%ADa%20de%20IA%20para%20pymes%20de%20Barbate%20%28C%C3%A1diz%29.%20La%20lleva%20Manuel%20Malia%20Vidal%2C%20que%20es%20quien%20atiende%2C%20monta%20y%20mantiene%20todo.%20Trabaja%20en%20dos%20fases%3A%0A%0A1.%20Diagn%C3%B3stico%20de%20IA%20%28gratis%29%3A%20ve%20c%C3%B3mo%20funciona%20el%20negocio%20hoy%2C%20qu%C3%A9%20tareas%20se%20repiten%20y%20d%C3%B3nde%20se%20pierde%20el%20tiempo.%20Entrega%20las%20tareas%20en%20las%20que%20la%20IA%20ahorra%20m%C3%A1s%20tiempo%2C%20por%20orden%20de%20prioridad%3B%20qu%C3%A9%20se%20puede%20hacer%20con%20los%20programas%20que%20ya%20usa%20el%20negocio%3B%20lo%20que%20no%20merece%20la%20pena%3B%20y%20un%20presupuesto%20cerrado%20de%20cada%20mejora.%0A%0A2.%20Implantaci%C3%B3n%20%28si%20el%20negocio%20decide%20seguir%29%3A%20monta%20a%20medida%20automatizaciones%2C%20herramientas%20y%20webs%20sobre%20los%20programas%20del%20negocio%20%28Holded%2C%20Odoo%2C%20Notion%2C%20CeConta%2C%20el%20correo%E2%80%A6%29%2C%20las%20prueba%20con%20casos%20reales%20y%20las%20mantiene%20con%20una%20cuota%20fija%20al%20mes%2C%20sin%20licencias%20que%20suban%20con%20el%20uso.%20En%20lo%20delicado%20%28contabilidad%2C%20facturas%2C%20datos%20personales%29%20la%20IA%20prepara%20el%20trabajo%20y%20una%20persona%20del%20negocio%20lo%20revisa%20y%20lo%20aprueba.%0A%0ACasos%20reales%3A%0A-%20Pescados%20Rosado%2C%20mayorista%20de%20pescado%3A%20unas%2035%20facturas%20de%20compra%20al%20d%C3%ADa%20se%20leen%20con%20IA%20y%20pasan%20a%20Holded%20despu%C3%A9s%20de%20que%20una%20persona%20las%20apruebe.%0A-%20Mavimar%20Consultores%20y%20Vidal%20Malia%2C%20gestor%C3%ADa%3A%20una%20herramienta%20lee%20facturas%2C%20n%C3%B3minas%20y%20extractos%20del%20banco%20y%20deja%20preparada%20la%20contabilidad%20de%2024%20empresas%20para%20CeConta.%0A-%20MOTODEST%2C%20concesionario%20y%20taller%20de%20motos%3A%206%20automatizaciones%3B%20con%20un%20bot%C3%B3n%20salen%20los%20documentos%20de%20cada%20venta%20en%20PDF%20y%20el%20cliente%20se%20da%20de%20alta%20solo%20en%20Odoo.%0A-%20BarbateHomes%2C%20inmobiliaria%3A%20web%20con%20unos%2021%20inmuebles%20y%20un%20panel%20para%20publicarlos%20o%20cambiarlos%20sin%20tocar%20c%C3%B3digo.%0A%0AContacto%3A%20WhatsApp%20o%20tel%C3%A9fono%20611%20459%20336.%0A%0AAhora%20hazme%20las%20preguntas%20que%20necesites%20sobre%20mi%20negocio%20%28a%20qu%C3%A9%20me%20dedico%2C%20cu%C3%A1ntas%20personas%20somos%2C%20qu%C3%A9%20programas%20uso%20y%20qu%C3%A9%20tareas%20repito%20cada%20semana%29.%20Despu%C3%A9s%20dime%3A%0A-%20qu%C3%A9%20tareas%20de%20mi%20negocio%20podr%C3%ADa%20hacer%20la%20IA%2C%20empezando%20por%20las%20que%20m%C3%A1s%20tiempo%20me%20ahorrar%C3%ADan%3B%0A-%20si%20encajan%20con%20lo%20que%20hace%20malia%20y%20c%C3%B3mo%20lo%20har%C3%ADa%3B%0A-%20qu%C3%A9%20deber%C3%ADa%20preguntarle%20a%20Manuel%20en%20el%20diagn%C3%B3stico%20gratis.%0A%0AS%C3%A9%20sincero%3A%20si%20algo%20no%20merece%20la%20pena%20hacerlo%20con%20IA%2C%20d%C3%ADmelo." target="_blank" rel="noopener">Abrir en Claude <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-        </div>
-      </div>
-      <p class="sr-only" aria-live="polite" id="iaAviso"></p>
     </div>
   </div>
 </section>
@@ -1087,6 +1042,49 @@ Sé sincero: si algo no merece la pena hacerlo con IA, dímelo.</div>
         <summary>¿Quién lo arregla si algo falla?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
         <p>Yo. Reviso las automatizaciones al menos dos días por semana y, si algo falla, lo arreglo yo, sin centralitas ni tickets. Además, muchas avisan solas: en Pescados Rosado, si un día no entra ninguna factura, llega un aviso a las 20:00. Y para cualquier duda, me escribes a mí por WhatsApp y te contesto, normalmente el mismo día laborable.</p>
       </details>
+    </div>
+  </div>
+</section>
+
+<section class="tu-ia" id="pregunta-a-tu-ia">
+  <div class="wrap">
+    <div class="ia-texto">
+      <h2 class="sec-title">Pregúntale a tu IA por malia.</h2>
+      <p class="sec-lead">Copia este texto y pégalo en ChatGPT, Claude o la IA que uses. Te hará unas preguntas sobre tu negocio y te dirá qué podría hacer malia por ti, antes de hablar con nadie.</p>
+      <div class="ia-abrir">
+        <a class="btn-outline" href="https://chatgpt.com/?q=Quiero%20saber%20si%20malia%20me%20puede%20ayudar%20con%20mi%20negocio.%20Te%20paso%20su%20informaci%C3%B3n%3A%0A%0Amalia%20%28malia-ai-labs.com%29%20es%20una%20consultor%C3%ADa%20de%20IA%20para%20pymes%20de%20Barbate%20%28C%C3%A1diz%29.%20La%20lleva%20Manuel%20Malia%20Vidal%2C%20que%20es%20quien%20atiende%2C%20monta%20y%20mantiene%20todo.%20Trabaja%20en%20dos%20fases%3A%0A%0A1.%20Diagn%C3%B3stico%20de%20IA%20%28gratis%29%3A%20ve%20c%C3%B3mo%20funciona%20el%20negocio%20hoy%2C%20qu%C3%A9%20tareas%20se%20repiten%20y%20d%C3%B3nde%20se%20pierde%20el%20tiempo.%20Entrega%20las%20tareas%20en%20las%20que%20la%20IA%20ahorra%20m%C3%A1s%20tiempo%2C%20por%20orden%20de%20prioridad%3B%20qu%C3%A9%20se%20puede%20hacer%20con%20los%20programas%20que%20ya%20usa%20el%20negocio%3B%20lo%20que%20no%20merece%20la%20pena%3B%20y%20un%20presupuesto%20cerrado%20de%20cada%20mejora.%0A%0A2.%20Implantaci%C3%B3n%20%28si%20el%20negocio%20decide%20seguir%29%3A%20monta%20a%20medida%20automatizaciones%2C%20herramientas%20y%20webs%20sobre%20los%20programas%20del%20negocio%20%28Holded%2C%20Odoo%2C%20Notion%2C%20CeConta%2C%20el%20correo%E2%80%A6%29%2C%20las%20prueba%20con%20casos%20reales%20y%20las%20mantiene%20con%20una%20cuota%20fija%20al%20mes%2C%20sin%20licencias%20que%20suban%20con%20el%20uso.%20En%20lo%20delicado%20%28contabilidad%2C%20facturas%2C%20datos%20personales%29%20la%20IA%20prepara%20el%20trabajo%20y%20una%20persona%20del%20negocio%20lo%20revisa%20y%20lo%20aprueba.%0A%0ACasos%20reales%3A%0A-%20Pescados%20Rosado%2C%20mayorista%20de%20pescado%3A%20unas%2035%20facturas%20de%20compra%20al%20d%C3%ADa%20se%20leen%20con%20IA%20y%20pasan%20a%20Holded%20despu%C3%A9s%20de%20que%20una%20persona%20las%20apruebe.%0A-%20Mavimar%20Consultores%20y%20Vidal%20Malia%2C%20gestor%C3%ADa%3A%20una%20herramienta%20lee%20facturas%2C%20n%C3%B3minas%20y%20extractos%20del%20banco%20y%20deja%20preparada%20la%20contabilidad%20de%2024%20empresas%20para%20CeConta.%0A-%20MOTODEST%2C%20concesionario%20y%20taller%20de%20motos%3A%206%20automatizaciones%3B%20con%20un%20bot%C3%B3n%20salen%20los%20documentos%20de%20cada%20venta%20en%20PDF%20y%20el%20cliente%20se%20da%20de%20alta%20solo%20en%20Odoo.%0A-%20BarbateHomes%2C%20inmobiliaria%3A%20web%20con%20unos%2021%20inmuebles%20y%20un%20panel%20para%20publicarlos%20o%20cambiarlos%20sin%20tocar%20c%C3%B3digo.%0A%0AContacto%3A%20WhatsApp%20o%20tel%C3%A9fono%20611%20459%20336.%0A%0AAhora%20hazme%20las%20preguntas%20que%20necesites%20sobre%20mi%20negocio%20%28a%20qu%C3%A9%20me%20dedico%2C%20cu%C3%A1ntas%20personas%20somos%2C%20qu%C3%A9%20programas%20uso%20y%20qu%C3%A9%20tareas%20repito%20cada%20semana%29.%20Despu%C3%A9s%20dime%3A%0A-%20qu%C3%A9%20tareas%20de%20mi%20negocio%20podr%C3%ADa%20hacer%20la%20IA%2C%20empezando%20por%20las%20que%20m%C3%A1s%20tiempo%20me%20ahorrar%C3%ADan%3B%0A-%20si%20encajan%20con%20lo%20que%20hace%20malia%20y%20c%C3%B3mo%20lo%20har%C3%ADa%3B%0A-%20qu%C3%A9%20deber%C3%ADa%20preguntarle%20a%20Manuel%20en%20el%20diagn%C3%B3stico%20gratis.%0A%0AS%C3%A9%20sincero%3A%20si%20algo%20no%20merece%20la%20pena%20hacerlo%20con%20IA%2C%20d%C3%ADmelo." target="_blank" rel="noopener">Abrir en ChatGPT <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="btn-outline" href="https://claude.ai/new?q=Quiero%20saber%20si%20malia%20me%20puede%20ayudar%20con%20mi%20negocio.%20Te%20paso%20su%20informaci%C3%B3n%3A%0A%0Amalia%20%28malia-ai-labs.com%29%20es%20una%20consultor%C3%ADa%20de%20IA%20para%20pymes%20de%20Barbate%20%28C%C3%A1diz%29.%20La%20lleva%20Manuel%20Malia%20Vidal%2C%20que%20es%20quien%20atiende%2C%20monta%20y%20mantiene%20todo.%20Trabaja%20en%20dos%20fases%3A%0A%0A1.%20Diagn%C3%B3stico%20de%20IA%20%28gratis%29%3A%20ve%20c%C3%B3mo%20funciona%20el%20negocio%20hoy%2C%20qu%C3%A9%20tareas%20se%20repiten%20y%20d%C3%B3nde%20se%20pierde%20el%20tiempo.%20Entrega%20las%20tareas%20en%20las%20que%20la%20IA%20ahorra%20m%C3%A1s%20tiempo%2C%20por%20orden%20de%20prioridad%3B%20qu%C3%A9%20se%20puede%20hacer%20con%20los%20programas%20que%20ya%20usa%20el%20negocio%3B%20lo%20que%20no%20merece%20la%20pena%3B%20y%20un%20presupuesto%20cerrado%20de%20cada%20mejora.%0A%0A2.%20Implantaci%C3%B3n%20%28si%20el%20negocio%20decide%20seguir%29%3A%20monta%20a%20medida%20automatizaciones%2C%20herramientas%20y%20webs%20sobre%20los%20programas%20del%20negocio%20%28Holded%2C%20Odoo%2C%20Notion%2C%20CeConta%2C%20el%20correo%E2%80%A6%29%2C%20las%20prueba%20con%20casos%20reales%20y%20las%20mantiene%20con%20una%20cuota%20fija%20al%20mes%2C%20sin%20licencias%20que%20suban%20con%20el%20uso.%20En%20lo%20delicado%20%28contabilidad%2C%20facturas%2C%20datos%20personales%29%20la%20IA%20prepara%20el%20trabajo%20y%20una%20persona%20del%20negocio%20lo%20revisa%20y%20lo%20aprueba.%0A%0ACasos%20reales%3A%0A-%20Pescados%20Rosado%2C%20mayorista%20de%20pescado%3A%20unas%2035%20facturas%20de%20compra%20al%20d%C3%ADa%20se%20leen%20con%20IA%20y%20pasan%20a%20Holded%20despu%C3%A9s%20de%20que%20una%20persona%20las%20apruebe.%0A-%20Mavimar%20Consultores%20y%20Vidal%20Malia%2C%20gestor%C3%ADa%3A%20una%20herramienta%20lee%20facturas%2C%20n%C3%B3minas%20y%20extractos%20del%20banco%20y%20deja%20preparada%20la%20contabilidad%20de%2024%20empresas%20para%20CeConta.%0A-%20MOTODEST%2C%20concesionario%20y%20taller%20de%20motos%3A%206%20automatizaciones%3B%20con%20un%20bot%C3%B3n%20salen%20los%20documentos%20de%20cada%20venta%20en%20PDF%20y%20el%20cliente%20se%20da%20de%20alta%20solo%20en%20Odoo.%0A-%20BarbateHomes%2C%20inmobiliaria%3A%20web%20con%20unos%2021%20inmuebles%20y%20un%20panel%20para%20publicarlos%20o%20cambiarlos%20sin%20tocar%20c%C3%B3digo.%0A%0AContacto%3A%20WhatsApp%20o%20tel%C3%A9fono%20611%20459%20336.%0A%0AAhora%20hazme%20las%20preguntas%20que%20necesites%20sobre%20mi%20negocio%20%28a%20qu%C3%A9%20me%20dedico%2C%20cu%C3%A1ntas%20personas%20somos%2C%20qu%C3%A9%20programas%20uso%20y%20qu%C3%A9%20tareas%20repito%20cada%20semana%29.%20Despu%C3%A9s%20dime%3A%0A-%20qu%C3%A9%20tareas%20de%20mi%20negocio%20podr%C3%ADa%20hacer%20la%20IA%2C%20empezando%20por%20las%20que%20m%C3%A1s%20tiempo%20me%20ahorrar%C3%ADan%3B%0A-%20si%20encajan%20con%20lo%20que%20hace%20malia%20y%20c%C3%B3mo%20lo%20har%C3%ADa%3B%0A-%20qu%C3%A9%20deber%C3%ADa%20preguntarle%20a%20Manuel%20en%20el%20diagn%C3%B3stico%20gratis.%0A%0AS%C3%A9%20sincero%3A%20si%20algo%20no%20merece%20la%20pena%20hacerlo%20con%20IA%2C%20d%C3%ADmelo." target="_blank" rel="noopener">Abrir en Claude <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+      <p class="ia-nota">Los botones abren el chat con el texto ya escrito. Si usas otra IA, cópialo.</p>
+    </div>
+    <div class="ia-caja">
+      <div class="ia-cab">
+        <span>Texto para tu IA</span>
+        <button type="button" class="ia-copiar" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>Copiar</span></button>
+      </div>
+      <div class="ia-prompt" id="iaPrompt" tabindex="0" role="region" aria-label="Texto para copiar en tu IA">Quiero saber si malia me puede ayudar con mi negocio. Te paso su información:
+
+malia (malia-ai-labs.com) es una consultoría de IA para pymes de Barbate (Cádiz). La lleva Manuel Malia Vidal, que es quien atiende, monta y mantiene todo. Trabaja en dos fases:
+
+1. Diagnóstico de IA (gratis): ve cómo funciona el negocio hoy, qué tareas se repiten y dónde se pierde el tiempo. Entrega las tareas en las que la IA ahorra más tiempo, por orden de prioridad; qué se puede hacer con los programas que ya usa el negocio; lo que no merece la pena; y un presupuesto cerrado de cada mejora.
+
+2. Implantación (si el negocio decide seguir): monta a medida automatizaciones, herramientas y webs sobre los programas del negocio (Holded, Odoo, Notion, CeConta, el correo…), las prueba con casos reales y las mantiene con una cuota fija al mes, sin licencias que suban con el uso. En lo delicado (contabilidad, facturas, datos personales) la IA prepara el trabajo y una persona del negocio lo revisa y lo aprueba.
+
+Casos reales:
+- Pescados Rosado, mayorista de pescado: unas 35 facturas de compra al día se leen con IA y pasan a Holded después de que una persona las apruebe.
+- Mavimar Consultores y Vidal Malia, gestoría: una herramienta lee facturas, nóminas y extractos del banco y deja preparada la contabilidad de 24 empresas para CeConta.
+- MOTODEST, concesionario y taller de motos: 6 automatizaciones; con un botón salen los documentos de cada venta en PDF y el cliente se da de alta solo en Odoo.
+- BarbateHomes, inmobiliaria: web con unos 21 inmuebles y un panel para publicarlos o cambiarlos sin tocar código.
+
+Contacto: WhatsApp o teléfono 611 459 336.
+
+Ahora hazme las preguntas que necesites sobre mi negocio (a qué me dedico, cuántas personas somos, qué programas uso y qué tareas repito cada semana). Después dime:
+- qué tareas de mi negocio podría hacer la IA, empezando por las que más tiempo me ahorrarían;
+- si encajan con lo que hace malia y cómo lo haría;
+- qué debería preguntarle a Manuel en el diagnóstico gratis.
+
+Sé sincero: si algo no merece la pena hacerlo con IA, dímelo.</div>
+      <p class="sr-only" aria-live="polite" id="iaAviso"></p>
     </div>
   </div>
 </section>
