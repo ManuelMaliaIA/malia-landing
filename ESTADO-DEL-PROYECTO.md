@@ -2,6 +2,8 @@
 
 **Última actualización:** 2026-12-04 (malia pasa a consultora de IA: PUBLICADO, `master` en `bb39329`)
 
+> **2026-12-12 — blog OCULTO (pedido y publicado por Manuel).** Fuera «Blog» del menú (home, aviso legal y privacidad), fuera del `sitemap.xml`, y `/blog` y `/blog/*` redirigen a la home con redirección temporal en `vercel.json`. Los posts siguen en `blog/`: para volver a mostrarlo, deshacer esos 5 archivos. Los workflows de n8n que escribían en el blog (posts y cita semanal) están borrados.
+
 > **2026-12-04 — malia pasa a ser una consultora de IA.** Respuestas de Manuel (no volver a preguntar): servicios = **diagnóstico de IA + implantación** (sin formación ni acompañamiento aparte); público = **las mismas pymes locales**; alcance = **mismo diseño, textos nuevos + sección «Servicios»**; Instagram = **@malia__ai**.
 > - Home: título, descripción, OG, Twitter y JSON-LD como «Consultoría de IA para pymes»; H1 «Te digo dónde la IA le ahorra tiempo a tu negocio, y la pongo a trabajar.» (bloque del hero ensanchado a 880 px para que quede en 3 líneas); mensajes precargados de WhatsApp nuevos; «Servicios» en el menú (oculto en móvil).
 > - Sección nueva `#servicios` (papel, entre el problema y los casos): «Primero entiendo tu negocio. Después pongo la IA a trabajar.», dos columnas Diagnóstico de IA → Implantación separadas por filete con flecha, y botón «Pide tu diagnóstico por WhatsApp». El bloque del problema pasa a `id="problema"`. Token nuevo `title-lg` en DESIGN.md para los títulos de esas columnas.

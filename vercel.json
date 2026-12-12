@@ -1,7 +1,9 @@
 {
   "redirects": [
     { "source": "/automatizaciones", "destination": "/", "permanent": true },
-    { "source": "/automatizaciones/:path*", "destination": "/", "permanent": true }
+    { "source": "/automatizaciones/:path*", "destination": "/", "permanent": true },
+    { "source": "/blog", "destination": "/", "permanent": false },
+    { "source": "/blog/:path*", "destination": "/", "permanent": false }
   ],
   "headers": [
     { "source": "/uploads/(.*)", "headers": [ { "key": "Cache-Control", "value": "public, max-age=2592000" } ] }
