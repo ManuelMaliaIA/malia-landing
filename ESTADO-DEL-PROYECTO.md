@@ -1,6 +1,6 @@
 # Malia — web malia-ai-labs.com
 
-**Última actualización:** 2026-12-15 (cambio de nombre del servicio: «Consultoría de IA» → «Software con IA a medida para tu negocio» en `index.html`: título, metas, JSON-LD, hero, FAQ y mensajes de WhatsApp; SIN publicar). Antes: 2026-12-04 (malia pasa a consultora de IA: PUBLICADO, `master` en `bb39329`)
+**Última actualización:** 2026-12-15 (cambio de nombre del servicio: «Consultoría de IA» → «Software con IA a medida para tu negocio» en `index.html`: título, metas, JSON-LD, hero, FAQ y mensajes de WhatsApp; PUBLICADO, `master` en `a1308ef`). Antes: 2026-12-04 (malia pasa a consultora de IA: PUBLICADO, `master` en `bb39329`)
 
 > **2026-12-12 — blog OCULTO (pedido y publicado por Manuel).** Fuera «Blog» del menú (home, aviso legal y privacidad), fuera del `sitemap.xml`, y `/blog` y `/blog/*` redirigen a la home con redirección temporal en `vercel.json`. Los posts siguen en `blog/`: para volver a mostrarlo, deshacer esos 5 archivos. Los workflows de n8n que escribían en el blog (posts y cita semanal) están borrados.
 
